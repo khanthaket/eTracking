@@ -1,0 +1,363 @@
+<div pg-page-name="IC001_1_S" id="body2"><style>
+/*------------- header slide -------------*/
+.page__content {
+  padding: 0em 0px 0px 6em !important;
+}
+.header-slide {
+  display: flex;
+  align-items: center;
+  padding: 20px;
+  border-bottom: 1px solid #E0E0E0;
+  box-shadow: rgb(0 0 0 / 10%) 0px 2px 5px;
+  position: fixed;
+  width: 100%;
+  background-color: white;
+  z-index: 500;
+  top: 0;
+}
+.header-slide label{
+  cursor: pointer;
+}
+.pointer, .icon-back, .form-control {
+  cursor: pointer;
+}
+.icon-back{
+  display: flex;
+  align-items: center;
+}
+/*------------- header slide -------------*/
+
+
+.text-20Medium {
+    font-family: var(--ftext-medium);
+    font-size: var(--stext-20);
+}
+body{
+  background-color: #F8F8F8;
+}
+
+.page-wrapper {
+   width: 100%;
+  height: 100%;
+  padding: 24px;
+  margin-top: 70px;
+}
+.input-group {
+  height: 38px;
+  width: 100%;
+}
+.input-group-text {
+  background-color: white;
+}
+.border-none {
+  border: none;
+}
+.add-button {
+  margin-left: 16px;
+}
+.add-button button {
+  background-color: var(--main-color);
+  color: white;
+  border-radius: 8px;
+  font-size: 10px;
+  width: 100%;
+  height: 100%;
+}
+.main-card-wrapper {
+  width: 40%;
+  height: 220px;
+  padding: 0 15px;
+  margin-top: 24px;
+}
+.main-card {
+  width: 100%;
+  height: 100%;
+  background-color: #5C69A5;
+  border-radius: 10px;
+  padding: 24px
+}
+.sub-card-wrapper {
+  width: 20%;
+  height: 220px;
+  padding: 0 15px;
+  margin-top: 24px;
+}
+.sub-card {
+  border: none;
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+  padding: 16px 24px;
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  cursor: pointer;
+}
+.title-card {
+  font-family: var(--ftext-medium);
+  font-size: var(--stext-20);
+  color: white
+}
+.img-on-card {
+  float: right;
+  margin-top: 16px;
+}
+.head-card {
+  display: flex;
+  justify-content: space-between
+}
+.text-small-disabled {
+  font-size: 10px;
+  font-family: var(--ftext-regular);
+  color: #B7B7B7;
+}
+.header-12Medium {
+  font-size: 12px;
+  font-family: var(--ftext-medium);
+}
+.btn-more {
+  font-size: 5px;
+  color: #B7B7B7;
+}
+/* .dropdown-menu:before{
+  content: "";
+  position: absolute;
+  top: -27px;
+  left: 13px;
+  border-left: 12px solid transparent;
+  border-right: 12px solid transparent;
+  border-top: 14px solid transparent;
+  border-bottom: 14px solid white;
+} */
+.dropdown-menu.show {
+  top: 8px !important;
+  box-shadow: 0 0 10px rgb(0 0 0 / 8%);
+}
+.dropdown-item {
+  font-family: var(--ftext-regular);
+  font-size: 12px;
+}
+.cursor-pointer {
+  cursor: pointer;
+}
+.absolute-icon:before {
+  position: absolute;
+}
+
+.status-active {
+  background-color: #189852;
+  width: 65px;
+  height: 20px;
+  font-size: 10px;
+  font-family: var(--ftext-regular);
+  border-radius: 3px;
+  color: white;
+}
+.status-inactive {
+  background-color: #B1B1B1;
+  width: 65px;
+  height: 20px;
+  font-size: 10px;
+  font-family: var(--ftext-regular);
+  border-radius: 3px;
+  color: white;
+}
+.ellipse-status {
+  width: 9px;
+  height: 9px;
+  background-color: #D9D9D9;
+  border-radius: 50%;
+}
+.pending-approval-status {
+  width: 9px;
+  height: 9px;
+  background-color: #0451a5;
+  border-radius: 50%;
+}
+.approval-status {
+  width: 9px;
+  height: 9px;
+  background-color: #189852;
+  border-radius: 50%;
+}
+.reject-status {
+  width: 9px;
+  height: 9px;
+  background-color: red;
+  border-radius: 50%;
+}
+.footer-card {
+  border-top: 1px solid #EAEAEA;
+}
+.icon-all-doc {
+  font-size: 10px;
+  color: #979797;
+  display: flex;
+  align-items: center;
+}
+
+@media (min-width: 200px) and (max-width: 767px){
+.main-card-wrapper {
+    width: 100%
+  }
+  .sub-card-wrapper {
+    width: 100%;
+  }
+}
+@media (min-width: 768px) and (max-width: 1024px){
+  .main-card-wrapper {
+    width: 50%
+  }
+  .sub-card-wrapper {
+    width: 25%;
+  }
+}
+
+
+/* -------- navbar ใช้ทุกอัน -------- */
+.top-navbar {
+  display: flex;
+  padding: 1.5em 3em;
+  box-shadow: rgba(0, 0, 0, 0.08) 0px 1px 10px;
+  background-color: #ffffff;
+  /* position: fixed;
+  width: 100%;
+  z-index: 500; */
+}
+/* -------- end navbar -------- */
+
+
+/* -------- หน้าสไลด์ สร้างปี -------- */
+.mt-4em {
+  margin-top: 4em;
+}
+
+#slide-create {
+  width: 40%;
+  position: fixed;
+  background-color: white;
+  height: 100vh;
+  z-index: 1000;
+  right: -150%;
+  box-shadow: rgb(0 0 0 / 10%) 0px 3px 6px 0px;
+  transition: all 0.5s !important;
+  overflow-y: auto;
+}
+
+#slide-create.slide-show {
+  right: 0;
+}
+
+@media (min-width: 768px) and (max-width: 1024px) {
+  #slide-create{
+    width: 50%;
+  } 
+}
+
+@media (min-width: 200px) and (max-width: 767px){
+  #slide-create{
+    width: 100%;
+  } 
+}
+
+/* --------end slide สร้างปี-------- */
+
+/* --------radio checkbox สถานะเปิด/ปิดใช้งาน-------- */
+.checkbox-group {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.checkbox-input {
+  clip: rect(0 0 0 0);
+  clip-path: inset(100%);
+  height: 1px;
+  overflow: hidden;
+  position: absolute;
+  white-space: nowrap;
+  width: 1px;
+}
+
+.checkbox-input:checked + .checkbox-tile {
+  border-color: #282883;
+  color: #282883;
+  background-color: #f8f8fd;
+}
+
+.checkbox-input:checked + .checkbox-tile::before {
+  transform: scale(1);
+  opacity: 1;
+  background-color: #282883;
+  border-color: #282883;
+}
+.checkbox-input:checked + .checkbox-tile .checkbox-icon,
+.checkbox-input:checked + .checkbox-tile .checkbox-label {
+  color: #282883;
+}
+.checkbox-input:focus + .checkbox-tile {
+  border-color: #282883;
+}
+.checkbox-input:focus + .checkbox-tile::before {
+  transform: scale(1);
+  opacity: 1;
+}
+.checkbox-tile {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  /* width: 16rem; */
+  min-height: 3rem;
+  border-radius: 0.5rem;
+  border: 2px solid #e0e0e0;
+  background-color: #fff;
+  transition: 0.15s ease;
+  cursor: pointer;
+  position: relative;
+}
+.checkbox-tile::before {
+  content: "";
+  position: absolute;
+  display: block;
+  width: 1rem;
+  height: 1rem;
+  border: 2px solid #e0e0e0;
+  background-color: #fff;
+  border-radius: 50%;
+  top: 0.3rem;
+  right: 0.4rem;
+  opacity: 0;
+  transform: scale(0);
+  transition: 0.25s ease;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='192' height='192' fill='%23FFFFFF' viewBox='0 0 256 256'%3E%3Crect width='256' height='256' fill='none'%3E%3C/rect%3E%3Cpolyline points='216 72.005 104 184 48 128.005' fill='none' stroke='%23FFFFFF' stroke-linecap='round' stroke-linejoin='round' stroke-width='32'%3E%3C/polyline%3E%3C/svg%3E");
+  background-size: 10px;
+  background-repeat: no-repeat;
+  background-position: 50% 50%;
+}
+.checkbox-tile:hover {
+  border-color: #282883;
+}
+.checkbox-tile:hover::before {
+  transform: scale(1);
+  opacity: 1;
+}
+.checkbox-icon {
+  transition: 0.375s ease;
+  color: #494949;
+}
+
+.checkbox-icon svg {
+  width: 3rem;
+  height: 3rem;
+}
+.checkbox-label {
+  color: #707070;
+  transition: 0.375s ease;
+  text-align: center;
+}
+/* --------end radio checkbox สถานะเปิด/ปิดใช้งาน -------- */
+
+</style><pg-header/><div pg-connect-action="8cf8beb2-209b-49f2-b7ab-98822631c5bb" class="bg-color page__content" style="min-height: 680px;" id="div2"><div id="div28" class="header-slide"><svg height="20px" viewBox="0 0 20 20" class="icon-back" xmlns="http://www.w3.org/2000/svg" id="svg10" width="20px" onclick="backToHome()"><path d="M7.22165154,9.89744874 C9.52208535,7.58981934 11.7700755,5.33826192 13.9656219,3.14277649 C14.1209717,2.97988892 14.2765198,2.59362793 13.9656219,2.24739075 C13.6547241,1.90115356 13.1625366,1.93119812 12.9394989,2.16644287 C10.6628164,4.4490153 8.2816569,6.83439128 5.79602051,9.3225708 C5.5986735,9.48506673 5.5,9.67669271 5.5,9.89744874 C5.5,10.1182048 5.5986735,10.315327 5.79602051,10.4888153 C8.60631704,13.2334646 11.1006865,15.6689637 13.2791289,17.7953128 C13.4962463,18 13.9656219,18.1251984 14.3231659,17.7660828 C14.6807098,17.4069672 14.5432434,17.0530853 14.3809204,16.8845825 C12.3062744,14.866628 9.91985146,12.5375834 7.22165154,9.89744874 Z" fill="#555" id="path16" fill-rule="evenodd"></path></svg><label id="text14" class="mb-0 ml-1 main-header-16Medium">กลับ</label></div><div id="div4" class="page-wrapper"><div id="div5" class="row search-group"><div id="div9" class="col-md-5 d-flex"><div class="input-group" id="div10"><div id="div11" class="input-group-prepend"><div class="input-group-text d-flex align-items-center border-none" id="div12"><svg class="bi bi-search" height="16" viewBox="0 0 16 16" id="svg2" width="16" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path id="path2" d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001c.03.04.062.078.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1.007 1.007 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0z"></path></svg></div></div><input pg-connect-action="10dbddc2-f7d8-4d40-969d-7e624191fbc8" class="border-none form-control" maxlength="200" id="input2" type="text" placeholder="Search" ng-model="State.inp_search"></input></div></div></div><div id="div15" class="row"><div class="main-card-wrapper" id="div16"><div id="div17" class="main-card"><div id="div80" class="title-card"><label id="text42">จุดอ่อนการควบคุมภายใน</label></div><div class="img-on-card" id="div81"><img pg-image-id="650f3045-c4f7-35a7-aed2-cbc8002f4f53.png" src="./img/650f3045-c4f7-35a7-aed2-cbc8002f4f53.png" alt="Group 32853.png" id="img5" class="img-fluid"/></div></div></div><div class="sub-card-wrapper" id="div18" ng-repeat="item in listData"><div onclick="gotoIC001_1_S_approve(this.id)" id="{{item.INT_CONTROL_PLAN_ID}}" class="sub-card"><div id="div21" class="head-card"><div class="date-time d-flex" id="div20"><div class="icon-clock d-flex align-items-center" id="div82"><img src="./img/61f8bee6-cc45-3641-8a8f-f3af98e9feaf.png" id="img6" class="img-fluid" pg-image-id="61f8bee6-cc45-3641-8a8f-f3af98e9feaf.png" alt="clock.png"/></div><div id="div3" class="text-date ml-2 d-flex"><label id="text2" class="mb-0 text-small-disabled">{{item.UPDATE_DATE}}</label></div></div></div><div id="div7"><div id="div22" class="status-card mt-3 mb-2"><div id="div23" ng-if="item.ACTIVE_FLAG == 1" class="status-active d-flex align-items-center justify-content-center"><label id="text5" class="mb-0">Active</label></div><div ng-if="item.ACTIVE_FLAG == 0" class="status-inactive d-flex align-items-center justify-content-center" id="div6"><label class="mb-0" id="text4">Inactive</label></div></div><label id="text6" class="text-20Medium">{{item.YEARLY}}</label></div><div id="div85" class="footer-card"><div style="
+    justify-content: space-between;
+" id="div24" class="sumary-status-card d-flex"><div class="d-flex align-items-center" id="div26"><div id="div8" ng-class="{&#x27;ellipse-status&#x27;: item.STATE_NAME == &#x27;บันทึกร่าง&#x27; || item.STATE_NAME == &#x27;รอส่งอนุมัติ&#x27;,&#x27;pending-approval-status&#x27;: item.STATE_NAME == &#x27;รออนุมัติ&#x27;,&#x27;approval-status&#x27;: item.STATE_NAME == &#x27;อนุมัติ&#x27;,&#x27;reject-status&#x27;: item.STATE_NAME == &#x27;ปฏิเสธ&#x27;}"><span id="text7"></span></div><div id="div25" class="text-result ml-2"><label id="text9" class="text-small-disabled text-dark">{{mapState(item.STATE_NAME)}}</label></div></div><div id="div27" class="d-flex"><div class="icon-all-doc" id="div28"><span class="ow ow-stack-of-sheets" id="text10"></span></div><div clas="number-doc" id="div87"><label id="text11" class="text-small-disabled text-dark ml-2">{{item.CONTROL_COUNT}}</label></div></div></div></div></div></div></div></div></div><pg-footer/></div>

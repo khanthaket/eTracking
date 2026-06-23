@@ -1,0 +1,1 @@
+"use strict";microflow.controller("tabsCtrl",["$scope",function(a){var b="default";a.setTab=function(a){b=a,document.dispatchEvent(new Event("resize",{bubbles:!0}))},a.isActivated=function(a){return b===a}}]);

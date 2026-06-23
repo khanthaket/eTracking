@@ -1,0 +1,130 @@
+<div data-new-gr-c-s-check-loaded="14.1080.0" pg-page-name="SM003_3_S_2" id="body2" data-gr-ext-installed=""><style>
+.page__content {
+  padding: 0em 0px 0px 6em !important;
+}
+.detail-frame {
+    padding: 24px 50px;
+}
+.mt-15{
+  margin-top: 15px !important;
+}
+ /* ---- collapse ----*/
+  .wrapper__collapse {
+    white-space: nowrap;
+    overflow-x: auto;
+    height: 100%;
+    margin-top: 24px;
+    padding-bottom: 16px
+  }
+  
+  .collapse--default {
+    border-radius: 8px !important;
+    background-color: white;
+    border: 1px solid #E0E0E0;
+    padding: 16px 24px !important;
+    margin-bottom: 0.8em !important;
+    cursor: pointer;
+    display: flex;
+    position: relative;
+    width: 100%;
+    height: 66px;
+    white-space: nowrap;
+    min-width: 85em
+  }
+  .collapse--levelTwo {
+    border-radius: 8px !important;
+    background-color: white;
+    border: 1px solid #E0E0E0;
+    padding: 16px 24px !important;
+    margin-bottom: 0.8em !important;
+    cursor: pointer;
+    position: relative;
+    display: flex;
+    width: 100%;
+    white-space: nowrap;
+    min-width: 82.5em;
+  }
+  .collapse--levelThree {
+    border-radius: 8px !important;
+    background-color: white;
+    border: 1px solid #E0E0E0;
+    padding: 16px 24px !important;
+    margin-bottom: 0.8em !important;
+    cursor: pointer;
+    width: 100%;
+    white-space: nowrap;
+    min-width: 80em;
+  }
+  
+  .collapse--default:hover, .collapse--levelTwo:hover, .collapse--levelThree:hover{
+    box-shadow: rgb(0 76 151 / 5%) 0px 2px 10px;
+  }
+  
+  .collapse--default[aria-expanded="true"], .collapse--levelTwo[aria-expanded="true"] {
+    border: 1px solid #E0E0E0;
+    background-color: #F8F8FD;
+  }
+  .collapse--default .icon-polygon-size span, .collapse--levelTwo .icon-polygon-size span {
+    transform: rotate(-90deg);
+    margin-left: 5px;
+  }
+  .collapse--default[aria-expanded="true"] .icon-polygon-size span, .collapse--levelTwo[aria-expanded="true"] .icon-polygon-size span {
+    transform: rotate(0deg);
+    margin-left: 15px;
+  }
+  .ml-32 {
+    /* border-left: 1px solid #E2E2E2; */
+    margin-left: 16px;
+    padding-left: 16px;
+  }
+  .icon-polygon-size {
+    font-size: 10px;
+    color: #77849E;
+    display: grid;
+    align-items: center;
+    justify-content: center;
+    height: auto;
+  }
+  .text-collapse-wrapper {
+    margin-left: 16px;
+    display: flex;
+    align-items: center;
+  }
+  .collapse--default .border-right span{
+    margin-top: 8px;
+    margin-left: 10px;
+  }
+  .collapse--default[aria-expanded="true"] .border-right span{
+    margin-top: 20px;
+    margin-left: 0px;
+  }
+
+  .collapse--levelTwo .border-right span{
+    margin-top: 0px;
+    margin-left: 10px;
+  }
+  .collapse--levelTwo[aria-expanded="true"] .border-right span{
+    margin-top: 10px;
+    margin-left: 0px;
+  }</style><style>.span-227f82c88d-responsive{margin-top:0px;margin-right:0px;margin-bottom:0px;margin-left:0px;}.span-57317cadb0-responsive{margin-top:0px;margin-right:0px;margin-bottom:0px;margin-left:0px;}@media (max-width : 1199px){}@media (max-width : 991px){}@media (max-width : 378px){}</style><div id="div2" style="min-height: 680px;padding: 0px 0px 0px 3em !important;" class="page__content"><div id="div3" class="wrapper__collapse"><div class="accordion" id="accordionExample"><div id="div4" ng-repeat="(key1,item1) in listData.goalList" class="border-0 show"><div class="d-flex w-100" id="heading{{key1}}"><div aria-expanded="true" view="collapseGoal{{key1}}" style="
+    height: auto;
+" aria-controls="collapseGoal{{key1}}" data-target="#collapseGoal{{key1}}" id="accordionExample{{key1}}" class="collapse--default text-left collapsed text-14Regular" data-toggle="collapse"><div class="border-right" id="div27"><span id="text11" class="span-227f82c88d-responsive ow ow-polygon37"></span></div><div id="div28" class="text-collapse-wrapper" style="
+    display: flex;
+    align-items: flex-start;
+"><label id="text12" class="m-0 mr-2">{{item1.goalCode}}</label><label class="m-0" id="text13" style="
+    white-space: normal;
+    word-break: break-word;
+">{{item1.goalDesc}}</label></div></div></div><div aria-labelledby="heading{{key1}}" id="collapseGoal{{key1}}" class="collapse line-before show"><div class="ml-32 border-position" id="div25" ng-repeat="(key2, item2) in item1.importantResultsList"><div id="collapseIR{{key1}}{{key2}}"><div id="heading{{key2}}"><div aria-expanded="true" data-target="#collapse_level2_{{key1}}{{key2}}" data-toggle="collapse" id="div6" aria-controls="collapse_level2_{{key1}}{{key2}}" class="collapse--levelTwo text-left collapsed text-14Regular" style="
+    height: auto;
+"><div id="div34" class="border-right"><span id="text30" class="span-57317cadb0-responsive ow ow-polygon37"></span></div><div style="
+    display: flex;
+    align-items: flex-start;
+" class="text-collapse-wrapper" id="div38"><label id="text19" style="
+    white-space: normal;
+    word-break: break-word;
+" class="m-0 mr-2">{{item2.importantResultsName}}</label><label id="text20" class="m-0"></label></div></div></div><div id="collapse_level2_{{key1}}{{key2}}" class="ml-32 show"><div id="div26" ng-repeat="item3 in item2.importantResultsDetailList" class="ml-32"><div id="heading{{key1}}"><div style="
+    display: flex;
+" id="div6" data-toggle="collapse" aria-controls="collapse_level3_{{key3}}" aria-expanded="true" data-target="#collapse_level3_{{key3}}" class="collapse--levelThree text-left collapsed text-14Regular"><label id="text2" class="m-0 typography-normal mr-2" style="
+    white-space: normal;
+    word-break: break-word;
+">{{item3.indicatorsDesc}}</label><label class="m-0 typography-normal" id="text3"></label></div></div></div></div></div></div></div></div></div></div></div></div>

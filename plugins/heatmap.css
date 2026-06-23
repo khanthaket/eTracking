@@ -1,0 +1,386 @@
+.browsehappy {
+  margin: 0.2em 0;
+  background: #ccc;
+  color: #000;
+  padding: 0.2em 0;
+}
+/*
+.show_label:hover{
+  background-color: rgb(0, 0, 0);
+}
+*/
+
+.endline-text-x {
+ margin-top: 24px;
+ margin-left: -82px;
+ font-weight: 400;
+ color: red;
+ position: absolute;
+ height: 80px;
+ font-size: 12px; 
+ transform: rotate(90deg);
+ -webkit-transform: rotate(90deg);
+ -moz-transform: rotate(90deg);
+ -ms-transform: rotate(90deg);
+ -o-transform: rotate(90deg);
+}
+
+
+.endline-text-y {
+ margin-top: 9px;
+ margin-left: -94px;
+ font-weight: 400;
+ color: red;
+ position: absolute;
+ height: 80px;
+ font-size: 12px;
+}
+
+
+
+
+
+.tooltip-text {
+  visibility: hidden;
+  position: absolute;
+  z-index: 1;
+  text-align: left !important;
+  line-height: 2 !important;
+  padding: 5px 9px !important;
+  background-color: #fff !important;
+  color: #000 !important;
+  font-size: 13px !important;
+  min-width: 100px !important;
+  width: 250px !important;
+}
+
+.hover-text:hover .tooltip-text {
+  visibility: visible;
+}
+
+#top {
+  top: -40px;
+  left: -50%;
+}
+
+#bottom {
+  top: 25px;
+  left: -50%;
+}
+
+#left {
+  top: -8px;
+  right: 120%;
+}
+
+#right {
+  top: -8px;
+  left: 120%;
+}
+
+.hover-text {
+  position: relative;
+  display: inline-block;
+  /* margin: 40px; */
+  font-family: Avenir;
+  text-align: center;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Popup container */
+.popup {
+  position: relative;
+  display: inline-block;
+  cursor: pointer;
+}
+
+/* The actual popup (appears on top) */
+.popup .popuptext {
+  visibility: hidden;
+  width: 160px;
+  background-color: #555;
+  color: #fff;
+  text-align: center;
+  border-radius: 6px;
+  padding: 8px 0;
+  position: absolute;
+  z-index: 1;
+  bottom: 125%;
+  left: 50%;
+  margin-left: -80px;
+}
+
+/* Popup arrow */
+.popup .popuptext::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  margin-left: -5px;
+  border-width: 5px;
+  border-style: solid;
+  border-color: #555 transparent transparent transparent;
+}
+
+/* Toggle this class when clicking on the popup container (hide and show the popup) */
+.popup .show {
+  visibility: visible;
+  -webkit-animation: fadeIn 1s;
+  animation: fadeIn 1s
+}
+
+/* Add animation (fade in the popup) */
+@-webkit-keyframes fadeIn {
+  from {opacity: 0;}
+  to {opacity: 1;}
+}
+
+@keyframes fadeIn {
+  from {opacity: 0;}
+  to {opacity:1 ;}
+}
+
+
+
+.c4{
+  background-color: rgb(255, 0, 0);
+}
+.c3{
+  background-color: rgb(255, 153, 51);
+}
+.c2{
+  background-color: rgb(255, 255, 51);
+}
+.c1{
+  background-color: rgb(102, 204, 0);
+}
+.c0{
+  background-color: white;
+}
+.line-button{
+  border-bottom: solid 4px red!important;
+}
+.line-left{
+  border-left: solid 4px red!important;
+}
+.line-right{
+  border-right: solid 4px red!important;
+}
+.line-top{
+  border-top: solid 4px red!important;
+}
+.no-score{
+  height: 3.5em ;
+  width: 10%;
+  border: solid 0px whitesmoke!important;
+  background-color: white!important;
+  text-align: center;
+  padding: 4px!important;
+  vertical-align: middle!important;
+}
+.title-hm-chart{
+  height: 35px;
+  width: 4.5em ;
+}
+.x-axis-hm-chart{
+  height: 55px;
+  width: 4.5em ;
+}
+.y-axis-hm-chart{
+  height: 210px;
+  width: 10%;
+  border: solid 0px whitesmoke!important;
+  background-color: white!important;
+  vertical-align: middle!important;
+}
+.y-axis-hm-chart-end{
+  width: 10%;
+  border: solid 0px whitesmoke!important;
+  background-color: white!important;
+  vertical-align: middle!important;
+}
+.y-axis-hm-chart-span{
+  writing-mode:vertical-rl;
+  transform: translateX(-50%) translateY(-50%) rotate(180deg);
+  -webkit-transform: rotate(180deg);
+
+  /* Firefox */
+  -moz-transform: rotate(180deg);
+
+  /* IE */
+  -ms-transform: rotate(180deg);
+
+  /* Opera */
+  -o-transform: rotate(180deg);
+  margin-left: -5px;
+  margin-top: -60px;
+}
+.score{
+  height: 4em ;
+  width: 4em;
+  border: solid 1px whitesmoke;
+  text-align: center;
+  padding: 4px!important;
+  vertical-align: middle!important;
+  cursor: pointer;
+}
+.show_label{
+  display: block;
+  background-color:rgba(255,255,255,0.6);
+  line-height: 2.5;
+  font-size: 1.7vh;
+}
+.icon_heatmap_fillcolor:hover,
+.icon_heatmap_fillcolor:focus{
+  stroke: #000 !important;
+}
+.icon_heatmap_delete:hover,
+.icon_heatmap_delete:focus{
+  fill:#000;
+}
+.hide_label{
+  display: none;
+}
+
+/* Space out content a bit 
+body {
+  padding-top: 20px;
+  padding-bottom: 20px;
+}*/
+
+/* Everything but the jumbotron gets side spacing for mobile first views */
+.header,
+.marketing,
+.footer {
+  padding-left: 15px;
+  padding-right: 15px;
+}
+
+/* Custom page header */
+.header {
+  border-bottom: 1px solid #e5e5e5;
+}
+
+/* Make the masthead heading the same height as the navigation */
+.header h3 {
+  margin-top: 0;
+  margin-bottom: 0;
+  line-height: 40px;
+  padding-bottom: 19px;
+}
+
+/* Custom page footer */
+.footer {
+  padding-top: 19px;
+  color: #777;
+  border-top: 1px solid #e5e5e5;
+}
+
+.container-narrow > hr {
+  margin: 30px 0;
+}
+
+/* Main marketing message and sign up button */
+.jumbotron {
+  text-align: center;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.jumbotron .btn {
+  font-size: 21px;
+  padding: 14px 24px;
+}
+
+/* Supporting marketing content */
+.marketing {
+  margin: 40px 0;
+}
+
+.marketing p + h4 {
+  margin-top: 28px;
+}
+
+/* Responsive: Portrait tablets and up */
+@media screen and (min-width: 768px) {
+
+  /* Remove the padding we set earlier */
+  .header,
+  .marketing,
+  .footer {
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  /* Space out the masthead */
+  .header {
+    margin-bottom: 30px;
+  }
+
+  /* Remove the bottom border on the jumbotron for visual effect */
+  .jumbotron {
+    border-bottom: 0;
+  }
+}
+
+.tool{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: space-around;
+  }
+  .tool-color{
+	text-align: center;
+    border: 0;
+    border-radius: 10px;
+    background-color: white;
+    width: 100%;
+    box-shadow: rgb(0 0 0 / 10%) 0px 2px 5px;
+  }
+  .tool-color-select{
+    border: 0;
+    border-radius: 10px;
+    background-color: white;
+    width: 100%;
+    height: 255px;
+    margin-top: 15px;
+    box-shadow: rgb(0 0 0 / 10%) 0px 2px 5px;
+
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: space-around;
+	padding:5px;
+  }
+  .tool-delete{
+	text-align: center;
+    border: 0;
+    border-radius: 10px;
+    background-color: white;
+    width: 100%;
+    margin-top: 15px;
+    box-shadow: rgb(0 0 0 / 10%) 0px 2px 5px;
+  }
+  
+  button.btn.score {
+    border-radius: 10px;
+	border: none;
+	margin-top: auto;
+}
+
+

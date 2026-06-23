@@ -1,0 +1,334 @@
+<div data-autofill-highlight="false" pg-page-name="SM003_3_S_3" data-new-gr-c-s-check-loaded="14.1080.0" data-gr-ext-installed="" id="body2"><style>
+
+.page__content {
+  padding: 0em 0px 0px 6em !important;
+}
+.td-hover-col {
+  cursor: pointer;
+}
+.td-hover-col:hover {
+  background-color: #F0F0F0;
+}
+
+/* -------- สี Scrollbar Color -------- */
+::-webkit-scrollbar {
+  height: 0.5em;
+  width: 0.5em;
+  padding-top: 5px;
+  padding-bottom: 5px;
+}
+
+.border-red {
+  border: 1px solid #dc3545 !important;
+}
+
+::-webkit-scrollbar-track {
+  background-color: #f2f2f2;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #282883;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #282883;
+}
+/* --------end Scrollbar Color -------- */
+
+
+.detail-frame {
+  padding: 24px 50px;
+}
+.cursor-pointer {
+  cursor: pointer;
+}
+/* .table-hover:hover {
+    background-color: #F4F4F4;
+} */
+/* ---- ตารางหลักหน้าแรก table main ----*/
+.wrapper__table--main {
+  border-radius: 1em;
+}
+
+.table-main {
+  background-color: white;
+  border-collapse: collapse !important;
+}
+
+.table-main thead tr th,
+.table-main tbody tr td {
+  /* width: 100%;
+    min-width: 15em;
+    max-width: 15em; */
+  word-wrap: break-word;
+  white-space: nowrap;
+  vertical-align: middle;
+  border: 1px solid #d9d9d9;
+}
+
+.table-main thead tr th {
+  background-color: #424e83;
+  color: #ffffff;
+  text-align: center;
+  padding: 1.4rem 2em;
+}
+
+/* .table-main tbody tr td {
+  color: #292929;
+  padding: 2rem 2.5em;
+  text-align: left;
+} */
+/* tr:hover {background-color: #F0F0F0;} */
+
+.table-hover-row:hover {
+    background-color: #F0F0F0;
+}
+
+
+.table-main tbody tr td {
+  /* width: 100%; */
+  white-space: pre-wrap !important;
+  min-width: 30em;
+  max-width: 30em;
+  word-wrap: break-word !important;
+  
+  vertical-align: middle;
+  border: 1px solid #d9d9d9;
+  color: #292929;
+  padding: 2rem 2.5em;
+  text-align: left;
+}
+/* 
+.table-main tbody tr td:nth-last-child(1){
+    text-align: center;
+    width: 4em;
+    min-width: 1em;
+} */
+.table-main thead tr th {
+  background-color: #424e83;
+  color: #ffffff;
+  text-align: center;
+  padding: 1.4rem 2em;
+  word-wrap: break-word;
+  white-space: nowrap;
+  vertical-align: middle;
+  border: 1px solid #d9d9d9;
+}
+
+.icon-edit svg:hover path,
+.icon-delete svg:hover path {
+  cursor: pointer;
+  fill: #292929;
+}
+
+.min-w-year{
+min-width: 10em !important;  
+max-width: 10em !important; 
+ word-wrap: break-word;
+  white-space: wrap;
+}
+
+/* ---- end table main ----*/
+
+/* ---------------------slide วัตถุประสงค๋/วิสัยทัศน์(Vision)/พันธกิจ----------------------- */
+.title-frame {
+    padding: 24px;
+    width: 100%;
+    background-color: white;
+}
+  #slide-create {
+    width: 100%;
+    position: fixed;
+    background-color: white;
+    height: 100vh;
+    z-index: 1000;
+    right: -150%;
+    box-shadow: rgb(0 0 0 / 10%) 0px 3px 6px 0px;
+    transition: all 0.5s !important;
+    overflow-y: auto;
+  }
+  
+  #slide-create.slide-show {
+    right: 0;
+  }
+  .top-navbar {
+    box-shadow: 0 0 15px rgb(0 0 0 / 10%);
+    position: fixed;
+  }
+  .input-frame {
+    padding: 32px;
+    margin-top: 72px;
+  }
+.b-r-8{
+  border-radius: 8px;
+}
+.strategy-connected {
+  padding-bottom: 24px;
+  border-bottom: 1px solid #E0E0E0;
+}
+  
+/* ------------------------------------------------ */
+  /*-----radio----- */
+.select-status-btn {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 40px;
+    border-radius: 5px;
+    border: 2px solid #EBEBEB;
+    background-color: #fff;
+    transition: 0.15s ease;
+    cursor: pointer;
+    /* position: relative; */
+  }
+  .radio-status:disabled+ .select-status-btn {
+    background-color: #F4F4F4;
+}
+  .radio-status:checked+.select-status-btn{
+    background-color: #F8F8FD !important;
+    border: 1px solid #282883;
+  }
+  .radio-status:checked+ .select-status-btn:before{
+    transform: scale(1);
+    opacity: 1;
+    background-color: #282883;
+  }
+  .radio-wrapper {
+    width: 100%;
+    height: 100%;
+    position: relative;
+  }
+  .radio {
+    width: 50%
+  }
+  .radio-status {
+    clip: rect(0 0 0 0);
+    -webkit-clip-path: inset(100%);
+    clip-path: inset(100%);
+    height: 1px;
+    overflow: hidden;
+    position: absolute;
+    white-space: nowrap;
+    width: 1px;
+  }
+  
+  .select-status-btn:before {
+    content: "";
+    position: absolute;
+    display: block;
+    width: 12px;
+    height: 12px;
+    /* border: 2px solid #b5bfd9; */
+    background-color: #fff;
+    border-radius: 100%;
+    left: 91%;
+    top: 10%;
+    opacity: 0;
+    transform: scale(0);
+    transition: 0.25s ease;
+    background-image: url("./img/e78a0048-9e8a-3522-8def-a23bb3234205.png");
+    background-size: 7px;
+    background-repeat: no-repeat;
+    background-position: 50% 50%;
+  }
+  /* ---------------------------- */
+
+  .indicators-info {
+    padding-bottom: 24px;
+    border-bottom: 1px solid #E0E0E0;
+  }
+  .year-input {
+    width: 20%;
+    padding: 0 15px;
+  }
+
+  /* -------table agency------- */
+  .table {
+    width: 100%;
+    margin-bottom: 1rem;
+    color: #212529;
+}
+  .table-agency {
+    background-color: white;
+    border-collapse: collapse !important;
+    margin: 0;
+}
+.table-agency thead tr th {
+    background-color: #424e83;
+    color: #ffffff;
+    text-align: center;
+    padding: 1rem 1em;
+}
+.table-agency thead tr th:nth-child(1), .table-agency tbody tr td:nth-child(1), .table-agency thead tr th:nth-child(5), .table-agency tbody tr td:nth-child(5) {
+    text-align: center;
+    width: 4em;
+    min-width: 1em;
+}
+.table-agency thead tr th, .table-agency tbody tr td {
+    width: 10em;
+    min-width: 20em;
+    max-width: 20em;
+    word-wrap: break-word;
+    white-space: nowrap;
+    vertical-align: middle;
+    border: unset;
+}
+
+ table,th,td {
+     
+        border: 1px solid gainsboro !important;
+        border-collapse: collapse !important;
+      }
+
+
+
+.bg_fff {
+  background: #FFFFFF;
+}</style><style>.th-063e85f994-responsive{width:436px;}.th-1dda51d279-responsive{width:436px;}@media (max-width : 1199px){}@media (max-width : 991px){}@media (max-width : 378px){}</style><div style="min-height: 680px;margin-left: -100px;" id="div2" class="page__content"><div id="slide-create"><div id="div94" class="cursor-pointer title-frame top-navbar d-flex" pg-connect-action="406a1b32-8c9b-4c41-b524-ba30c0169b67"><div class="mr-3 d-flex align-items-center cursor-pointer" id="div93"><svg width="20px" height="20px" xmlns="http://www.w3.org/2000/svg" class="pointer" id="svg2" viewBox="0 0 20 20"><path id="path2" fill-rule="evenodd" fill="#555" d="M7.22165154,9.89744874 C9.52208535,7.58981934 11.7700755,5.33826192 13.9656219,3.14277649 C14.1209717,2.97988892 14.2765198,2.59362793 13.9656219,2.24739075 C13.6547241,1.90115356 13.1625366,1.93119812 12.9394989,2.16644287 C10.6628164,4.4490153 8.2816569,6.83439128 5.79602051,9.3225708 C5.5986735,9.48506673 5.5,9.67669271 5.5,9.89744874 C5.5,10.1182048 5.5986735,10.315327 5.79602051,10.4888153 C8.60631704,13.2334646 11.1006865,15.6689637 13.2791289,17.7953128 C13.4962463,18 13.9656219,18.1251984 14.3231659,17.7660828 C14.6807098,17.4069672 14.5432434,17.0530853 14.3809204,16.8845825 C12.3062744,14.866628 9.91985146,12.5375834 7.22165154,9.89744874 Z"></path></svg></div><label class="main-header-16Medium mb-0 cursor-pointer" id="text56">ตัวชี้วัดกลยุทธ์</label></div><div class="input-frame" id="div95"><div id="div98" class="strategy-connected mt-3"><label id="text59" class="main-header-16Medium">เชื่อมโยงกลยุทธ์</label><div id="div5" class="main-header-16Medium"><input class="form-control b-r-8" style="
+    height: 51px;
+" value="1 ศึกษา วิจัยเพื่อกำหนดรูปแบบการดำเนินงานกองทุนฯ ทั้งในปัจจุบันและอนาคต" type="text" disabled="" id="input2"></input></div></div><div id="div100" class="indicators-info mt-3"><div class="row" id="div10"><div class="col-md-6 header-input-14Regular mt-3" id="div7"><label id="text3">ชื่อตัวชี้วัด</label><input value="Name" type="text" disabled="" id="input3" class="form-control"></input></div><div class="col-md-6 header-input-14Regular mt-3" id="div9"><label id="text4">ตัวชี้วัดหลัก</label><select id="select2" disabled="" value="0" class="form-control"><option selected="" disabled="" value="0" id="option2">เลือกตัวชี้วัดหลัก</option></select></div><div class="col-md-6 text-14Regular mt-3" id="div8"><label id="text7">กำหนดการรายงานผล</label><div id="div14" class="d-flex" style="
+"><div id="div17" class="radio mr-2"><label class="radio-wrapper mb-0" id="div16"><input type="radio" name="status-radio" value="Active" checked="" class="radio-status" id="radio1"></input><span class="select-status-btn" id="div15"><label id="text10" class="mb-0">คำนวนจากการรายงานผล</label></span></label></div><div class="radio" id="div18"><label class="radio-wrapper mb-0" id="text14"><input type="radio" disabled="" value="Inactive" class="radio-status" name="status-radio" id="input6"></input><span id="text15" class="select-status-btn"><label class="mb-0" id="text16">ไม่รายงานผล</label></span></label></div></div></div></div></div><div id="div102" class="years-set mt-3"><div id="div26" class="head-years-set"><label id="text5" class="main-header-16Medium">กำหนดค่าเป้าหมาย : ปี</label></div><div class="row mt-3" id="div27"><div id="div28" class="year-input"><label id="text12" class="header-14Medium">2566</label><input id="input4" value="" class="form-control text-14Regular" disabled="" placeholder="ระบุค่าเป้าหมาย" type="text"></input></div><div id="div12" class="year-input"><label class="header-14Medium" id="text6">2567</label><input class="form-control text-14Regular" placeholder="ระบุค่าเป้าหมาย" disabled="" value="" id="input5" type="text"></input></div><div class="year-input" id="div13"><label class="header-14Medium" id="text8">2568</label><input type="text" class="form-control text-14Regular" id="input7" placeholder="ระบุค่าเป้าหมาย" disabled="" value=""></input></div><div id="div24" class="year-input"><label class="header-14Medium" id="text9">2569</label><input class="form-control text-14Regular" type="text" id="input8" disabled="" value="" placeholder="ระบุค่าเป้าหมาย"></input></div><div class="year-input" id="div25"><label id="text11" class="header-14Medium">2570</label><input disabled="" value="" placeholder="ระบุค่าเป้าหมาย" id="input9" class="form-control text-14Regular" type="text"></input></div></div><div class="section__agency mt-4" id="div35"><label class="main-header-16Medium mb-3" id="text38">หน่วยงานหลัก</label><div id="div11" class="table-responsive"><table class="table table-agency" id="table2"><thead class="main-header-16Medium" id="thead2"><tr id="tr6"><th id="th4">#</th><th id="th8">หน่วยงาน</th><th id="th3">ตำแหน่ง</th><th id="th6">ผู้รับผิดชอบ</th></tr></thead><tbody id="tbody2" class="text-14Regular"><tr id="tr4"><td id="td8">1</td><td class="text-center" id="td7"><select class="form-control" id="select9" disabled=""><option label="เลือกหน่วยงาน" value="" id="option5">เลือกหน่วยงาน</option><option value="" id="option6" label="ฝ่ายสำนักผู้จัดการ">ฝ่ายสำนักผู้จัดการ</option><option id="option7" value="" label="ฝ่ายยุทธศาสตร์และบริหารความเสี่ยง">ฝ่ายยุทธศาสตร์และบริหารความเสี่ยง</option><option value="" label="ฝ่ายการเงิน" id="option8">ฝ่ายการเงิน</option><option value="" label="ฝ่ายบัญชี" id="option9">ฝ่ายบัญชี</option><option label="ฝ่ายสื่อสารองค์กรและเครือข่ายสัมพันธ์" id="option10" value="">ฝ่ายสื่อสารองค์กรและเครือข่ายสัมพันธ์</option></select></td><td class="text-center" id="td11"><select class="form-control" id="select3" disabled=""><option label="เลือกตำแหน่ง" id="option11" value="">เลือกตำแหน่ง</option><option value="" id="option12" label="คณะบริหาร">คณะบริหาร</option><option id="option13" label="ผู้จัดการทั่วไป" value="">ผู้จัดการทั่วไป</option><option value="" label="หัวหน้าแผนก" id="option14">หัวหน้าแผนก</option><option id="option15" label="หัวหน้าสายงาน" value="">หัวหน้าสายงาน</option></select></td><td id="td3" class="text-center"><select class="form-control" disabled="" id="select4"><option label="เลือกผู้รับผิดชอบ" id="option16" value="">เลือกผู้รับผิดชอบ</option><option value="" label="ปุญญิศา สยนานนท์ " id="option17">ปุญญิศา สยนานนท์ </option><option value="" id="option18" label="รชานนท์ พันธ์ภูผา">รชานนท์ พันธ์ภูผา</option><option value="" label="อภิชญา ก้องเกียรติสกุล" id="option19">อภิชญา ก้องเกียรติสกุล</option><option id="option20" value="" label="ทรัพย์ธนิดา พงศ์พิโรจ">ทรัพย์ธนิดา พงศ์พิโรจ</option><option value="" label="จิรพัฒน์ เผ่ารอด" id="option21">จิรพัฒน์ เผ่ารอด</option></select></td></tr><tr id="tr12"><td id="td51">2</td><td id="td52" class="text-center"><select class="form-control" disabled="" id="select19"><option id="option56" label="เลือกหน่วยงาน" value="">เลือกหน่วยงาน</option><option label="ฝ่ายสำนักผู้จัดการ" value="" id="option57">ฝ่ายสำนักผู้จัดการ</option><option label="ฝ่ายยุทธศาสตร์และบริหารความเสี่ยง" value="" id="option58">ฝ่ายยุทธศาสตร์และบริหารความเสี่ยง</option><option id="option59" value="" label="ฝ่ายการเงิน">ฝ่ายการเงิน</option><option label="ฝ่ายบัญชี" value="" id="option60">ฝ่ายบัญชี</option><option label="ฝ่ายสื่อสารองค์กรและเครือข่ายสัมพันธ์" value="" id="option61">ฝ่ายสื่อสารองค์กรและเครือข่ายสัมพันธ์</option></select></td><td class="text-center" id="td53"><select id="select20" class="form-control" disabled=""><option label="เลือกตำแหน่ง" value="" id="option62">เลือกตำแหน่ง</option><option value="" id="option63" label="คณะบริหาร">คณะบริหาร</option><option value="" label="ผู้จัดการทั่วไป" id="option64">ผู้จัดการทั่วไป</option><option label="หัวหน้าแผนก" id="option65" value="">หัวหน้าแผนก</option><option value="" label="หัวหน้าสายงาน" id="option66">หัวหน้าสายงาน</option></select></td><td id="td54" class="text-center"><select disabled="" class="form-control" id="select21"><option value="" label="เลือกผู้รับผิดชอบ" id="option67">เลือกผู้รับผิดชอบ</option><option id="option68" value="" label="ปุญญิศา สยนานนท์ ">ปุญญิศา สยนานนท์ </option><option value="" label="รชานนท์ พันธ์ภูผา" id="option69">รชานนท์ พันธ์ภูผา</option><option value="" label="อภิชญา ก้องเกียรติสกุล" id="option70">อภิชญา ก้องเกียรติสกุล</option><option id="option71" label="ทรัพย์ธนิดา พงศ์พิโรจ" value="">ทรัพย์ธนิดา พงศ์พิโรจ</option><option label="จิรพัฒน์ เผ่ารอด" value="" id="option72">จิรพัฒน์ เผ่ารอด</option></select></td></tr><tr id="tr11"><td id="td46">3</td><td class="text-center" id="td47"><select class="form-control" id="select16" disabled=""><option value="" label="เลือกหน่วยงาน" id="option39">เลือกหน่วยงาน</option><option value="" id="option40" label="ฝ่ายสำนักผู้จัดการ">ฝ่ายสำนักผู้จัดการ</option><option value="" id="option41" label="ฝ่ายยุทธศาสตร์และบริหารความเสี่ยง">ฝ่ายยุทธศาสตร์และบริหารความเสี่ยง</option><option label="ฝ่ายการเงิน" value="" id="option42">ฝ่ายการเงิน</option><option label="ฝ่ายบัญชี" id="option43" value="">ฝ่ายบัญชี</option><option label="ฝ่ายสื่อสารองค์กรและเครือข่ายสัมพันธ์" value="" id="option44">ฝ่ายสื่อสารองค์กรและเครือข่ายสัมพันธ์</option></select></td><td id="td48" class="text-center"><select disabled="" id="select17" class="form-control"><option label="เลือกตำแหน่ง" value="" id="option45">เลือกตำแหน่ง</option><option value="" id="option46" label="คณะบริหาร">คณะบริหาร</option><option id="option47" value="" label="ผู้จัดการทั่วไป">ผู้จัดการทั่วไป</option><option label="หัวหน้าแผนก" value="" id="option48">หัวหน้าแผนก</option><option label="หัวหน้าสายงาน" id="option49" value="">หัวหน้าสายงาน</option></select></td><td id="td49" class="text-center"><select class="form-control" disabled="" id="select18"><option label="เลือกผู้รับผิดชอบ" id="option50" value="">เลือกผู้รับผิดชอบ</option><option id="option51" value="" label="ปุญญิศา สยนานนท์ ">ปุญญิศา สยนานนท์ </option><option label="รชานนท์ พันธ์ภูผา" value="" id="option52">รชานนท์ พันธ์ภูผา</option><option id="option53" label="อภิชญา ก้องเกียรติสกุล" value="">อภิชญา ก้องเกียรติสกุล</option><option id="option54" value="" label="ทรัพย์ธนิดา พงศ์พิโรจ">ทรัพย์ธนิดา พงศ์พิโรจ</option><option value="" id="option55" label="จิรพัฒน์ เผ่ารอด">จิรพัฒน์ เผ่ารอด</option></select></td></tr></tbody></table></div></div></div></div></div><div id="div4" class="detail-frame"><div style="height: 500px;" class="wrapper__table--main table-responsive" id="div11"><table class="table table-main" id="table2" style="
+"><thead id="thead2" class="main-header-16Medium"><tr id="tr2" class="text-center"><th id="th25" scope="col" style="
+    min-width: 420px !important;
+    max-width: 420px !important;
+    position: sticky;
+    z-index: 210;
+    top: 0;
+    left: 0;
+" rowspan="2">เป้าหมายหลัก</th><th style="
+    min-width: 420px !important;
+    max-width: 420px !important;
+    position: sticky;
+    z-index: 210;
+    top: 0;
+    left: 418px;
+" scope="col" id="th26" rowspan="2">ตัวชี้วัดตามเป้าหมายหลัก</th><th id="th2" scope="col" style="
+    height: 70px !important;
+    position: sticky;
+    z-index: 205;
+    top: 0;
+" colspan="{{headerYear.length || 1}}">ค่าเป้าหมาย (ปี)</th><th style="
+    position: sticky;
+    z-index: 205;
+    top: 0;
+" scope="col" rowspan="2" id="th5">กลยุทธ์</th></tr><tr id="tr6"><th style="
+    height: 70px !important;
+    position: sticky;
+    z-index: 205;
+    top: 70px;
+" ng-repeat="year in headerYear" id="thyear{{$index}}">{{year}}</th></tr></thead><tbody id="tbody_SM003_3_3" class="text-14Regular" ng-repeat="(key,item) in dataKpiTableSM0033S3Filter"><tr id="tr7" ng-repeat="(keyKpi,kpi) in item.KPI"><td class="bg_fff" id="td96" rowspan="{{item.KPI.length}}" style="
+    min-width: 420px !important;
+    max-width: 420px !important;
+    position: sticky;
+    z-index: 200;
+    left: 0;
+" ng-style="{ &#x27;vertical-align&#x27; : (item.KPI.length &gt; 1) ? &#x27;top&#x27; : &#x27;middle&#x27; }" ng-if="keyKpi == 0">{{item.GOAL_DESC}}<br id="br2"/></td><td style="
+    min-width: 420px !important;
+    max-width: 420px !important;
+    position: sticky;
+    z-index: 200;
+    left: 418px;
+" onclick="view_SlideSM003_3_S_3(this.id)" class="cursor-pointer table-row table-hover-row bg_fff" id="{{kpi.KPI_ID}}">{{kpi.NEW_SEQ}}. {{kpi.KPI_NAME}}</td><td ng-repeat="(keyYear,year) in kpi.KPI_DETAIL" id="td7" class="text-center min-w-year">{{year.KPI_DESC}}</td><td id="td2" ng-style="{ &#x27;vertical-align&#x27; : (kpi.SUB_STRATEGIC_ROWSPAN &gt; 1) ? &#x27;top&#x27; : &#x27;middle&#x27; }" rowspan="{{kpi.SUB_STRATEGIC_ROWSPAN}}" ng-if="kpi.SUB_STRATEGIC_ROWSPAN &gt; 0">{{kpi.SUB_STRATEGIC_CODE}} {{kpi.SUB_STRATEGIC_DESC}}</td></tr></tbody></table><div id="div_no_data" class="body-page-frame mt-3"><div id="div110" class="no-data"><div id="div113" class="img-no-data text-center"><img class="img-fluid mb-2" id="img4" src="./img/970161fa-aacd-3c9b-8ae5-acf25f729a2a.png" alt="nodata.png"/></div><p class="text-13M-disabled mb-2 text-center" id="text17">No data</p></div></div></div></div></div></div>

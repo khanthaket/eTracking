@@ -1,0 +1,81 @@
+:root {
+    --stext-20 : 20px;
+    --stext-19 : 19px;
+    --stext-18 : 18px;
+    --stext-16 : 16px;
+    --stext-15 : 15px;
+    --stext-14 : 14px;
+    --ftext-regular : "Prompt-Regular";
+    --ftext-medium : "Prompt-Medium";
+    --ftext-semiBold : "Prompt-SemiBold";
+    --ftext-bold : "Prompt-Bold";
+    --main-color :#282883;
+}
+.main-header-16Medium {
+    font-family: var(--ftext-medium);
+    font-size: var(--stext-16);
+}
+.header-14Medium {
+    font-family: var(--ftext-medium);
+    font-size: var(--stext-14);
+}
+.header-15Medium {
+    font-family: var(--ftext-medium);
+    font-size: var(--stext-15);
+}
+.header-input-14Regular {
+    font-family: var(--ftext-regular);
+    font-size: var(--stext-14);
+}
+.text-btn-14Regular {
+    font-family: var(--ftext-regular);
+    font-size: var(--stext-14);
+}
+.text-14Regular {
+    font-family: var(--ftext-regular);
+    font-size: var(--stext-14);
+}
+.text-modal-19Medium {
+    font-family: var(--ftext-medium);
+    font-size: var(--stext-19);
+}
+.text-modal-15Regular {
+    font-family: var(--ftext-regular);
+    font-size: var(--stext-15);
+}
+
+.btn-save {
+    width: 140px;
+    height: 34px;
+    background-color: var(--main-color);
+    color: white;
+    border-radius: 5px;
+}
+.btn-save-draft {
+    width: 140px;
+    height: 34px;
+    background-color: white;
+    color: var(--main-color);
+    border: 1px solid var(--main-color);
+    border-radius: 5px;
+}
+.btn-add {
+    background-color: var(--main-color);
+    color: white;
+    border-radius: 8px; 
+}
+
+.btn-save:hover {
+    background-color: #212176;
+    color: white;
+}
+.btn-save-draft:hover {
+    background-color: #F8F8FD;
+    color: var(--main-color);
+}
+.btn-add:hover {
+    background-color: #212176;
+    color: white;
+}
+@media (min-width: 768px) and (max-width: 1024px){}
+@media (min-width: 200px) and (max-width: 767px){}

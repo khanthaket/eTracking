@@ -1,0 +1,532 @@
+<div pg-page-name="PA003_S" id="body2"><style>.input-invalid {
+    border-color: red !important;
+}
+
+.bg-color {
+    background-color: #F8F8F8;
+}
+
+.header-slide {
+    display: flex;
+    align-items: center;
+    padding: 20px;
+    border-bottom: 1px solid #E0E0E0;
+    box-shadow: rgb(0 0 0 / 10%) 0px 2px 5px;
+    position: fixed;
+    width: 100%;
+    background-color: white;
+    z-index: 500;
+    top: 0;
+}
+
+.header-slide label {
+    cursor: pointer;
+}
+
+.div-body {
+    padding: 30px;
+    margin-top: 3rem;
+}
+
+.page-wrapper {
+    width: 100%;
+    height: 100%;
+    padding: 24px;
+}
+
+.input-group {
+    height: 38px;
+    width: 100%;
+}
+
+.input-group-text {
+    background-color: white;
+}
+
+.border-none {
+    border: none;
+}
+
+.add-button {
+    margin-left: 16px;
+}
+
+.add-button button {
+    background-color: var(--main-color);
+    color: white;
+    border-radius: 8px;
+    font-size: 10px;
+    width: 100%;
+    height: 100%;
+}
+
+.main-card-wrapper {
+    width: 38%;
+    height: 220px;
+    padding: 0 15px;
+    margin-top: 24px;
+}
+
+.main-card {
+    width: 100%;
+    height: 100%;
+    background-color: #5C69A5;
+    border-radius: 10px;
+    padding: 24px
+}
+
+.sub-card-wrapper {
+    width: 20%;
+    height: 220px;
+    padding: 0 15px;
+    margin-top: 24px;
+}
+
+.sub-card {
+    border: none;
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+    padding: 16px 24px;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    cursor: pointer;
+}
+
+.title-card {
+    font-family: var(--ftext-medium);
+    font-size: var(--stext-20);
+    color: white
+}
+
+.img-on-card {
+    float: right;
+    margin-top: 16px;
+}
+
+.head-card {
+    display: flex;
+    justify-content: space-between
+}
+
+.text-small-disabled {
+    font-size: 10px;
+    font-family: var(--ftext-regular);
+    color: #B7B7B7;
+}
+
+.header-12Medium {
+    font-size: 12px;
+    font-family: var(--ftext-medium);
+}
+
+.btn-more {
+    font-size: 5px;
+    color: #B7B7B7;
+}
+
+/* .dropdown-menu:before{
+    content: "";
+    position: absolute;
+    top: -27px;
+    left: 13px;
+    border-left: 12px solid transparent;
+    border-right: 12px solid transparent;
+    border-top: 14px solid transparent;
+    border-bottom: 14px solid white;
+  } */
+.dropdown-menu.show {
+    top: 8px !important;
+    box-shadow: 0 0 10px rgb(0 0 0 / 8%);
+}
+
+.dropdown-item {
+    font-family: var(--ftext-regular);
+    font-size: 12px;
+}
+
+.cursor-pointer {
+    cursor: pointer;
+}
+
+.status-active {
+    background-color: #189852;
+    width: 65px;
+    height: 20px;
+    font-size: 10px;
+    font-family: var(--ftext-regular);
+    border-radius: 3px;
+    color: white;
+    cursor: pointer;
+}
+
+.status-inactive {
+    background-color: #B1B1B1;
+    width: 65px;
+    height: 20px;
+    font-size: 10px;
+    font-family: var(--ftext-regular);
+    border-radius: 3px;
+    color: white;
+    cursor: pointer;
+}
+
+.ellipse-status {
+    width: 9px;
+    height: 9px;
+    background-color: #D9D9D9;
+    border-radius: 50%;
+}
+
+.footer-card {
+    border-top: 1px solid #EAEAEA;
+}
+
+.icon-all-doc {
+    font-size: 10px;
+    color: #979797;
+    display: flex;
+    align-items: center;
+}
+
+@media (min-width: 200px) and (max-width: 767px) {
+    .main-card-wrapper {
+        width: 100%
+    }
+
+    .sub-card-wrapper {
+        width: 100%;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 1024px) {
+    .main-card-wrapper {
+        width: 50%
+    }
+
+    .sub-card-wrapper {
+        width: 25%;
+    }
+}
+
+/*-------------------- css slide --------------------*/
+
+#slide-createYear {
+    top: 0;
+    width: 30%;
+    position: fixed;
+    background-color: white;
+    height: 100vh;
+    z-index: 1500;
+    right: -150%;
+    box-shadow: rgb(0 0 0 / 10%) 0px 3px 6px 0px;
+    transition: all .5s !important;
+    overflow-y: auto;
+}
+
+#slide-createYear.add-slide {
+    right: 0;
+}
+
+.body-slide {
+    padding: 30px 30px;
+}
+
+.slide--header {
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid #E2E2E2;
+    padding-bottom: 20px;
+}
+
+.detail,
+.div-status {
+    margin-top: 15px;
+}
+
+/*------------------ radio ------------------*/
+.checkbox-group {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.checkbox-input {
+    clip: rect(0 0 0 0);
+    clip-path: inset(100%);
+    height: 1px;
+    overflow: hidden;
+    position: absolute;
+    white-space: nowrap;
+    width: 1px;
+}
+
+.checkbox-input:checked+.checkbox-tile {
+    border-color: #282883;
+    color: #282883;
+    background-color: #f8f8fd;
+}
+
+.checkbox-input:checked+.checkbox-tile::before {
+    transform: scale(1);
+    opacity: 1;
+    background-color: #282883;
+    border-color: #282883;
+}
+
+.checkbox-input:checked+.checkbox-tile .checkbox-icon,
+.checkbox-input:checked+.checkbox-tile .checkbox-label {
+    color: #282883;
+}
+
+.checkbox-input:focus+.checkbox-tile {
+    border-color: #282883;
+}
+
+.checkbox-input:focus+.checkbox-tile::before {
+    transform: scale(1);
+    opacity: 1;
+}
+
+.checkbox-tile {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    /* width: 16rem; */
+    min-height: 3rem;
+    border-radius: 0.5rem;
+    border: 2px solid #e0e0e0;
+    background-color: #fff;
+    transition: 0.15s ease;
+    cursor: pointer;
+    position: relative;
+}
+
+.checkbox-tile::before {
+    content: "";
+    position: absolute;
+    display: block;
+    width: 1rem;
+    height: 1rem;
+    border: 2px solid #e0e0e0;
+    background-color: #fff;
+    border-radius: 50%;
+    top: 0.3rem;
+    right: 0.4rem;
+    opacity: 0;
+    transform: scale(0);
+    transition: 0.25s ease;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='192' height='192' fill='%23FFFFFF' viewBox='0 0 256 256'%3E%3Crect width='256' height='256' fill='none'%3E%3C/rect%3E%3Cpolyline points='216 72.005 104 184 48 128.005' fill='none' stroke='%23FFFFFF' stroke-linecap='round' stroke-linejoin='round' stroke-width='32'%3E%3C/polyline%3E%3C/svg%3E");
+    background-size: 10px;
+    background-repeat: no-repeat;
+    background-position: 50% 50%;
+}
+
+.checkbox-tile:hover {
+    border-color: #282883;
+}
+
+.checkbox-tile:hover::before {
+    transform: scale(1);
+    opacity: 1;
+}
+
+.checkbox-icon {
+    transition: 0.375s ease;
+    color: #494949;
+}
+
+.checkbox-icon svg {
+    width: 3rem;
+    height: 3rem;
+}
+
+.checkbox-label {
+    color: #707070;
+    transition: 0.375s ease;
+    text-align: center;
+}
+
+/*------------------ end radio ------------------*/
+
+
+
+.div-radio {
+    justify-content: space-between !important;
+}
+
+.div-btn-create {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 15px;
+    height: max-content;
+    top: 330px;
+    position: relative;
+}
+
+.btn-create {
+    width: 140px;
+    height: 34px;
+    background-color: var(--main-color);
+    color: white;
+    border-radius: 5px;
+    position: absolute;
+}
+
+.icon-back {
+    cursor: pointer;
+}
+
+@media (min-width: 768px) and (max-width: 1024px) {
+    #slide-createYear {
+        width: 50% !important;
+    }
+
+    .div-btn-create {
+        top: 270px !important;
+    }
+}
+
+@media (min-width: 200px) and (max-width: 767px) {
+    #slide-createYear {
+        width: 55% !important;
+    }
+
+    .div-radio {
+        flex-direction: column !important;
+    }
+
+    .radio {
+        width: 100% !important;
+        margin-bottom: 15px;
+    }
+
+    .div-btn-create {
+        top: 270px !important;
+    }
+
+    .btn-create {
+        width: 100% !important;
+    }
+}
+
+@media (max-width: 425px) {
+    #slide-createYear {
+        width: 100% !important;
+    }
+}
+
+/*------------------ end radio ------------------*/
+
+
+/*-------------------- end css slide --------------------*/
+
+/* -----------------------modal----------------------- */
+/* ----  modal ยืนยัน ตกลง ใช่ร่วมกันหมด----*/
+.modal-alern.show {
+    background-color: rgb(39 39 39 / 28%);
+}
+
+.modal-alern .modal-header {
+    display: none;
+}
+
+.modal-alern .modal-content {
+    border: none;
+    border-radius: 15px;
+    padding: 10px;
+    box-shadow: rgb(149 157 165 / 20%) 0px 8px 24px;
+    width: 80%;
+}
+
+.modal-dialog {
+    top: 30%;
+    display: flex;
+    justify-content: center;
+
+}
+
+.icon-modal {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.icon-frame {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-btn {
+    width: 95px;
+    height: 35px;
+    background-color: #282883;
+    border-radius: 5px;
+}
+
+.modal-cancel-btn {
+    background-color: white;
+    color: #282883;
+    border: 1px solid #282883;
+}
+
+.modal-btn:hover {
+    background-color: #212176;
+}
+
+.modal-cancel-btn:hover {
+    background-color: #F7F7FF;
+    color: #282883;
+}
+
+/* ----  end  modal ยืนยัน ตกลง -----*/
+
+.ellipse-status {
+    width: 9px;
+    height: 9px;
+    background-color: #D9D9D9;
+    border-radius: 50%;
+}
+
+.approval-status {
+    width: 9px;
+    height: 9px;
+    background-color: #189852;
+    border-radius: 50%;
+}
+
+.reject-status {
+    width: 9px;
+    height: 9px;
+    background-color: red;
+    border-radius: 50%;
+}
+
+.pending-approval-status {
+    width: 9px;
+    height: 9px;
+    background-color: #3CB4E0;
+    border-radius: 50%;
+}</style><pg-header/><div pg-connect-action="07ce32d2-8762-47be-bebe-15c4513456ab" style="min-height: 680px;" id="div2" class="page__content bg-color"><div id="div3"><div id="div4" class="page-wrapper header-padding"><div id="div5"><div class="row search-group" id="div28"><div id="div29" class="col-md-5 d-flex"><div class="input-group" id="div10"><div id="div11" class="input-group-prepend"><div style="" class="input-group-text d-flex align-items-center border-none" id="div12"><svg height="16" fill="currentColor" class="bi bi-search" width="16" xmlns="http://www.w3.org/2000/svg" id="svg2" viewbox="0 0 16 16"><path d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001c.03.04.062.078.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1.007 1.007 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0z" id="path2"></path></svg></div></div><input pg-connect-action="75cc5817-5871-4072-b125-edc815147646" class="border-none form-control ng-pristine ng-untouched ng-valid ng-empty ng-valid-maxlength" maxlength="200" placeholder="Search" type="text" id="search_textpa003" ng-model="State.inp_search"></input></div></div></div></div><div class="row" id="div15"><div class="main-card-wrapper" id="div16"><div class="main-card" id="div17"><div id="div80" class="title-card"><label id="text42">ปรับปรุงผลคะแนนสิ้นปีบัญชี</label></div><div class="img-on-card" id="div81"><svg height="127.455" id="svg3" viewbox="0 0 154.752 127.455" width="154.752" xmlns="http://www.w3.org/2000/svg"><g transform="translate(-499.316 -164.122)" id="Group_33973" data-name="Group 33973"><g id="Group_33972" data-name="Group 33972"><g transform="translate(525.955 164.123)" id="Group_32850" data-name="Group 32850"><path transform="translate(0 107.076)" d="M64.056,0c35.377,0,64.056,4.562,64.056,10.189S99.434,20.378,64.056,20.378,0,15.816,0,10.189,28.679,0,64.056,0Z" data-name="Path 57164" fill="#424e83" id="Path_57164"></path><g transform="translate(55.429 -0.001)" data-name="Group 32811" id="Group_32811"><g id="Group_32811-2" transform="translate(28.147 99.362)" data-name="Group 32811"><path fill="#efa459" id="Path_57129" transform="translate(-86.325 -353.549)" d="M93.334,353.549s-4.855,3.877-4.763,4.475-2.245,8.334-2.245,8.334l11.638-3.152v-9.658Z" data-name="Path 57129"></path></g><g id="Group_32812" data-name="Group 32812" transform="translate(36.326 100.84)"><path fill="#ff9c85" d="M86.251,356.07v5.643l-11.077-.607v-5.393Z" data-name="Path 57130" id="Path_57130" transform="translate(-75.174 -355.713)"></path></g><g id="Group_32813" transform="translate(16.822 39.769)" data-name="Group 32813"><path fill="#a37b90" d="M81.83,267.745s-10.875,19.377-10.965,27.017,15.67,32.981,15.67,32.981A28.015,28.015,0,0,0,97.109,329.3c6.292-.2,7.28-.922,7.28-.922s-1.079-54.357-3.6-59.444S81.83,267.745,81.83,267.745Z" id="Path_57131" transform="translate(-70.865 -266.316)" data-name="Path 57131"></path></g><g data-name="Group 32814" id="Group_32814" transform="translate(26.135 50.846)"><path id="Path_57132" fill="#fff" d="M103.115,333.047a.167.167,0,0,0,.165-.175c-1.035-17.767-.668-46.612-.665-46.9a.165.165,0,0,0-.081-.145l-5.526-3.272a.166.166,0,1,0-.169.285l5.443,3.224c-.023,1.854-.34,29.564.667,46.828A.165.165,0,0,0,103.115,333.047Z" data-name="Path 57132" transform="translate(-96.759 -282.53)"></path></g><g data-name="Group 32815" id="Group_32815" transform="translate(25.908 68.788)"><path d="M103.675,313.151a.166.166,0,0,0,.133-.266c-.12-.159-2.951-3.912-4.81-4.085a1.142,1.142,0,0,0-.909.288.744.744,0,0,0-.265.734c.312,1.461,5.239,3.134,5.8,3.32A.174.174,0,0,0,103.675,313.151Zm-4.813-4.026c.034,0,.069,0,.105,0,1.357.127,3.416,2.508,4.228,3.513-1.709-.614-4.84-1.923-5.048-2.891a.414.414,0,0,1,.165-.42A.779.779,0,0,1,98.862,309.125Z" id="Path_57133" fill="#fff" data-name="Path 57133" transform="translate(-97.807 -308.794)"></path></g><g data-name="Group 32816" id="Group_32816" transform="translate(41.722 45.567)"><path id="Path_57134" fill="#fff" data-name="Path 57134" transform="translate(-76.688 -274.803)" d="M81.169,279.278a.166.166,0,0,0,.032-.329c-2.731-.551-4.179-4.007-4.194-4.042a.166.166,0,1,0-.307.126c.061.149,1.528,3.654,4.435,4.242A.192.192,0,0,0,81.169,279.278Z"></path></g><g id="Group_32817" data-name="Group 32817" transform="translate(19.248 104.042)"><path data-name="Path 57135" d="M102.352,360.714s-12.433-.553-12.523-.192-.359,2.821-.359,2.821l-12.044,6.647s-4.134,1.219-4.224,3.291,3.235,2.345,4.314,2.657,22.161.033,24.3-.323C103.43,375.346,102.352,360.714,102.352,360.714Z" id="Path_57135" transform="translate(-73.2 -360.4)" fill="#f7b369"></path></g><g id="Group_32818" data-name="Group 32818" transform="translate(26.484 108.463)"><path id="Path_57136" transform="translate(-91.045 -366.872)" d="M97.3,370.747a.166.166,0,0,0,.1-.3L95.54,369.13l5.4.432a.163.163,0,0,0,.167-.1.166.166,0,0,0-.046-.189l-2.811-2.36a.166.166,0,1,0-.214.253l2.414,2.027-5.486-.44a.166.166,0,0,0-.109.3l1.883,1.336-5.521-.266a.172.172,0,0,0-.174.157.166.166,0,0,0,.158.174l6.087.293Z" data-name="Path 57136" fill="#40507f"></path></g><g transform="translate(27.741 15.73)" id="Group_32819" data-name="Group 32819"><path fill="#fff" id="Path_57137" data-name="Path 57137" transform="translate(-83.282 -231.126)" d="M85.707,234.179,91.14,232l2.293-.876L97.4,232.6,95.326,258.32s-6.258,1.707-10.388-.472S85.707,234.179,85.707,234.179Z"></path></g><g id="Group_32820" transform="translate(38.272 15.779)" data-name="Group 32820"><path id="Path_57138" d="M82.15,233.629c-1.941-1.8-5.1-2.3-6.96-2.431,0,0,.456,12.178-.186,19.673-.363,4.236-.583,7.184-.706,8.949,4.46.11,9.446-.029,9.446-.029S85.022,236.291,82.15,233.629Z" data-name="Path 57138" fill="#68b6d8" transform="translate(-74.298 -231.198)"></path></g><g transform="translate(26.073 15.73)" data-name="Group 32821" id="Group_32821"><path d="M87.242,250.528c.025,4.522.13,8.191.13,8.191a29.439,29.439,0,0,0,4.471,1.05c.01-3.334.1-11.541.633-16.485a38.735,38.735,0,0,1,3.019-11.237l4.83-.87c-.564-.041-1.013-.051-1.272-.051-.155,0-.245,0-.245,0s-6.3.258-9.276,1.847l-.21.113a3.021,3.021,0,0,0-1.128,1.049C87.326,235.7,87.2,244,87.242,250.528Z" data-name="Path 57139" fill="#68b6d8" id="Path_57139" transform="translate(-87.234 -231.126)"></path></g><g data-name="Group 32822" id="Group_32822" transform="translate(44.045 16.862)"><path transform="translate(-58.893 -232.784)" id="Path_57140" d="M58.893,232.784a19.384,19.384,0,0,1,9.761,6.167A23.775,23.775,0,0,1,73.373,249.1a47.376,47.376,0,0,0-6.355-.641c-2.4.025-5.846.309-5.846.309Z" fill="#68b6d8" data-name="Path 57140"></path></g><g transform="translate(30.166 0)" data-name="Group 32823" id="Group_32823"><path data-name="Path 57141" d="M83.557,213.506s-2.627-4.2-.549-5.169,4.634,1.318,4.634,1.318,4.7.309,6.539,2.78-2.443,6.972-2.443,6.972Z" id="Path_57141" transform="translate(-82.208 -208.1)"></path></g><g id="Group_32825" data-name="Group 32825" transform="translate(33.507 12.28)"><g transform="translate(0)" id="Group_32824" data-name="Group 32824"><path fill="#ff9c85" id="Path_57142" data-name="Path 57142" transform="translate(-87.106 -226.076)" d="M92.484,226.076l.366,4.315s-.674,1.306-3.18,1.726a4.491,4.491,0,0,1-2.564-.057l.077-2.208.078-2.153,4.474-1.389Z"></path></g></g><g transform="translate(33.584 12.514)" id="Group_32827" data-name="Group 32827"><g data-name="Group 32826" id="Group_32826" transform="translate(0)"><path transform="translate(-88.74 -226.419)" id="Path_57143" data-name="Path 57143" d="M93.292,226.419a1.441,1.441,0,0,1-.09.427c-.783,2.237-3.384,2.926-4.462,3.115l.078-2.153Z"></path></g></g><g data-name="Group 32829" id="Group_32829" transform="translate(30.826 2.326)"><g transform="translate(0)" id="Group_32828" data-name="Group 32828"><path data-name="Path 57144" d="M84.5,213.328s-1.806,5.6-.659,8.533,3.847,2.18,5.432,1.432a5.466,5.466,0,0,0,2.247-1.832,2.473,2.473,0,0,0,1.644-4.559,2.422,2.422,0,0,0-1.893.45l.66-1.642S87.7,208.129,84.5,213.328Z" id="Path_57144" transform="translate(-83.461 -211.506)" fill="#ff9c85"></path></g></g><g transform="translate(38.813 8.587)" id="Group_32830" data-name="Group 32830"><path transform="translate(-84.59 -220.671)" id="Path_57145" d="M84.756,222.566a.163.163,0,0,0,.107-.04l1.826-1.563a.166.166,0,1,0-.216-.253l-1.825,1.564a.166.166,0,0,0,.108.292Z" data-name="Path 57145"></path></g><g transform="translate(39.275 9.756)" id="Group_32831" data-name="Group 32831"><path transform="translate(-84.672 -222.382)" id="Path_57146" d="M86.146,222.934a.166.166,0,0,0,.027-.33l-1.308-.221a.169.169,0,0,0-.191.136.165.165,0,0,0,.135.191l1.308.221A.132.132,0,0,0,86.146,222.934Z" data-name="Path 57146"></path></g><g id="Group_32832" transform="translate(32.288 7.75)" data-name="Group 32832"><path id="Path_57147" d="M96.16,222a.255.255,0,0,0,.038,0,.167.167,0,0,0,.123-.2,2.238,2.238,0,0,1,.49-2.069.166.166,0,1,0-.23-.238A2.537,2.537,0,0,0,96,221.875.167.167,0,0,0,96.16,222Z" transform="translate(-95.916 -219.444)" data-name="Path 57147"></path></g><g id="Group_32833" transform="translate(31.485 6.991)" data-name="Group 32833"><path transform="translate(-97.716 -218.334)" id="Path_57148" d="M97.883,219.679a.166.166,0,0,0,.163-.137l.187-1.012a.166.166,0,0,0-.327-.06l-.186,1.012a.166.166,0,0,0,.133.193A.157.157,0,0,0,97.883,219.679Z" data-name="Path 57148"></path></g><g id="Group_32834" transform="translate(34.221 6.813)" data-name="Group 32834"><path d="M93.878,219.419a.165.165,0,0,0,.163-.136l.186-1.013a.166.166,0,0,0-.327-.06l-.186,1.013a.165.165,0,0,0,.133.193A.144.144,0,0,0,93.878,219.419Z" transform="translate(-93.712 -218.074)" id="Path_57149" data-name="Path 57149"></path></g><g data-name="Group 32835" transform="translate(30.939 1.275)" id="Group_32835"><path id="Path_57150" transform="translate(-85.552 -209.967)" d="M86.129,214.1a1.827,1.827,0,0,1,1.471-1.006,2.336,2.336,0,0,1,1.769.607,2.658,2.658,0,0,0,1.227,2.692,3.59,3.59,0,0,0,2.655.473l1.029-.469.647-1.617-3.351-3.05-4.153-1.761-1.87,2.01Z" data-name="Path 57150"></path></g><g id="Group_32836" transform="translate(33.58 10.682)" data-name="Group 32836"><path transform="translate(-92.943 -223.737)" id="Path_57151" data-name="Path 57151" d="M93.117,224.99a1.625,1.625,0,0,0,1.5-1.03.166.166,0,1,0-.311-.115,1.3,1.3,0,0,1-1.195.812.166.166,0,0,0,0,.332Z"></path></g><g id="Group_32837" data-name="Group 32837" transform="translate(33.453 16.646)"><path fill="#a37b90" id="Path_57152" d="M88.5,234.575a6.4,6.4,0,0,0,4.328-1.829.166.166,0,1,0-.244-.225,5.881,5.881,0,0,1-5.386,1.564.166.166,0,1,0-.079.322A5.83,5.83,0,0,0,88.5,234.575Z" transform="translate(-86.988 -232.468)" data-name="Path 57152"></path></g><g data-name="Group 32838" transform="translate(33.507 32.54)" id="Group_32838"><path data-name="Path 57153" id="Path_57153" transform="translate(-59.729 -255.733)" fill="#ff9c85" d="M83.77,256.222s2.029,6.373-2.982,9.205-21.058-3.05-21.058-3.05l.879-6.644H74.221S82.176,255.731,83.77,256.222Z"></path></g><g data-name="Group 32839" transform="translate(0 18.807)" id="Group_32839"><path d="M125.362,236.776c-1.415-1.085-3.494.443-2.5,2.043,1.359,2.2,5.775,6.326,8.046,7.144,3.544,1.277,4.452-3.126,4.452-3.126l-4.58-4.4S126.777,237.861,125.362,236.776Z" fill="#ff9c85" id="Path_57154" transform="translate(-122.602 -236.41)" data-name="Path 57154"></path></g><g data-name="Group 32840" id="Group_32840" transform="translate(9.068 22.815)"><path id="Path_57155" d="M110.712,243.915a11.365,11.365,0,0,1-4.248-.1,20.286,20.286,0,0,1-4.283-2.321l-3.505,5.725s3.9,7.673,11.274,8.415a14.515,14.515,0,0,0,11.006-3.059Z" transform="translate(-98.676 -241.498)" fill="#ff9c85" data-name="Path 57155"></path></g><g data-name="Group 32841" transform="translate(19.897 18.744)" id="Group_32841"><path d="M105.766,235.539a27.326,27.326,0,0,1-3.692,3.513c-2.109,1.635-3.444,2.569-3.444,2.569s.967,3.537,2.457,7.713c1.175,3.293,1.974,6.641,1.974,6.641s6.554,1.439,7.02-1.854S105.766,235.539,105.766,235.539Z" data-name="Path 57156" fill="#68b6d8" id="Path_57156" transform="translate(-98.629 -235.539)"></path></g><g id="Group_32842" transform="translate(21.367 29.826)" data-name="Group 32842"><path data-name="Path 57157" d="M103.995,254.346s-3.682-2.62-4.492-2.585-3.939.7-4.113,1.293,2.7,1.293,2.7,1.293a10.171,10.171,0,0,1-2.441,1.66c-1.146.465-4.61.125-4.958.971s.928.787.928.787-1.507.754.232,1.681,9.452,2.782,12.9,1.043S103.995,254.346,103.995,254.346Z" transform="translate(-90.636 -251.76)" fill="#ff9c85" id="Path_57157"></path></g><g transform="translate(22.188 35.664)" id="Group_32843" data-name="Group 32843"><path d="M109.7,261.383c.14,0,.225,0,.241,0a.165.165,0,0,0,.158-.173.175.175,0,0,0-.174-.157,9.657,9.657,0,0,1-3.871-.726.166.166,0,1,0-.135.3A9.779,9.779,0,0,0,109.7,261.383Z" id="Path_57158" transform="translate(-105.821 -260.306)" data-name="Path 57158"></path></g><g transform="translate(28.66 32.245)" data-name="Group 32844" id="Group_32844"><path transform="translate(-99.197 -255.302)" data-name="Path 57159" id="Path_57159" d="M99.362,255.634h2a.166.166,0,1,0,0-.332h-2a.166.166,0,0,0,0,.332Z"></path></g><g data-name="Group 32847" transform="translate(4.775 18.832)" id="Group_32847"><path transform="translate(-125.649 -235.667)" d="M133.8,239.887s-2.229-3.788-3.632-4.115-3.559.094-4.384,1.453,2.528.955,2.528.955,1.467,3.674,3.432,4.088S133.8,239.887,133.8,239.887Z" id="Path_57160" fill="#ff9c85" data-name="Path 57160"></path></g><g transform="translate(8.416 23.323)" data-name="Group 32848" id="Group_32848"><path data-name="Path 57161" id="Path_57161" d="M130.043,244.567a1.176,1.176,0,0,0,.525-.121.166.166,0,1,0-.145-.3c-.971.471-2.4-1.165-2.873-1.837a.166.166,0,1,0-.272.191C127.344,242.6,128.74,244.567,130.043,244.567Z" transform="translate(-127.247 -242.241)"></path></g></g></g><g data-name="Group 32975" transform="translate(499.316 181.443)" id="Group_32975"><g id="Group_32965" data-name="Group 32965"><rect width="65.825" fill="#fff" id="Rectangle_27229" height="35.001" data-name="Rectangle 27229" rx="4.329"></rect></g><g data-name="Group 32966" transform="translate(10.493 8.356)" id="Group_32966"><path d="M568.914,99.152a.143.143,0,0,0,.135-.1l3.447-13.29,5.631,3.831a.141.141,0,0,0,.106.021.14.14,0,0,0,.089-.062l5.636-8.881,13.831,10.04a.138.138,0,0,0,.182-.017l6.964-7.416a.139.139,0,0,0-.2-.19l-6.88,7.328L584,80.358a.138.138,0,0,0-.2.038l-5.638,8.884-5.676-3.861a.14.14,0,0,0-.213.08l-3.4,13.1-4.063-8.916a.138.138,0,0,0-.214-.05l-10.65,8.66a.138.138,0,1,0,.175.215l10.511-8.547,4.151,9.108A.139.139,0,0,0,568.914,99.152Z" data-name="Path 57229" id="Path_57229" fill="#f7b369" transform="translate(-553.9 -80.331)"></path></g><g transform="translate(5.952 5.048)" id="Group_32967" data-name="Group 32967"><path transform="translate(-554.342 -72.711)" id="Path_57230" d="M571.535,96.5a.141.141,0,0,0,.135-.106l4.454-18.641,11.34,8.643a.139.139,0,0,0,.2-.034l7.424-11.367,9.046,5.778a.139.139,0,0,0,.189-.038l5.417-7.8a.139.139,0,0,0-.228-.158l-5.341,7.7-9.049-5.78a.139.139,0,0,0-.191.041l-7.417,11.357L576.122,77.4a.138.138,0,0,0-.131-.02.14.14,0,0,0-.088.1L571.5,95.9l-5.334-13.517a.138.138,0,0,0-.1-.085.136.136,0,0,0-.126.036l-11.56,11.217a.139.139,0,1,0,.193.2l11.411-11.072,5.418,13.734A.138.138,0,0,0,571.535,96.5Z" fill="#5c69a5" data-name="Path 57230"></path></g></g></g><g transform="translate(152.633 129.893)" data-name="Group 32980" id="Group_32980"><g id="Group_32976" transform="translate(390.499 75.108)" data-name="Group 32976"><path fill="#f7b369" d="M395.1,102.28a15.961,15.961,0,0,1-.918-21.4,14.947,14.947,0,0,1,1.066-1.174,15.875,15.875,0,0,1,10.743-4.587,14.527,14.527,0,0,1,1.471.029,1.844,1.844,0,0,1,.206.006c.189.013.386.034.582.056.327.036.654.08.97.14s.624.119.932.186c.04.013.073.017.112.029q.375.091.747.207c.017,0,.033,0,.04.013.145.04.288.089.432.139a.453.453,0,0,1,.176.061c.343.112.685.25,1.024.394.214.09.419.179.633.277a3.441,3.441,0,0,1,.393.193c.126.063.259.128.384.2.25.135.5.278.74.43q.43.271.857.566a15.749,15.749,0,0,1,2.136,1.81,15.968,15.968,0,0,1,3.05,18.07,15.76,15.76,0,0,1-3.2,4.509A15.97,15.97,0,0,1,395.1,102.28Z" id="Path_57235" data-name="Path 57235" transform="translate(-390.499 -75.108)"></path></g><g transform="translate(406.46 76.371)" data-name="Group 32977" id="Group_32977"><path transform="translate(-415.504 -77.087)" id="Path_57236" data-name="Path 57236" d="M429.92,98.638,415.5,91.78l2.939-12.34,3.287-2.353a15.326,15.326,0,0,1,3,1.667,15.6,15.6,0,0,1,2.136,1.813A15.967,15.967,0,0,1,429.92,98.638Z" fill="#a37b90"></path></g><g id="Group_32978" transform="translate(394.179 75.108)" data-name="Group 32978"><path id="Path_57237" fill="#40507f" data-name="Path 57237" transform="translate(-396.265 -75.108)" d="M408.543,91.06,396.265,80.876a14.941,14.941,0,0,1,1.066-1.174,15.875,15.875,0,0,1,10.743-4.587,14.527,14.527,0,0,1,1.471.029Z"></path></g><g id="Group_32979" data-name="Group 32979" transform="translate(405.989 75.108)"><path data-name="Path 57238" transform="translate(-414.766 -75.108)" d="M415.234,91.06l-.469-15.946a14.527,14.527,0,0,1,1.471.029,1.624,1.624,0,0,1,.206.006c.189.013.385.034.582.056.327.036.654.08.97.14s.624.119.932.186c.04.013.073.017.112.029q.375.091.747.207c.017,0,.033,0,.04.013.145.04.288.089.432.139a.453.453,0,0,1,.176.061,14.153,14.153,0,0,1,1.657.671,3.443,3.443,0,0,1,.393.193c.126.063.259.128.384.2.25.135.5.278.74.43q.43.271.857.566Z" fill="#92b4ea" id="Path_57238"></path></g></g></g></svg></div></div></div><div ng-repeat="item in listData" id="div6" class="sub-card-wrapper"><div id="{{item.PERFORMANCE_AGM_PLAN_ID}},{{item.YEARLY}}" class="sub-card" onclick="gotoPA003_S_ListFromPA003_S(this.id)"><div id="div8" class="head-card"><div id="div13" class="date-time d-flex"><div class="icon-clock d-flex align-items-center" id="div14"><img src="./img/61f8bee6-cc45-3641-8a8f-f3af98e9feaf.png" id="img3" class="img-fluid" alt="clock.png" pg-image-id="61f8bee6-cc45-3641-8a8f-f3af98e9feaf.png"/></div><div id="div19" class="text-date ml-2 d-flex"><label id="text3" class="mb-0 text-small-disabled">{{item.UPDATE_DATE}}</label></div></div><div id="div29"><div style="
+    border-radius: 8px;
+    will-change: transform;
+    position: absolute;
+    transform: translate3d(691px, 109px, 0px);
+    top: 8px;
+    left: 0px;
+    border: none;
+" id="div30" class="dropdown-menu"><div id="div31" class="dropdown-item">Edit</div><div class="dropdown-item" id="div32" href="#">Duplicate</div><div id="div33" href="#" class="dropdown-item">Delete</div></div></div></div><div id="div34" style="
+    margin-top: -10px;
+" class="status-card"><div style="
+" class="status-active d-flex align-items-center justify-content-center" ng-if="item.ACTIVE_FLAG == 1" id="div35"><label ng-if="item.ACTIVE_FLAG == 1" id="text4" class="mb-0">Active</label></div><div class="status-inactive d-flex align-items-center justify-content-center" ng-if="item.ACTIVE_FLAG == 0" id="div36"><label id="text7" ng-if="item.ACTIVE_FLAG == 0" class="mb-0">Inactive</label></div></div><div class="detail-card" id="div37"><p class="text-in-card mb-1" id="text8">{{item.YEARLY}}</p></div><div class="footer-card" id="div38"><div id="div39" style="
+    justify-content: space-between;
+" class="sumary-status-card d-flex"><div id="div40" class="d-flex align-items-center"><div class="ellipse-status" id="div41"><span id="text12"></span></div><div class="text-result ml-2" id="div42"><label class="text-small-disabled text-dark" id="text13">-</label></div></div><div class="d-flex" id="div43"><div id="div44" class="icon-all-doc"><svg width="15" viewbox="0 0 11.639 9.857" id="svg2" xmlns="http://www.w3.org/2000/svg" fill="#979797" height="auto"><path data-name="Path 54921" transform="translate(0 -1.99)" id="path3" d="M11.6,8.976a.447.447,0,0,1-.222.593L6.453,11.807a.444.444,0,0,1-.185.04.455.455,0,0,1-.132-.02L.317,10.037A.448.448,0,1,1,.58,9.181l5.657,1.741,4.769-2.168A.445.445,0,0,1,11.6,8.976Zm-5.362.155L.58,7.391a.448.448,0,1,0-.263.856l5.819,1.79a.455.455,0,0,0,.132.02.444.444,0,0,0,.185-.04l4.924-2.238a.448.448,0,1,0-.371-.815ZM0,6.05a.448.448,0,0,1,.273-.435L3.542,4.238c.643-.271.949-.61.949-1.8A.448.448,0,0,1,5.046,2L10.838,3.43a.448.448,0,0,1,.341.435v.068c0,1.324,0,2.2-1.621,2.882-1.085.457-3.08,1.4-3.1,1.409a.445.445,0,0,1-.191.043.455.455,0,0,1-.132-.02L.317,6.456A.448.448,0,0,1,0,6.05Zm1.756-.088L6.233,7.34c.5-.234,2.042-.956,2.977-1.35.99-.417,1.068-.738,1.073-1.774L5.363,3A2.222,2.222,0,0,1,3.89,5.063Z"></path></svg></div><div id="div45" clas="number-doc"><label id="text14" class="text-small-disabled text-dark ml-2">{{item.PA_COUNT}}</label></div></div></div></div></div></div></div></div></div></div><pg-footer/></div>

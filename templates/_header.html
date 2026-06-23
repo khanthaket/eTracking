@@ -1,0 +1,1113 @@
+<header pg-connect-action="c9ab62e7-1bb0-41e0-9832-e95d6b420ced" id="header2" style="background-color: rgba(6, 181, 63, 0.25);" class="page__header"><style>.rotate {
+  transition: transform 0.3s;
+}
+.table-main tbody tr td {
+  /* width: 100%; */
+  min-width: 30em;
+  max-width: 30em;
+  word-wrap: break-word;
+  white-space: wrap;
+  vertical-align: middle;
+  border: 1px solid #d9d9d9;
+  color: #292929;
+  padding: 0.80rem 0.80em !important;
+  /* text-align: left; */
+}
+
+.table-main thead tr th {
+    background-color: #424e83;
+    color: #ffffff;
+    text-align: center;
+    padding: 1.0rem 1.0em !important;
+    word-wrap: break-word;
+    white-space: nowrap;
+    vertical-align: middle;
+    border: 1px solid #d9d9d9;
+}
+.rotate-open {
+  transform: rotate(90deg);
+}
+
+.rotate-close {
+  transform: rotate(0deg);
+}
+/* ----> set modal content modal center <---- */ 
+.content-center { 
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* min-height: calc(100% - (1.75rem * 2)); */
+}
+.btnModalWidthConfirm {
+  width: 100px !important;
+  height: 35px;
+  background-color: #282883;
+  border-radius: 5px;
+  color: #ffffff;
+  cursor: pointer;
+  border: 1px solid #282883;
+}
+.backdrop {
+  backdrop-filter: brightness(0.5);
+}
+
+/* ----> set modal content modal border <---- */
+.content-border {
+  border-radius: 15px !important;
+  box-shadow: 0px 1px 11px 0px rgba(0, 0, 0, 0.1);
+  overflow: unset;
+  padding: 25px;
+}
+
+/* ----> set modal confirm and success <---- */
+.widthModalConAndSuc {
+  max-width: 500px;
+  padding: 10px;
+}
+.containerConAndSuc {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+.contentButtonConAndSuc {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+.btnModalWidthCancel {
+  width: 70px;
+}
+.btnModalWidthConfirm {
+  width: 70px;
+}
+
+.modal-confirm{
+  z-index: 20000 !important;
+}
+.modal-success{
+  z-index: 20000 !important;
+}
+
+:root {
+    --stext-20 : 20px;
+    --stext-19 : 19px;
+    --stext-18 : 18px;
+    --stext-16 : 16px;
+    --stext-15 : 15px;
+    --stext-14 : 14px;
+    --stext-13 : 13px;
+    --stext-12 : 12px;
+    --ftext-regular : "Prompt-Regular" !important;
+    --ftext-medium : "Prompt-Medium" !important;
+    --ftext-semiBold : "Prompt-SemiBold" !important;
+    --ftext-bold : "Prompt-Bold" !important;
+    --main-color :#282883;
+}
+*{
+    /* font-family: var(--ftext-regular) !important; */
+    font-family: var(--ftext-regular);
+}
+.main-card-wrapper {
+    width: 40% !important;
+    height: 220px;
+    padding: 0 15px;
+    margin-top: 24px;
+}
+
+
+.page__content{
+  padding:0em 0px 0px 20em ;
+}
+
+
+/* .page__content{
+  padding:0em 0px 0px 5em ;
+} */
+.ow-back:before {
+    content: "\e005";
+    padding-top: 20px;
+}
+.main-header-16Medium {
+    font-family: var(--ftext-medium) !important;
+    font-size: var(--stext-16);
+}
+.header-14Medium {
+    font-family: var(--ftext-medium) !important;
+    font-size: var(--stext-14);
+}
+.header-15Medium {
+    font-family: var(--ftext-medium) !important;
+    font-size: var(--stext-15);
+}
+.header-input-14Regular {
+    font-family: var(--ftext-regular) !important;
+    font-size: var(--stext-14);
+}
+.text-btn-14Regular {
+    font-family: var(--ftext-regular) !important;
+    font-size: var(--stext-14);
+}
+.text-14Regular {
+    font-family: var(--ftext-regular)!important;
+    font-size: var(--stext-14);
+}
+.text-modal-19Medium {
+    font-family: var(--ftext-medium)!important;
+    font-size: var(--stext-19);
+}
+.text-modal-15Regular {
+    font-family: var(--ftext-regular)!important;
+    font-size: var(--stext-15);
+}
+
+/* .nav_submenu.active{
+  display: block;
+}
+
+.nav_submenu{
+  display: none;
+} */
+
+
+.nav_submenu{
+  display: none;
+}
+.title-frame {
+    padding: 24px 50px;
+    width: 100%;
+    background-color: white;
+    display: flex !important;
+    position: fixed !important;
+    z-index: 500 !important;
+}
+
+.page-detail{
+  padding: 24px 50px 0;
+    height: 100%;
+    margin-top: 4rem !important;
+}
+/* -----------------------Hor--------------------------- */
+.sidebar_horizontal{
+ 
+    padding: 10px 30px;
+    box-shadow: rgb(0 0 0 / 10%) 4px 6px 12px;
+    z-index: 1500;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #fff;
+    height: auto;
+    width: calc(100% - 6em);
+    right: 0;
+    position: absolute;
+}
+.sidebar_horizontal img{
+  width: 45%;
+}
+.user_wrapper{
+  display: flex;
+  align-items: center;
+}
+.profile svg{
+     width: 30px;
+    height: 30px;
+}
+.user_info{
+  padding: 0px 20px;
+}
+.dropdown_profile{
+     background-color: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+    cursor: pointer;
+
+}
+.dropdown_profile:hover{
+  background-color: #F4F4F4;
+}
+.dropdown_profile svg{
+    fill: #2C2C2C;
+    width: 20px;
+    height: 25px;
+}
+.nav_username{
+  position: relative;
+}
+.dropdown_menu{
+  box-shadow: rgb(0 0 0 / 24%) 0px 3px 8px;
+  background-color: #fff;
+    border-radius: 8px;
+    padding: 10px;
+    position: absolute;
+    width: 100%;
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.3s ease;
+        top: 30px;
+        list-style: none !important;
+}
+.dropdown_menu.active{
+  transform: translate(0, 20px);
+    opacity: 1;
+    visibility: visible;
+}
+.dropdown_menu .li_submenu{
+  padding: 10px;
+  font-size: 16px;
+  font-family: Prompt-Regular;
+  cursor: pointer;
+}
+.dropdown_menu .li_submenu:hover{
+  background-color: #F8F8F8;
+  border-radius: 8px;
+  
+}
+/* -----------------------Hor end--------------------------- */
+/* -----------------------vertical Sub menu--------------------------- */
+.nav_submenu{
+  position: fixed;
+    top: 0;
+    bottom: 0;
+    left: 95px;
+    background: #fff;
+    width: 225px;
+    box-shadow: rgb(99 99 99 / 4%) 6px 0px 8px 0px;
+    font-family: var(--ftext-regular);
+    font-size: var(--stext-14);
+    overflow-y: auto;
+    z-index: 1000;
+}
+
+
+
+/* -----------------------End vertical Sub menu--------------------------- */
+
+/* -----------------------vertical Mian Menu--------------------------- */
+
+.sidebar_vertical {
+    width: 6em;
+    height: 100vh;
+    position: fixed;
+    bottom: 0;
+    background-color: #fff;
+    z-index: 2000;
+    box-shadow: rgb(0 0 0 / 10%) 0px 4px 12px;
+    top:0;
+}
+/* li {
+    list-style: none;
+} */
+
+/* -----------------------Menu Nav------------------------------- */
+.sidebar_vertical{
+  justify-content: center;
+  align-items: center;
+  /* display: flex; */
+}
+.navbar__menu{
+  padding: 1em 0px;
+  margin: 10px 0px;
+  height: 100%;
+  display: grid;
+  flex-direction: column;
+  justify-content: space-evenly;
+  overflow: auto;
+}
+.navbar__item{
+  cursor: pointer;
+      display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.wrapper_icon{
+  background-color: #EDEEF6;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 12px;
+    height: 4em;
+    width: 4em;
+        position: relative;
+        border: 1px solid #EDEEF6;
+}
+
+.wrapper_icon svg{
+      width: 25px;
+    height: 25px;
+    fill: #77849E;
+}
+.wrapper_icon ~ span{
+  font-family: Prompt-Regular;
+  color: #4D515D;
+  font-size: 16px;
+  margin-top: 5px;
+
+}
+.navbar__item:hover svg {
+    fill: #282883;
+}
+
+.navbar__item.active .wrapper_icon {
+       border: 4px solid #282883;
+       background-color: #F0F0FD;
+  -webkit-transition:all ease-in 0.3s;/*Chrome*/
+  -moz-transition:all ease-in 0.3s;/*Firefox*/
+  -o-transition:all ease-in 0.3s;/*Opera*/
+  -ms-transition:all ease-in 0.3s;/*Microsoft*/
+}
+.navbar__item.active svg{
+  fill: #282883;
+}
+.navbar__item.active span{
+  font-family: Prompt-Medium;
+  
+
+}
+
+.nav-user{
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.nav-notification{
+  position: relative;
+}
+
+.noti-button{
+  border-radius: 4px;
+  background-color: #FFFFFF;
+  padding: 10px;
+  width: 50px;
+  height: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+
+.noti-button:hover{
+  background-color: #EDEEF6;
+}
+
+.noti-button:hover svg{
+  fill: #282883;
+}
+
+.noti-button svg{
+  fill: #77849E;
+  width: 25px;
+  height: 25px;
+}
+.container-noti{
+  width: 250px;
+  height: 300px;
+  position: absolute;
+  background-color: #FFFFFF;
+  z-index: 1499;
+  border-radius: 8px;
+  margin-top: 20px;
+  padding: 5px;
+  /* box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px; */
+  box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+  display: none;
+}
+
+.container-noti.active{
+  display: block;
+}
+
+.header-noti{
+  padding: 10px;
+  color: #282883;
+}
+
+.detail-noti{
+  /* padding: 10px; */
+  overflow: auto;
+}
+
+.noti-list{
+  display: flex;
+}
+
+.noti-list:hover{
+  background-color: #F5F5F5;
+}
+
+.noti-icon{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+  width: 20%;
+}
+
+.noti-icon svg{
+  width: 20px;
+  height: 20px;
+}
+
+.noti-content{
+  padding: 10px;
+  width: 80%;
+}
+
+.noti-title label{
+  width: 100%;
+  margin-bottom: 0;
+  word-wrap: break-word;
+  white-space: pre-wrap;
+}
+.noti-time label{
+  color: #cccccc;
+  font-size: 12px;
+  width: 100%;
+}
+
+/* ------------------------ul------------------------------ */
+
+
+
+/* ----------------------------------------------- Main Menu by IZE -----------------------------------------------*/
+.wrapper-username{
+  display: none;
+  padding: 2em 0em 1em 0em;
+  /* text-align: center; */
+  font-family: var(--ftext-medium);
+  font-size: var(--stext-18);
+  /* border-bottom: 1px solid #E0E0E0; */
+  margin: 0em 1.5em;
+  align-items: center;
+}
+
+.img-profile{
+  width: 3em;
+  height: 3em;
+  backgroun-color: lightcyan;
+  border-radius: 100%;
+  margin-right: 1em;
+}
+
+.img-profile svg{
+  width: 3em;
+  height: 3em;
+}
+
+.btn-logout{
+  display: none;
+  position: fixed;
+  bottom: 0;
+  padding: 1.5em;
+  width: 100%
+}
+
+.btn-logout button{
+  width: 100%;
+  background: #fff;
+  color: #282883;
+  border: 1px solid #282883;
+}
+
+.btn-logout button:hover{
+  color: #fff;
+  background: #282883;
+}
+
+.nav-hamberger{
+  background-color: #fff;
+  height: 5em;
+  width: 100%;
+  box-shadow: rgba(0, 0, 0, 0.03) 0px 3px 10px;
+  display: none;
+  justify-content: flex-end;
+  align-items: center;
+  padding-right: 2em;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 5000;
+}
+
+.btn-humberger{
+  padding: unset;
+  background: unset;
+  display: flex;
+  align-items: center;
+}
+
+.sidebar-submenu.show-menu, .sub-strategic.show-menu, .sub-kpi.show-menu, .sub-control.show-menu,.sub-risk.show-menu,.sub-file.show-menu,.sub-setting.show-menu{
+    display: block;
+}
+
+.wrapper-strategic .icon-dropdown.rotate, .wrapper-kpi .icon-dropdown.rotate, .wrapper-control .icon-dropdown.rotate, .wrapper-risk .icon-dropdown.rotate, .wrapper-file .icon-dropdown.rotate, .wrapper-setting .icon-dropdown.rotate{
+  -moz-transform: rotate(270deg) !important;
+  -webkit-transform: rotate(270deg) !important;
+  -o-transform: rotate(270deg) !important;
+  transform: rotate(270deg) !important;
+  -moz-transition: all 1s ease !important;
+  -webkit-transition: all 1s ease !important;
+  -o-transition: all 1s ease !important;
+  transition: all 1s ease !important;
+} 
+
+.collapse-submenu{
+  display: none;
+  position: absolute;
+  background-color: transparent;
+  width: 100%;
+  height: 5.5em;
+  z-index: 5000;
+  cursor: pointer;
+}
+
+/* 1 main */
+.sidebar-submenu {
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  /* left: 95px; */
+  background: #fff;
+  width: 225px;
+  box-shadow: rgba(99, 99, 99, 0.04) 6px 0px 8px 0px;
+  font-family: var(--ftext-regular);
+  font-size: var(--stext-14);
+  overflow-y: auto;
+  transition: all 0.5s !important;
+
+}
+
+.sidebar-submenu .nav {
+  padding-left: 0;
+  margin-bottom: 0;
+  list-style: none;
+}
+
+/* 2 หัวข้อเมนู*/
+.sidebar-submenu .nav > li.nav-title {
+  width: 100%;
+  color: #292929;
+  background: #fff;
+}
+
+.sidebar-submenu .nav > li.nav-title .info {
+  font-family: var(--ftext-medium);
+  font-size: 15px;
+}
+
+.nav-title{
+  border-bottom: 1px solid #E0E0E0;
+  margin: .5em 1em;
+  padding: 1.5em .5em;
+  margin-bottom: 1em;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.nav-title .icon-dropdown{
+  display: none !important;
+   -moz-transform: rotate(180deg);
+  -webkit-transform: rotate(180deg);
+  -o-transform: rotate(180deg);
+  transform: rotate(180deg);
+  -moz-transition: all 1s ease;
+  -webkit-transition: all 1s ease;
+  -o-transition: all 1s ease;
+  transition: all 1s ease;
+}
+
+/* 3 sidebar-submenu */
+.sidebar-submenu .nav-link{
+  padding: 1em 1.5em;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.sidebar-submenu .nav > li.nav-header {
+  padding: 10px 20px;
+  line-height: 20px;
+  font-size: 11px;
+  color: #292929;
+}
+
+.sidebar-submenu .nav > li > a {
+  color: #292929;
+  -moz-transition: all 0.5s ease;
+  -webkit-transition: all 0.5s ease;
+  -o-transition: all 0.5s ease;
+  transition: all 0.5s ease;
+}
+
+.sidebar-submenu .nav > li.nav-item:hover:not(.nav-header) {
+  background: #fff;
+  transition-duration: 0.2s;
+}
+
+.sidebar-submenu .nav > li > a:hover {
+  transition-duration: 0.6s;
+  color: #292929;
+  font-family: var(--ftext-medium);
+}
+
+.sidebar-submenu .no-sub > a.nav-link:focus {
+  transition-duration: 0.6s;
+  color: #292929;
+  font-family: var(--ftext-medium);
+  border-right: 0.4em solid #282883;
+}
+
+.sidebar-submenu .nav > li > .sub {
+  background: #fff;
+  list-style: none;
+  margin-left: -1em;
+}
+
+.sidebar-submenu .nav > li > .sub a {
+  color: #292929;
+  padding-left: 6px;
+}
+
+.sidebar-submenu .nav > li > .sub a:hover {
+  transition-duration: 0.6s;
+  color: #292929;
+  font-family: var(--ftext-medium);
+}
+
+.sidebar-submenu .nav > li > .sub a:focus {
+  transition-duration: 0.6s;
+  color: #292929;
+  font-family: var(--ftext-medium);
+  border-right: 0.4em solid #282883;
+}
+
+.sidebar-submenu .sub {
+  position: relative;
+}
+
+
+/* ลูกศร */
+.sidebar-submenu .has-sub > a.nav-link[aria-expanded=false] .icon-arrow {
+  -moz-transform: rotate(180deg);
+  -webkit-transform: rotate(180deg);
+  -o-transform: rotate(180deg);
+  transform: rotate(180deg);
+  -moz-transition: all 1s ease;
+  -webkit-transition: all 1s ease;
+  -o-transition: all 1s ease;
+  transition: all 1s ease;
+}
+
+.sidebar-submenu .has-sub > a.nav-link[aria-expanded=true] .icon-arrow{
+  -moz-transform: rotate(270deg);
+  -webkit-transform: rotate(270deg);
+  -o-transform: rotate(270deg);
+  transform: rotate(270deg);
+  -moz-transition: all 1s ease;
+  -webkit-transition: all 1s ease;
+  -o-transition: all 1s ease;
+  transition: all 1s ease;
+  background-color: #F8F8FF;
+}
+
+/*end ลูกศร */
+
+.collapse:active{
+  border-right: 5px solid #282883;
+}
+
+.sidebar-submenu .nav > li > a:focus, 
+.sidebar-submenu .has-sub > a.nav-link[aria-expanded=true]  {
+  color: #292929;
+  background: #F8F8FF;
+  font-family: var(--ftext-medium);
+  /* border-right: 5px solid #282883; */
+
+
+}
+.nav-item.active > a.nav-link {
+  color: #292929;
+  background: #F8F8FF;
+  font-family: var(--ftext-medium);
+  border-right: 5px solid #282883;
+}
+
+
+
+/* ipad */
+@media (min-width: 768px) and (max-width: 1024px) {
+  .page__content{
+    padding: 6em 0px 0px 6em;
+  }
+
+
+  
+  .nav_submenu{
+    background-color: unset !important;
+    box-shadow: unset !important;
+  }
+
+ /* .sidebar_horizontal {
+    display: none;
+  } */
+
+  .nav-hamberger, .wrapper-username{
+    display: flex !important;
+  }
+
+  .collapse-submenu, .btn-logout{
+  display: block;
+}
+
+.btn-logout {
+    display: none;
+    position: fixed;
+    bottom: 0;
+    padding: 1.5em;
+    width: 90% !important;
+}
+
+ .sidebar-submenu{
+    display: none;
+    width: 90% !important;
+    /* left: 0 !important; */
+    margin-top: 5em !important;
+    box-shadow: unset !important;
+    /* padding: 1.5em 0em 1.5em 6.7em; */
+  }
+
+  .list-menu{
+    /* display: none; */
+    padding: 0.5em !important;
+  }
+
+  .nav-title{
+   margin: 0em 1.5em !important;
+   padding: 2em .5em !important;
+  }
+
+  .nav-title .icon-dropdown{
+    display: inline-block !important;
+  }
+}
+
+/* mobile */
+@media (min-width: 200px) and (max-width: 767px){
+   
+ .collapse-submenu{
+  /* display: none; */
+  position: absolute;
+  background-color: transparent;
+  width: 100%;
+  height: 5.5em;
+  z-index: 5000;
+  cursor: pointer;
+}
+.btn-logout {
+    display: none;
+    position: fixed;
+    bottom: 0;
+    padding: 1.5em;
+    width: 80% !important;
+}
+
+  .sidebar-submenu {
+    display: none;
+    width: 80% !important;
+    left: 20% !important;
+    margin-top: 5em !important;
+    box-shadow: unset !important;
+    /* padding: 1.5em 0em 1.5em 6.7em; */
+}
+  .nav-hamberger, .wrapper-username{
+    display: flex !important;
+  }
+
+.navbar__menu {
+  position: absolute;
+  width: 100%;
+}
+
+.navbar__item {
+  position: relative;
+  list-style: none;
+  border-radius: 10px;
+  height: 4em;
+  width: 4em;
+  margin: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.navbar__item:hover {
+   /* background-color: #282883;  */
+  color: #ffffff;
+}
+ 
+
+
+
+.point_out  {
+  font-weight: 600;
+  position: absolute;
+  left: 100px;
+  white-space: nowrap;
+  visibility: hidden; 
+  opacity: 0; 
+  transition: 0.3s;
+}
+
+.point_out:before {
+  content: '';
+  position: absolute;
+  left: -20px;
+  transition: 0.4s;
+  border-top: 10px solid transparent;
+  border-right: 20px solid #282883;
+  border-bottom: 10px solid transparent;
+}
+
+.navbar__item:hover .point_out {
+  visibility: visible;
+  opacity: 1;
+  padding: 20px;
+  background-color: #282883;
+  border-radius: 10px;
+  box-shadow: 10px 0 50px rgba(0, 0, 0, 0.2);
+  color: #ffffff;
+} 
+
+  .sidebar_vertical {
+    width: 5em;
+    height: 100vh;
+    position: fixed;
+    bottom: 0;
+    background-color: #fff;
+    z-index: 2000;
+    box-shadow: rgb(0 0 0 / 10%) 0px 4px 12px;
+    top: 0;
+}
+.navbar__menu {
+    padding: 1em 0px;
+    margin: 10px 0px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+}
+ .page__content{
+    padding: 6em 0px 0px 5em !important ;
+  }
+
+.nav_submenu{
+    background-color: unset !important;
+    box-shadow: unset !important;
+  }
+
+ .sidebar_horizontal {
+    display: none;
+  }
+
+  .nav-hamberger,.wrapper-username{
+    display: flex;
+  }
+
+  .collapse-submenu, .btn-logout{
+  display: block;
+}
+/* .nav-hamberger{
+  background-color: #fff;
+  height: 5em;
+  width: 100%  !important;
+  box-shadow: rgba(0, 0, 0, 0.03) 0px 3px 10px;
+  display: none;
+  justify-content: flex-end;
+  align-items: center;
+  padding-right: 2em;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 5000;
+} */
+
+  /* .sidebar-submenu{
+    display: none;
+    width: 100% !important;
+    left: 0 !important;
+    margin-top: 5em !important;
+    box-shadow: unset !important;
+  } */
+
+  .list-menu{
+    /* display: none; */
+    padding: 0.5em !important;
+  }
+
+  .nav-title{
+   margin: 0em 1.5em !important;
+   padding: 2em .5em !important;
+  }
+
+  .nav-title .icon-dropdown{
+    display: inline-block !important;
+  }
+
+
+/* 
+  .tooltip {
+    position: relative;
+    display: inline-block;
+  }
+.tooltip[data-title]:hover:after {
+  content: attr(data-title);
+  padding: 4px 8px;
+  color: #fff;
+  position: absolute;
+  left: 0;
+  top: 110%;
+  white-space: nowrap;  
+  border-radius: 5px;  
+  background:#000;
+} */
+
+}
+
+/*Start Preloader Please wait*/
+
+.spinner {
+    width: 40px;
+    height: 40px;
+    position: relative;
+    margin: auto;
+}
+
+.double-bounce1,
+.double-bounce2 {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    background-color: #fff;
+    opacity: 0.6;
+    position: absolute;
+    top: 0;
+    left: 0;
+    -webkit-animation: sk-bounce 2s infinite ease-in-out;
+    animation: sk-bounce 2s infinite ease-in-out;
+}
+
+.double-bounce2 {
+    -webkit-animation-delay: -1s;
+    animation-delay: -1s;
+}
+
+@-webkit-keyframes sk-bounce {
+    0%,
+    100% {
+        -webkit-transform: scale(0);
+    }
+    50% {
+        -webkit-transform: scale(1);
+    }
+}
+
+@keyframes sk-bounce {
+    0%,
+    100% {
+        transform: scale(0);
+        -webkit-transform: scale(0);
+    }
+    50% {
+        transform: scale(1);
+        -webkit-transform: scale(1);
+    }
+}
+
+.pg-loading-logo {
+    display: none;
+}
+
+.pg-loading-logo {
+    display: none;
+}
+
+.sub-card-detail{
+  height: 100%;
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+}
+.line-clamp {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;  
+  overflow: hidden;
+}
+/*End Preloader Please wait*/
+
+
+
+
+/* -------- สี Scrollbar Color -------- */
+::-webkit-scrollbar {
+  height: 0.5em;
+  width: 0.5em;
+  padding-top: 5px;
+  padding-bottom: 5px;
+}
+ 
+::-webkit-scrollbar-track {
+  background-color: #f2f2f2 !important;
+}
+ 
+::-webkit-scrollbar-thumb {
+  background: #282883 !important;
+  border-radius: 10px;
+}
+ 
+::-webkit-scrollbar-thumb:hover {
+  background: #282883 !important;
+}
+/* --------end Scrollbar Color -------- */</style><div style="" class="sidebar_horizontal" id="sidebar_horizontal"><div id="div16"><img alt="logo.png" id="img2" src="./img/4d46a5cc-8f6e-3f01-a5c5-fe992b794a21.png" class="img-fluid" pg-image-id="4d46a5cc-8f6e-3f01-a5c5-fe992b794a21.png"/></div><div class="nav-user" id="div28"><div class="nav-notification" id="div29"><div class="noti-button" onclick="showNotificationContainer()" id="div30"><svg viewbox="0 0 16 16" xmlns="http://www.w3.org/2000/svg" fill="#28a745" class="bi bi-bell-fill" id="svg9"><path id="path15" d="M8 16a2 2 0 0 0 2-2H6a2 2 0 0 0 2 2zm.995-14.901a1 1 0 1 0-1.99 0A5.002 5.002 0 0 0 3 6c0 1.098-.5 6-2 7h14c-1.5-1-2-5.902-2-7 0-2.42-1.72-4.44-4.005-4.901z"></path></svg></div><div class="container-noti" id="container_noti"><div id="div32" class="header-noti"><label id="text14">การแจ้งเตือน (<span id="count_noti">0</span>)</label></div><div id="div33" class="detail-noti"><div ng-repeat="item in notiList" id="div34" class="noti-list"><div id="div35" class="noti-icon"><svg xmlns="http://www.w3.org/2000/svg" id="svg10" viewbox="0 0 16 16" ng-if="item.STATUS == &#x27;success&#x27;" fill="#28a745" class="bi bi-check-circle-fill"><path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0zm-3.97-3.03a.75.75 0 0 0-1.08.022L7.477 9.417 5.384 7.323a.75.75 0 0 0-1.06 1.06L6.97 11.03a.75.75 0 0 0 1.079-.02l3.992-4.99a.75.75 0 0 0-.01-1.05z" id="path16"></path></svg><svg height="16" fill="#007bff" ng-if="item.STATUS == &#x27;waiting&#x27;" width="16" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 16 16" id="svg11" class="bi bi-clock-fill"><path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0zM8 3.5a.5.5 0 0 0-1 0V9a.5.5 0 0 0 .252.434l3.5 2a.5.5 0 0 0 .496-.868L8 8.71V3.5z" id="path17"></path></svg><svg fill="#ffc107" class="bi bi-exclamation-circle-fill" width="16" ng-if="item.STATUS == &#x27;warning&#x27;" viewbox="0 0 16 16" height="16" xmlns="http://www.w3.org/2000/svg" id="svg12"><path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0zM8 4a.905.905 0 0 0-.9.995l.35 3.507a.552.552 0 0 0 1.1 0l.35-3.507A.905.905 0 0 0 8 4zm.002 6a1 1 0 1 0 0 2 1 1 0 0 0 0-2z" id="path18"></path></svg></div><div id="div36" class="noti-content"><div id="div37" class="noti-title"><label id="text15">{{item.NOTI_TITLE}}</label></div><div id="div38" class="noti-time"><label id="text16">{{item.NOTI_DATE}}</label></div></div></div></div></div></div><div class="nav_username" id="div17"><div id="div18" class="user_wrapper" style="
+    display: flex;
+"><div id="div19" class="profile"><svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 64 64" width="512" height="512" id="svg7"><g id="User"><circle id="circle2" r="31" cx="32" fill="#e6ecff" cy="32"></circle><g fill="#4294ff" id="g2"><path d="m56.877 50.4748a31.0647 31.0647 0 0 0 -49.7651-.0156 30.9669 30.9669 0 0 0 49.7651.0156z" id="path13"></path><circle cy="22" r="12" cx="32" id="circle3"></circle></g></g></svg></div><div id="div20" class="user_info"><div id="div21"><label id="text10" ng-bind="State.fullName">Name Lastname</label></div><div id="div22"><label id="text11" ng-bind="State.positionName">Position</label></div></div><div pg-connect-action="54253ea5-9ec3-49b8-8037-62db677899f0" class="dropdown_profile" id="div23"><svg width="512" viewbox="0 0 24 24" id="svg8" xmlns="http://www.w3.org/2000/svg" height="512"><g data-name="16" id="_16"><path d="m12 16a1 1 0 0 1 -.71-.29l-6-6a1 1 0 0 1 1.42-1.42l5.29 5.3 5.29-5.29a1 1 0 0 1 1.41 1.41l-6 6a1 1 0 0 1 -.7.29z" id="path14"></path></g></svg></div></div><ul style="
+" id="ul6" class="dropdown_menu"><li onclick="onclickMenuLogout(this)" id="li9" class="li_submenu" style="
+">ออกจากระบบ
+</li></ul></div></div></div><div class="sidebar_vertical" id="sidebar_vertical"><ul class="navbar__menu" id="ul2" style="
+"><li id="Home" style="" pg-ref="Home" class="navbar__item" pg-link-route="4e463941-decd-43e5-a622-84c4ab8a6795"><div id="div3" style="
+" class="wrapper_icon"><svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 512 512" height="512pt" style="
+" id="svg2" width="512pt"><path d="m498.195312 222.695312c-.011718-.011718-.023437-.023437-.035156-.035156l-208.855468-208.847656c-8.902344-8.90625-20.738282-13.8125-33.328126-13.8125-12.589843 0-24.425781 4.902344-33.332031 13.808594l-208.746093 208.742187c-.070313.070313-.140626.144531-.210938.214844-18.28125 18.386719-18.25 48.21875.089844 66.558594 8.378906 8.382812 19.445312 13.238281 31.277344 13.746093.480468.046876.964843.070313 1.453124.070313h8.324219v153.699219c0 30.414062 24.746094 55.160156 55.167969 55.160156h81.710938c8.28125 0 15-6.714844 15-15v-120.5c0-13.878906 11.289062-25.167969 25.167968-25.167969h48.195313c13.878906 0 25.167969 11.289063 25.167969 25.167969v120.5c0 8.285156 6.714843 15 15 15h81.710937c30.421875 0 55.167969-24.746094 55.167969-55.160156v-153.699219h7.71875c12.585937 0 24.421875-4.902344 33.332031-13.808594 18.359375-18.371093 18.367187-48.253906.023437-66.636719zm0 0" id="path2"></path></svg></div><span id="text2" class="point_out">Home</span></li><li onclick="menuClick(this.id)" id="SM003_S" class="navbar__item divMenuSM"><div class="wrapper_icon" id="div4" style="
+"><svg height="512" enable-background="new 0 0 511.883 511.883" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 511.883 511.883" id="Layer_1" width="512"><path id="path3" d="m256.167 511.883c65.24 0 124.849-24.528 170.125-64.829l-180.731-180.731c-2.813-2.813-4.394-6.628-4.394-10.606v-255.717c-134.295 7.794-241.167 119.502-241.167 255.716 0 141.251 114.917 256.167 256.167 256.167z"></path><path d="m292.38 270.716 155.125 155.125c37.19-41.781 60.933-95.77 64.378-155.125z" id="path4"></path><path d="m271.167 240.716h240.716c-7.506-129.33-111.387-233.21-240.716-240.716z" id="path5"></path></svg></div><span id="text3" class="point_out">ยุทธศาสตร์</span></li><li pg-ref="RM001_S" pg-link-route="1ab2a237-0c1d-4f07-92fb-501d2b83144f" id="RM001_S" class="navbar__item divMenuRM"><div id="div5" style="
+" class="wrapper_icon"><svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 24 24" id="svg3" width="512" height="512"><path id="path6" d="m20.9808 3.02084c-.87-.87-2.1-1.21-3.29-.91l-9.79996 2.45c-1.65.41-2.92 1.69-3.33 3.33l-2.45 9.80996c-.3 1.19.04 2.42.91 3.29.66.65 1.53 1.01 2.43 1.01.28 0 .57-.03.85-.11l9.80996-2.45c1.64-.41 2.92-1.68 3.33-3.33l2.45-9.80996c.3-1.19-.04-2.42-.91-3.28zm-8.98 12.85996c-2.13996 0-3.87996-1.74-3.87996-3.88 0-2.13996 1.74-3.87996 3.87996-3.87996 2.14 0 3.88 1.74 3.88 3.87996 0 2.14-1.74 3.88-3.88 3.88z"></path></svg></div><span id="text4" class="point_out">ความเสี่ยง</span></li><li id="IC001_S" class="navbar__item divMenuIC" pg-link-route="2a9ec76d-76d6-4611-a5f5-c9ffde3e9fb4" pg-ref="IC001_S"><div class="wrapper_icon" id="div6" style="
+"><svg height="512" width="512" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 512 512" enable-background="new 0 0 512 512" id="Capa_1"><path id="path7" d="m330 150c-19.299 0-35-15.701-35-35v-115h-179c-30.327 0-55 24.673-55 55v402c0 30.327 24.673 55 55 55h280c30.327 0 55-24.673 55-55v-307zm-187 210h72.72c8.284 0 15 6.716 15 15s-6.716 15-15 15h-72.72c-8.284 0-15-6.716-15-15s6.716-15 15-15zm-15-65c0-8.284 6.716-15 15-15h220c8.284 0 15 6.716 15 15s-6.716 15-15 15h-220c-8.284 0-15-6.716-15-15zm235-95c8.284 0 15 6.716 15 15s-6.716 15-15 15h-220c-8.284 0-15-6.716-15-15s6.716-15 15-15z"></path><path id="path8" d="m325 115c0 2.757 2.243 5 5 5h114.314c-2.744-5.066-6.274-9.719-10.515-13.732l-96.423-91.222c-3.742-3.54-7.91-6.493-12.375-8.825v108.779z"></path></svg></div><span id="text5" class="point_out">ควบคุมภายใน</span></li><li id="PA001_S" pg-ref="PA001_S" pg-link-route="755caee8-fbc1-4e31-8025-76a524799f5d" class="navbar__item divMenuPA"><div id="div7" style="
+" class="wrapper_icon"><svg width="512" id="svg4" height="512" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 24 24"><path d="m7 13v9a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1-1v-9a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1zm7-12h-4a1 1 0 0 0 -1 1v20a1 1 0 0 0 1 1h4a1 1 0 0 0 1-1v-20a1 1 0 0 0 -1-1zm8 5h-4a1 1 0 0 0 -1 1v15a1 1 0 0 0 1 1h4a1 1 0 0 0 1-1v-15a1 1 0 0 0 -1-1z" id="path9"></path></svg></div><span class="point_out" id="text6">PA</span></li><li pg-ref="IM001_S_Import_Strategy" id="File_001" pg-link-route="c0b6792a-a55a-4636-b941-b213af322032" class="navbar__item divMenuIM"><div id="div8" class="wrapper_icon" style="
+"><svg id="svg5" viewbox="0 0 48 48" height="512" xmlns="http://www.w3.org/2000/svg" width="512"><g data-name="Open Folder" id="Open_Folder-2"><path d="m47.6205 18.5394a2.9866 2.9866 0 0 0 -2.622-1.5394h-28.4262a4.4293 4.4293 0 0 0 -4.2523 3.1891l-5.6265 19.2909a4.889 4.889 0 0 1 -4.6935 3.52h35.7478a4.89 4.89 0 0 0 4.6944-3.5208l5.4014-18.5183a3.1406 3.1406 0 0 0 -.2231-2.4215z" id="path10"></path><path id="path11" d="m4.77 38.92 5.63-19.29a6.45 6.45 0 0 1 6.17-4.63h25.43v-1a4 4 0 0 0 -4-4h-15.2443a2.0053 2.0053 0 0 1 -1.5557-.74l-1.9657-2.4171a4.9941 4.9941 0 0 0 -3.8743-1.8429h-11.36a4 4 0 0 0 -4 4v30a2 2 0 0 0 2 2 2.895 2.895 0 0 0 2.77-2.08z"></path></g></svg></div><span class="point_out" id="text7">ไฟล์</span></li><li id="PGSurveyDashboard" onclick="goToSurveyDashborad()" class="navbar__item divMenuSetting"><div style="" class="wrapper_icon" id="div9"><svg id="svg13" version="1.1" preserveaspectratio="xMidYMid meet" viewbox="0 0 36 36" xmlns:xlink="http://www.w3.org/1999/xlink" fill="#000000" xmlns="http://www.w3.org/2000/svg" style="
+    width: 35px;
+    height: 35px;
+"><g stroke-width="0" id="SVGRepo_bgCarrier"></g><g stroke-linecap="round" stroke-linejoin="round" id="SVGRepo_tracerCarrier"></g><g id="SVGRepo_iconCarrier"><title id="title2">pie-chart-line</title><path class="clr-i-outline clr-i-outline-path-1" id="path19" d="M 32 5 L 4 5 C 2.895 5 2 5.895 2 7 L 2 29 C 2 30.105 2.895 31 4 31 L 32 31 C 33.105 31 34 30.105 34 29 L 34 7 C 34 5.895 33.105 5 32 5 Z M 4 29 L 4 7 L 32 7 L 32 29 Z"></path><path id="path20" d="M 17 27 C 12.582 27 9 23.418 9 19 C 9 14.582 12.582 11 17 11 L 17 19 L 25 19 C 25 23.418 21.418 27 17 27 Z M 23.247 20.4 L 15.4 20.4 L 15.4 12.802 C 12.64 13.513 10.601 16.018 10.6 19 C 10.6 22.535 13.465 25.4 17 25.4 C 20.054 25.401 22.608 23.261 23.247 20.4 Z" class="clr-i-outline clr-i-outline-path-2"></path><path class="clr-i-outline clr-i-outline-path-3" d="M 19 9 C 23.418 9 27 12.582 27 17 L 19 17 Z M 25.198 15.4 C 24.62 13.15 22.849 11.38 20.6 10.801 L 20.6 15.4 Z" id="path21"></path><rect height="36" x="0" y="0" id="rect2" fill-opacity="0" width="36"></rect></g></svg></div><span id="text8" class="point_out">แบบสอบถาม</span></li><li id="Setting_001" pg-link-route="c1e2e91f-d431-4066-815f-62957f92f6fe" pg-ref="SM007_2_S" class="navbar__item divMenuSetting"><div style="
+" id="div9" class="wrapper_icon"><svg viewbox="0 0 32 32" xmlns="http://www.w3.org/2000/svg" id="svg6" height="512" width="512"><g id="Layer_2" data-name="Layer 2"><path id="path12" d="m29.21 11.84a3.92 3.92 0 0 1 -3.09-5.3 1.84 1.84 0 0 0 -.55-2.07 14.75 14.75 0 0 0 -4.4-2.55 1.85 1.85 0 0 0 -2.09.58 3.91 3.91 0 0 1 -6.16 0 1.85 1.85 0 0 0 -2.09-.58 14.82 14.82 0 0 0 -4.1 2.3 1.86 1.86 0 0 0 -.58 2.13 3.9 3.9 0 0 1 -3.25 5.36 1.85 1.85 0 0 0 -1.62 1.49 14.14 14.14 0 0 0 -.28 2.8 14.32 14.32 0 0 0 .19 2.35 1.85 1.85 0 0 0 1.63 1.55 3.9 3.9 0 0 1 3.18 5.51 1.82 1.82 0 0 0 .51 2.18 14.86 14.86 0 0 0 4.36 2.51 2 2 0 0 0 .63.11 1.84 1.84 0 0 0 1.5-.78 3.87 3.87 0 0 1 3.2-1.68 3.92 3.92 0 0 1 3.14 1.58 1.84 1.84 0 0 0 2.16.61 15 15 0 0 0 4-2.39 1.85 1.85 0 0 0 .54-2.11 3.9 3.9 0 0 1 3.13-5.39 1.85 1.85 0 0 0 1.57-1.52 14.5 14.5 0 0 0 .26-2.53 14.35 14.35 0 0 0 -.25-2.67 1.83 1.83 0 0 0 -1.54-1.49zm-8.21 4.16a5 5 0 1 1 -5-5 5 5 0 0 1 5 5z"></path></g></svg></div><span class="point_out" id="text8">Setting</span></li></ul></div><div id="div2" class="nav_submenu"><nav id="nav2" class="sidebar sidebar-submenu active" style="
+    display: none;
+" data-toggle="pill"><div style="
+" id="div10"><ul class="nav" id="ul2"><li id="li2" class="nav-profile nav-title"><label id="div4" class="info m-0">ยุทธศาสตร์</label></li></ul><ul id="ul3" class="nav flex-column"><li id="SM003_S" onclick="redirectPage(this.id)" class="nav-item no-sub"><a href="javascript:;" class="nav-link" id="a2">กำหนดแผนที่ยุทธศาสตร์</a></li><li class="nav-item has-sub" id="li5"><a aria-expanded="false" class="nav-link collapsed" aria-controls="sub1" href="#sub1" data-toggle="collapse" id="a4">ผลลัพธ์ที่สำคัญ<span id="text28" class="ow ow-back icon-arrow"></span></a><ul style="" id="sub1" class="sub collapse"><li id="SM003_1_S" onclick="redirectPage(this.id)" class="nav-item"><a id="a5" href="javascript:;" class="nav-link">กำหนดผลลัพธ์ที่สำคัญ</a></li><li onclick="redirectPage(this.id)" id="SM005_S" class="nav-item"><a class="nav-link" id="a5" href="javascript:;">รายงานผลลัพธ์ที่สำคัญ</a></li></ul></li><li id="li11" class="nav-item has-sub"><a style="
+" href="#sub2" id="a10" class="nav-link" aria-controls="sub2" aria-expanded="false" data-toggle="collapse">ตัวชี้วัดกลยุทธ์<span id="text28" class="ow ow-back icon-arrow"></span></a><ul id="sub2" class="sub collapse" style=""><li id="SM003_2_S" onclick="redirectPage(this.id)" class="nav-item"><a id="a11" class="nav-link" href="javascript:;">กำหนดตัวชี้วัดกลยุทธ์</a></li><li id="SM005_1_S" onclick="redirectPage(this.id)" class="nav-item"><a class="nav-link" href="javascript:;" id="a11">รายงานตัวชี้วัดกลยุทธ์</a></li></ul></li><li class="nav-item has-sub" id="li17"><a id="a16" aria-expanded="false" data-toggle="collapse" href="#sub3" aria-controls="sub3" class="nav-link">แผนงาน/โครงการ<span id="text28" class="ow ow-back icon-arrow"></span></a><ul class="sub collapse" id="sub3"><li onclick="redirectPage(this.id)" class="nav-item" id="SM004_S"><a class="nav-link" href="javascript:;" id="a17">กำหนดแผนงาน/โครงการ</a></li><li id="SM006_S" onclick="redirectPage(this.id)" class="nav-item"><a id="a21" class="nav-link" href="javascript:;">รายงานแผนงาน/โครงการ</a></li></ul></li></ul></div><div style="
+    display: none;
+" id="div14"><ul class="nav" id="ul4"><li id="li4" class="nav-profile nav-title"><label id="text9" class="info m-0">ยุทธศาสตร์</label></li></ul><ul class="nav flex-column" id="ul5"><li class="nav-item {{item.class}}" ng-repeat="item in menu" id="li20"><a data-toggle="collapse" class="nav-link" onclick="redirectPage(this.id)" aria-expanded="false" id="{{item.MENU_CODE}}" aria-controls="sub{{$index}}">{{item.MENU_DESC}}<span class="ow ow-back icon-arrow" id="text12" ng-if="item.class == &#x27;has-sub&#x27;"></span></a><ul class="sub" id="sub{{$index}}" ng-if="item.class == &#x27;has-sub&#x27;"><li ng-repeat="subitem in item.SUBMENU" class="nav-item" id="li21"><a onclick="redirectPage(this.id)" id="{{subitem.SUBMENU_CODE}}" class="nav-link">{{subitem.SUBMENU_DESC}}</a></li></ul></li></ul></div><div id="div11" style="
+    display: none;
+"><ul class="nav" id="ul2"><li id="li2" class="nav-profile nav-title"><label class="info m-0" id="div4">ตัวชี้วัดการดำเนินงานทุนหมุนเวียน</label></li></ul><ul id="ul3" class="nav flex-column"><li class="nav-item no-sub" id="li3"><a class="nav-link" href="javascript:;" id="a2">กำหนดตัวชี้วัดการดำเนินงานทุนหมุนเวียน (PA)</a></li><li id="li3" class="nav-item no-sub"><a id="a2" class="nav-link" href="javascript:;">รายงานตัวชี้วัดการดำเนินงานทุนหมุนเวียน (PA)</a></li><li id="li3" class="nav-item no-sub"><a href="javascript:;" class="nav-link" id="a2">ปรับปรุงคะแนนสิ้นปีบัญชี</a></li></ul></div><div style="
+    display: none;
+" id="div12"><ul class="nav" id="ul2"><li id="li2" class="nav-profile nav-title"><label id="div4" class="info m-0">ควบคุมภายใน</label></li></ul><ul class="nav flex-column" id="ul3"><li class="nav-item no-sub" id="li3"><a id="a2" class="nav-link" href="javascript:;">กำหนดจุดอ่อนการควบคุมภายใน</a></li><li class="nav-item has-sub" id="li5"><a aria-expanded="false" data-toggle="collapse" class="nav-link collapsed" aria-controls="sub4" href="#sub4" id="a4">แผนปรับปรุงการควบคุมภายใน<span class="ow ow-back icon-arrow" id="text28"></span></a><ul id="sub4" style="" class="sub collapse"><li id="li6" class="nav-item"><a id="a5" class="nav-link" href="javascript:;">แผนปรับปรุงการควบคุมภายใน</a></li><li class="nav-item" id="li6"><a href="javascript:;" id="a5" class="nav-link">รายงานผลแผนปรับปรุงการควบคุมภายใน</a></li></ul></li></ul></div><div id="div13" style="
+    display: none;
+"><ul id="ul2" class="nav"><li class="nav-profile nav-title" id="li2"><label id="div4" class="info m-0">ความเสี่ยง</label></li></ul><ul id="ul3" class="nav flex-column"><li id="li5" class="nav-item has-sub"><a aria-controls="sub5" href="#sub5" id="a4" data-toggle="collapse" aria-expanded="false" class="nav-link collapsed">กำหนดความเสี่ยงองค์กร<span class="ow ow-back icon-arrow" id="text28"></span></a><ul id="sub5" style="" class="sub collapse"><li class="nav-item" id="li6"><a href="javascript:;" class="nav-link" id="a5">กำหนดความเสี่ยงองค์กร</a></li><li class="nav-item" id="li6"><a class="nav-link" href="javascript:;" id="a5">รายงานความเสี่ยงองค์กร</a></li></ul></li><li class="nav-item has-sub" id="li11"><a style="
+" data-toggle="collapse" aria-expanded="false" href="#sub6" id="a10" aria-controls="sub6" class="nav-link">กำหนดแผนบริหารความเสี่ยงฯ<span id="text28" class="ow ow-back icon-arrow"></span></a><ul class="sub collapse" id="sub6" style=""><li id="li12" class="nav-item"><a class="nav-link" href="javascript:;" id="a11">กำหนดแผนบริหารความเสี่ยงฯ</a></li><li id="li12" class="nav-item"><a id="a11" class="nav-link" href="javascript:;">รายงานแผนบริหารความเสี่ยงฯ</a></li></ul></li><li class="nav-item no-sub" id="li3"><a id="a2" href="javascript:;" class="nav-link">กำหนดความเสี่ยงคงเหลือ</a></li><li class="nav-item no-sub" id="li3"><a href="javascript:;" id="a2" class="nav-link">กำหนดวิเคราะห์ผลประโยชน์</a></li><li class="nav-item no-sub" id="li3"><a href="javascript:;" id="a2" class="nav-link">เกณฑ์ในการประเมินผลกระทบรายความเสี่ยง</a></li><li class="nav-item no-sub" id="li3"><a href="javascript:;" id="a2" class="nav-link">เกณฑ์การประเมินโอกาสเกิดความเสี่ยง</a></li></ul></div></nav><div id="div15" class="nav-hamberger"><button pg-connect-action="ff309d92-9eb8-4531-a2a3-81ab6a2d2426" class="btn btn-humberger" id="button2"><svg xmlns="http://www.w3.org/2000/svg" width="27" id="svg2" viewbox="0 0 27 15.75" height="15.75"><g data-name="Icon ionic-ios-menu" transform="translate(-4.5 -10.125)" id="Icon_ionic-ios-menu"><path data-name="Path 57882" id="Path_57882" d="M30.375,12.375H5.625A1.128,1.128,0,0,1,4.5,11.25h0a1.128,1.128,0,0,1,1.125-1.125h24.75A1.128,1.128,0,0,1,31.5,11.25h0A1.128,1.128,0,0,1,30.375,12.375Z"></path><path id="Path_57883" d="M30.375,19.125H5.625A1.128,1.128,0,0,1,4.5,18h0a1.128,1.128,0,0,1,1.125-1.125h24.75A1.128,1.128,0,0,1,31.5,18h0A1.128,1.128,0,0,1,30.375,19.125Z" data-name="Path 57883"></path><path d="M30.375,25.875H5.625A1.128,1.128,0,0,1,4.5,24.75h0a1.128,1.128,0,0,1,1.125-1.125h24.75A1.128,1.128,0,0,1,31.5,24.75h0A1.128,1.128,0,0,1,30.375,25.875Z" id="Path_57884" data-name="Path 57884"></path></g></svg></button></div><nav data-toggle="pill" id="nav2" class="sidebar sidebar-submenu active"><div class="wrapper-username" id="div25"><div class="img-profile" id="div27"><svg xmlns="http://www.w3.org/2000/svg" height="512" id="svg7" width="512" viewbox="0 0 64 64"><g id="User"><circle id="circle2" cx="32" fill="#e6ecff" cy="32" r="31"></circle><g id="g2" fill="#4294ff"><path d="m56.877 50.4748a31.0647 31.0647 0 0 0 -49.7651-.0156 30.9669 30.9669 0 0 0 49.7651.0156z" id="path13"></path><circle cy="22" cx="32" r="12" id="circle3"></circle></g></g></svg></div><label id="text13" class="m-0" ng-bind="State.fullName">Firstname LastName</label></div><div id="Submenu_SM" class="wrapper-strategic"><div pg-connect-action="4e5da890-1f95-411d-933e-88ca803d862e" class="collapse-submenu" id="div24"></div><ul class="nav" id="ul2"><li class="nav-profile nav-title" id="li2"><label class="info m-0" id="div4">ยุทธศาสตร์</label><span class="ow ow-back icon-dropdown" id="text28"></span></li></ul><ul class="nav flex-column list-menu sub-strategic divMenuSM" id="ul3"><li onclick="redirectPage(this)" class="nav-item has-sub {{item.mainMenu}}" ng-repeat="item in menuSM" id="{{item.mainMenu}}"><a data-target="#submenuSM-{{$index}}" class="nav-link" data-toggle="collapse" aria-expanded="false" id="a16">{{item.mainMenuDesc}}<span ng-if="item.subMenuList != null" class="ow ow-back icon-arrow" id="text28"></span></a><ul class="sub collapse submenuSM-{{$index}}" id="submenuSM-{{$index}}"><li id="{{subitem.subMenuCode}}" onclick="redirectPage(this)" ng-repeat="subitem in item.subMenuList" class="nav-item {{subitem.subMenuCode}}"><a id="a17" class="nav-link" href="javascript:;">{{subitem.subMenuDesc}}</a></li></ul></li></ul></div><div id="Submenu_PA" class="wrapper-kpi divMenuPA"><div pg-connect-action="42c6af7f-73e0-41f9-aa44-41d8a8313a18" class="collapse-submenu" id="div14"></div><ul id="ul2" class="nav"><li id="li2" class="nav-profile nav-title"><label id="div4" class="info m-0">ตัวชี้วัดการดำเนินงานทุนหมุนเวียน</label><span id="text28" class="ow ow-back icon-dropdown"></span></li></ul><ul class="nav flex-column list-menu sub-kpi" id="ul3"><li ng-repeat="item in menuPA" onclick="redirectPage(this)" id="{{item.mainMenu}}" class="nav-item no-sub {{item.mainMenu}}"><a href="javascript:;" id="a2" class="nav-link">{{item.mainMenuDesc}}</a></li></ul></div><div class="wrapper-control divMenuIC" id="Submenu_IC"><div pg-connect-action="631d27d2-78d6-4db3-84d2-1758ec1039f0" id="div14" class="collapse-submenu"></div><ul class="nav" id="ul2"><li class="nav-profile nav-title" id="li2"><label id="div4" class="info m-0">ควบคุมภายใน</label><span id="text28" class="ow ow-back icon-dropdown"></span></li></ul><ul id="ul3" class="nav flex-column list-menu sub-control"><li class="nav-item has-sub {{item.mainMenu}}" onclick="redirectPage(this)" ng-repeat="item in menuIC" id="{{item.mainMenu}}"><a aria-expanded="false" data-toggle="collapse" class="nav-link collapsed" id="a4" data-target="#submenuIC_{{$index}}">{{item.mainMenuDesc}}<span ng-if="item.subMenuList != null" class="ow ow-back icon-arrow" id="text28"></span></a><ul id="submenuIC_{{$index}}" style="" class="sub collapse submenuIC_{{$index}}"><li class="nav-item {{subitem.subMenuCode}}" ng-repeat="subitem in item.subMenuList" id="{{subitem.subMenuCode}}" onclick="redirectPage(this)"><a class="nav-link" id="a5" href="javascript:;">{{subitem.subMenuDesc}}</a></li><li id="li6" style="display: none;" class="nav-item"><a class="nav-link" href="javascript:;" id="a5">รายงานผลแผนปรับปรุงการควบคุมภายใน</a></li></ul></li></ul></div><div id="Submenu_RM" class="wrapper-risk divMenuRM"><div pg-connect-action="1037210a-075b-4126-a570-1b316fbb681d" class="collapse-submenu" id="div14"></div><ul id="ul2" class="nav"><li class="nav-profile nav-title" id="li2"><label id="div4" class="info m-0">ความเสี่ยง</label><span class="ow ow-back icon-dropdown" id="text28"></span></li></ul><ul class="nav flex-column list-menu sub-risk" id="ul3"><li class="nav-item has-sub {{item.mainMenu}}" id="{{item.mainMenu}}" ng-repeat="item in menuRM" onclick="redirectPage(this)"><a data-target="#submenuRM-{{$index}}" aria-expanded="false" data-toggle="collapse" id="a4" class="nav-link collapsed">{{item.mainMenuDesc}}<span id="text28" ng-if="item.subMenuList != null" class="ow ow-back icon-arrow"></span></a><ul class="sub collapse submenuRM-{{$index}}" id="submenuRM-{{$index}}" style=""><li class="nav-item {{subitem.subMenuCode}}" onclick="redirectPage(this)" id="{{subitem.subMenuCode}}" ng-repeat="subitem in item.subMenuList"><a href="javascript:;" id="a5" class="nav-link">{{subitem.subMenuDesc}}</a></li></ul></li></ul></div><div class="wrapper-file divMenuIM" id="Submenu_IM"><div pg-connect-action="11b94233-3469-43d5-90a0-228712c4e78e" class="collapse-submenu" id="div14"></div><ul class="nav" id="ul2"><li id="li2" class="nav-profile nav-title"><label class="info m-0" id="div4">ไฟล์</label><span class="ow ow-back icon-dropdown" id="text28"></span></li></ul><ul class="nav flex-column list-menu sub-file" id="ul3"><li onclick="redirectPage(this)" id="{{item.mainMenu}}" class="nav-item has-sub {{item.mainMenu}}" ng-repeat="item in menuIM"><a aria-expanded="false" id="a4" data-target="#submenuIM-{{$index}}" class="nav-link collapsed" data-toggle="collapse">{{item.mainMenuDesc}}<span class="ow ow-back icon-arrow" id="text28"></span></a><ul style="" class="sub collapse submenuIM-{{$index}}" id="submenuIM-{{$index}}"><li ng-repeat="subitem in item.subMenuList" onclick="redirectPage(this)" id="{{subitem.subMenuCode}}" class="nav-item {{subitem.subMenuCode}}"><a class="nav-link" id="a5" href="javascript:;">{{subitem.subMenuDesc}}</a></li><li style="display: none;" id="li6" class="nav-item"><a id="a5" href="javascript:;" class="nav-link">ความเสี่ยง</a></li><li id="li6" style="display: none;" class="nav-item"><a class="nav-link" href="javascript:;" id="a5">ควบคุมภายใน</a></li><li class="nav-item" id="li6" style="display: none;"><a href="javascript:;" class="nav-link" id="a5">ตัวชี้วัดการดำเนินงานทุนหมุนเวียน(PA)</a></li></ul></li><li class="nav-item has-sub" style="display: none;" id="{{item.mainMenu}}" onclick="redirectPage(this)" ng-repeat="item in menuEX"><a data-toggle="collapse" aria-expanded="false" data-target="#submenuEX-{{$index}}" id="a10" style="
+" class="nav-link">{{item.mainMenuDesc}}<span class="ow ow-back icon-arrow" id="text28"></span></a><ul id="submenuEX-{{$index}}" style="" class="sub collapse"><li class="nav-item" onclick="redirectPage(this)" id="{{subitem.subMenuCode}}" ng-repeat="subitem in item.subMenuList"><a href="javascript:;" id="a11" class="nav-link">{{subitem.subMenuDesc}}</a></li><li class="nav-item" id="li12" style="display: none;"><a class="nav-link" id="a11" href="javascript:;">ความเสี่ยง</a></li><li class="nav-item" style="display: none;" id="li12"><a class="nav-link" href="javascript:;" id="a11">ควบคุมภายใน</a></li><li style="display: none;" class="nav-item" id="li12"><a class="nav-link" href="javascript:;" id="a11">ตัวชี้วัดการดำเนินงานทุนหมุนเวียน(PA)</a></li></ul></li></ul></div><div class="wrapper-setting divMenuSetting" id="Submenu_Setting"><div pg-connect-action="7cd531bd-a68b-4eb5-b8d7-dd3305702a04" class="collapse-submenu" id="div14"></div><ul class="nav" style="border-bottom: 0px solid #EBEBEB !important;" id="ul2"><li class="nav-profile nav-title" id="li2"><label class="info m-0" id="div4">Setting</label><span class="ow ow-back icon-dropdown" id="text28"></span></li></ul><ul id="ul7" style="border-bottom: 0px solid #EBEBEB !important;display: none;" class="nav flex-column list-menu sub-kpi"><li id="{{item.mainMenu}}" ng-repeat="item in menuSetting" onclick="redirectPage(this)" class="nav-item no-sub"><a href="javascript:;" class="nav-link" id="a3">กำหนดระยะเวลารายงานผล</a></li></ul><ul style="border-bottom: 0px solid #EBEBEB !important;display: none;" class="nav flex-column list-menu sub-kpi" id="ul8"><li class="nav-item no-sub" id="{{item.mainMenu}}" ng-repeat="item in menuSetting" onclick="redirectPage(this)"><a class="nav-link" href="javascript:;" id="a6">ประเภทความเสี่ยง</a></li></ul><ul id="ul3" class="nav flex-column list-menu sub-setting"><li id="{{item.mainMenu}}" class="nav-item has-sub {{item.mainMenu}}" onclick="redirectPage(this)" ng-repeat="item in menuSetting"><a id="a10" data-toggle="collapse" aria-expanded="false" data-target="#submenuSetting-{{$index}}" style="
+" class="nav-link">{{item.mainMenuDesc}}<span ng-if="item.subMenuList != null" id="text28" class="ow ow-back icon-arrow"></span></a><ul id="submenuSetting-{{$index}}" class="sub collapse submenuSetting-{{$index}}" style=""><li class="nav-item {{subitem.subMenuCode}}" id="{{subitem.subMenuCode}}" ng-repeat="subitem in item.subMenuList" onclick="redirectPage(this)"><a id="a11" href="javascript:;" class="nav-link">{{subitem.subMenuDesc}}</a></li></ul></li></ul></div><div id="div26" class="btn-logout"><button class="btn btn-primary text-btn-14Regular" onclick="onclickMenuLogout()" id="button4">ออกจากระบบ</button></div></nav></div><div id="MD_Success" role="dialog" name="Modal_Success" aria-modal="true" class="modal fade backdrop" style="padding-right: 8px; display: none;" tabindex="-1"><div class="modal-dialog content-center widthModalConAndSuc" role="document" id="div86"><div class="modal-content content-border" id="div87"><div class="containerConAndSuc" id="div88"><div style="display: flex;" id="div89"><svg xmlns="http://www.w3.org/2000/svg" height="78" viewbox="0 0 79 78" id="svg7" fill="none" width="79"><circle cy="39" r="39" fill="#71BE73" id="circle2" cx="39.5"></circle><path stroke="white" stroke-linejoin="round" stroke-linecap="round" d="M53.5 31L34.25 50L25.5 41.3636" stroke-width="6" id="path10"></path></svg></div><div id="div90"><label class="mg-0 label_me-16" id="label_data">บันทึกร่างสำเร็จ</label></div><div class="contentButtonConAndSuc" id="div91"><button class="btn-b btnModalWidthConfirm" data-dismiss="modal" id="button14">ยืนยัน</button></div></div></div></div></div><div role="dialog" class="modal fade backdrop" style="padding-right: 8px; display: none;" name="Modal_Success" aria-modal="true" id="MD_Success_reload" tabindex="-1"><div id="div39" role="document" class="modal-dialog content-center widthModalConAndSuc"><div id="div40" class="modal-content content-border"><div class="containerConAndSuc" id="div41"><div id="div42" style="display: flex;"><svg xmlns="http://www.w3.org/2000/svg" id="svg14" height="78" viewbox="0 0 79 78" width="79" fill="none"><circle cy="39" r="39" fill="#71BE73" id="circle4" cx="39.5"></circle><path stroke-linejoin="round" stroke-linecap="round" id="path22" d="M53.5 31L34.25 50L25.5 41.3636" stroke="white" stroke-width="6"></path></svg></div><div id="div43"><label id="label_data_reload" class="mg-0 label_me-16">บันทึกร่างสำเร็จ</label></div><div id="div44" class="contentButtonConAndSuc"><button id="button3" class="btn-b btnModalWidthConfirm" data-dismiss="modal" onclick="reload_SM003_S_Add()">ยืนยัน</button></div></div></div></div></div></header>

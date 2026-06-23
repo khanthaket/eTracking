@@ -1,0 +1,220 @@
+<div pg-page-name="PA001_1_S" id="body2"><style>
+/*------------- header slide -------------*/
+
+
+.page__content {
+  padding: 0em 0px 0px 6em !important;
+}
+.header-slide {
+  display: flex;
+  align-items: center;
+  padding: 20px;
+  border-bottom: 1px solid #E0E0E0;
+  box-shadow: rgb(0 0 0 / 10%) 0px 2px 5px;
+  position: fixed;
+  width: 100%;
+  background-color: white;
+  z-index: 500;
+  top: 0;
+}
+.header-slide label{
+  cursor: pointer;
+}
+.pointer, .icon-back, .form-control {
+  cursor: pointer;
+}
+.icon-back{
+  display: flex;
+  align-items: center;
+}
+/*------------- header slide -------------*/
+
+
+.bg-color {
+  background-color: #F8F8F8;
+}
+.page-wrapper {
+  width: 100%;
+  height: 100%;
+  padding: 24px;
+  margin-top: 70px;
+}
+.input-group {
+  height: 38px;
+  width: 100%;
+}
+.input-group input::-webkit-input-placeholder {
+  color: #C7C7C7;
+}
+.input-group-text {
+  background-color: white;
+}
+.input-group-text svg {
+  width: 15px;
+  fill: #C7C7C7;
+}
+.border-none {
+  border: none;
+}
+.add-button {
+  margin-left: 16px;
+}
+.add-button button {
+  background-color: var(--main-color);
+  color: white;
+  border-radius: 8px;
+  font-size: 10px;
+  width: 100%;
+  height: 100%;
+}
+.main-card-wrapper {
+  width: 40%;
+  height: 220px;
+  padding: 0 15px;
+  margin-top: 24px;
+}
+.main-card {
+  width: 100%;
+  height: 100%;
+  background-color: #5C69A5;
+  border-radius: 10px;
+  padding: 24px
+}
+.sub-card-wrapper {
+  width: 20%;
+  height: 220px;
+  padding: 0 15px;
+  margin-top: 24px;
+}
+.sub-card {
+  border: none;
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+  padding: 16px 24px;
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between
+}
+.text-in-card {
+  font-family: var(--ftext-medium);
+  font-size: var(--stext-20);
+}
+.title-card {
+  font-family: var(--ftext-medium);
+  font-size: var(--stext-20);
+  color: white
+}
+.img-on-card {
+  float: right;
+  margin-top: 8px;
+}
+.head-card {
+  display: flex;
+  justify-content: space-between
+}
+.text-small-disabled {
+  font-size: 10px;
+  font-family: var(--ftext-regular);
+  color: #B7B7B7;
+}
+.header-12Medium {
+  font-size: 12px;
+  font-family: var(--ftext-medium);
+}
+.btn-more {
+  font-size: 5px;
+  color: #B7B7B7;
+}
+/* .dropdown-menu:before{
+  content: "";
+  position: absolute;
+  top: -27px;
+  left: 13px;
+  border-left: 12px solid transparent;
+  border-right: 12px solid transparent;
+  border-top: 14px solid transparent;
+  border-bottom: 14px solid white;
+} */
+.dropdown-menu.show {
+  top: 8px !important;
+  box-shadow: 0 0 10px rgb(0 0 0 / 8%);
+}
+/* .dropdown-menu{
+  display: block;
+} */
+.dropdown-item {
+  font-family: var(--ftext-regular);
+  font-size: 12px;
+  cursor: pointer;
+}
+.dropdown-item:active {
+  background-color: #FAFAFA;
+  color: black;
+}
+.cursor-pointer {
+  cursor: pointer;
+}
+
+.status-active {
+  background-color: #189852;
+  width: 65px;
+  height: 20px;
+  font-size: 10px;
+  font-family: var(--ftext-regular);
+  border-radius: 3px;
+  color: white;
+}
+.status-inactive {
+  background-color: #B1B1B1;
+  width: 65px;
+  height: 20px;
+  font-size: 10px;
+  font-family: var(--ftext-regular);
+  border-radius: 3px;
+  color: white;
+}
+.ellipse-status {
+  width: 9px;
+  height: 9px;
+  background-color: #D9D9D9;
+  border-radius: 50%;
+}
+.footer-card {
+  border-top: 1px solid #EAEAEA;
+}
+.icon-all-doc {
+  font-size: 10px;
+  color: #979797;
+  display: flex;
+  align-items: center;
+}
+
+@media (min-width: 200px) and (max-width: 767px){
+.main-card-wrapper {
+    width: 100%
+  }
+  .sub-card-wrapper {
+    width: 100%;
+  }
+}
+@media (min-width: 768px) and (max-width: 1024px){
+  .main-card-wrapper {
+    width: 50%
+  }
+  .sub-card-wrapper {
+    width: 25%;
+  }
+}</style><pg-header/><div pg-connect-action="152c9d18-1edc-40cb-b13d-500822c27533" style="min-height: 680px;" id="div2" class="page__content bg-color"><div class="header-slide" id="div29"><svg id="svg9" viewBox="0 0 20 20" height="20px" onclick="backToHome()" width="20px" class="icon-back" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" fill="#555" d="M7.22165154,9.89744874 C9.52208535,7.58981934 11.7700755,5.33826192 13.9656219,3.14277649 C14.1209717,2.97988892 14.2765198,2.59362793 13.9656219,2.24739075 C13.6547241,1.90115356 13.1625366,1.93119812 12.9394989,2.16644287 C10.6628164,4.4490153 8.2816569,6.83439128 5.79602051,9.3225708 C5.5986735,9.48506673 5.5,9.67669271 5.5,9.89744874 C5.5,10.1182048 5.5986735,10.315327 5.79602051,10.4888153 C8.60631704,13.2334646 11.1006865,15.6689637 13.2791289,17.7953128 C13.4962463,18 13.9656219,18.1251984 14.3231659,17.7660828 C14.6807098,17.4069672 14.5432434,17.0530853 14.3809204,16.8845825 C12.3062744,14.866628 9.91985146,12.5375834 7.22165154,9.89744874 Z" id="path15"></path></svg><label id="text15" class="mb-0 ml-1 main-header-16Medium">กลับ</label></div><div id="div4" class="page-wrapper"><div class="row search-group" id="div5"><div class="col-md-5 d-flex" id="div9"><div class="input-group" id="div10"><div id="div11" class="input-group-prepend"><div class="input-group-text d-flex align-items-center border-none" id="div12"><svg style="enable-background:new 0 0 512.005 512.005;" xmlns:xlink="http://www.w3.org/1999/xlink" y="0px" x="0px" viewBox="0 0 512.005 512.005" xmlns="http://www.w3.org/2000/svg" id="Capa_1" version="1.1" xml:space="preserve"><g id="g2"><g id="g3"><path id="path2" d="M505.749,475.587l-145.6-145.6c28.203-34.837,45.184-79.104,45.184-127.317c0-111.744-90.923-202.667-202.667-202.667    S0,90.925,0,202.669s90.923,202.667,202.667,202.667c48.213,0,92.48-16.981,127.317-45.184l145.6,145.6    c4.16,4.16,9.621,6.251,15.083,6.251s10.923-2.091,15.083-6.251C514.091,497.411,514.091,483.928,505.749,475.587z     M202.667,362.669c-88.235,0-160-71.765-160-160s71.765-160,160-160s160,71.765,160,160S290.901,362.669,202.667,362.669z"></path></g></g><g id="g4"></g><g id="g5"></g><g id="g6"></g><g id="g7"></g><g id="g8"></g><g id="g9"></g><g id="g10"></g><g id="g11"></g><g id="g12"></g><g id="g13"></g><g id="g14"></g><g id="g15"></g><g id="g16"></g><g id="g17"></g><g id="g18"></g></svg></div></div><input pg-connect-action="c9fbc3b5-0bd0-4028-abc6-1d0de7bfa233" maxlength="200" id="search_PA001_1_S" placeholder="Search" type="text" class="border-none form-control text-14Regular"></input></div></div></div><div class="row" id="div15"><div id="div16" class="main-card-wrapper"><div id="div17" class="main-card"><div id="div80" class="title-card"><label id="text42">ตัวชี้วัดการดำเนินงานทุนหมุนเวียน (PA)</label></div><div class="img-on-card" id="div81"><img id="img5" alt="Group 33848.png" pg-image-id="89a89e45-f661-3ff7-b09d-24d72e8ea595.png" src="./img/89a89e45-f661-3ff7-b09d-24d72e8ea595.png" class="img-fluid"/></div></div></div><div ng-repeat="item in listData" id="div7" class="sub-card-wrapper"><div class="sub-card cursor-pointer" onclick="gotoPA001_1_S_List(this.id)" id="{{item.PERFORMANCE_AGM_PLAN_ID}}"><div id="div18" class="head-card"><div id="div20" class="date-time d-flex"><div id="div21" class="icon-clock d-flex align-items-center"><img alt="clock.png" src="./img/61f8bee6-cc45-3641-8a8f-f3af98e9feaf.png" class="img-fluid" id="img2" pg-image-id="61f8bee6-cc45-3641-8a8f-f3af98e9feaf.png"/></div><div id="div22" class="text-date ml-2 d-flex"><label id="text2" class="mb-0 text-small-disabled">{{item.UPDATE_DATE}}</label></div></div><div id="div23"><div style="
+    border-radius: 8px;
+    will-change: transform;
+    position: absolute;
+    transform: translate3d(691px, 109px, 0px);
+    top: 8px;
+    left: 0px;
+    border: none;
+" class="dropdown-menu" id="div24"><div id="div25" class="dropdown-item">Edit</div><div id="div26" class="dropdown-item" href="#">Duplicate</div><div id="div27" class="dropdown-item" href="#">Delete</div></div></div></div><div class="status-card mt-3" id="div46"><div class="status-active d-flex align-items-center justify-content-center" style="
+" id="div47" ng-if="item.ACTIVE_FLAG == 1"><label class="mb-0" ng-if="item.ACTIVE_FLAG == 1" id="text5">Active</label></div><div id="div48" ng-if="item.ACTIVE_FLAG == 0" class="status-inactive d-flex align-items-center justify-content-center"><label id="text6" class="mb-0" ng-if="item.ACTIVE_FLAG == 0">Inactive</label></div></div><div class="detail-card" id="div49"><p class="text-in-card mb-1" id="text9">{{item.YEARLY}}</p></div><div class="footer-card" id="div50"><div id="div51" style="
+    justify-content: space-between;
+" class="sumary-status-card d-flex"><div class="d-flex align-items-center" id="div52"><div class="ellipse-status" id="div53"><span id="text15"></span></div><div id="div54" class="text-result ml-2"><label class="text-small-disabled text-dark" id="text16">{{item.STATE_NAME}}</label></div></div><div class="d-flex" id="div55"><div class="icon-all-doc" id="div56"><svg xmlns="http://www.w3.org/2000/svg" id="svg4" height="auto" viewBox="0 0 11.639 9.857" width="15" fill="#979797"><path transform="translate(0 -1.99)" id="path4" data-name="Path 54921" d="M11.6,8.976a.447.447,0,0,1-.222.593L6.453,11.807a.444.444,0,0,1-.185.04.455.455,0,0,1-.132-.02L.317,10.037A.448.448,0,1,1,.58,9.181l5.657,1.741,4.769-2.168A.445.445,0,0,1,11.6,8.976Zm-5.362.155L.58,7.391a.448.448,0,1,0-.263.856l5.819,1.79a.455.455,0,0,0,.132.02.444.444,0,0,0,.185-.04l4.924-2.238a.448.448,0,1,0-.371-.815ZM0,6.05a.448.448,0,0,1,.273-.435L3.542,4.238c.643-.271.949-.61.949-1.8A.448.448,0,0,1,5.046,2L10.838,3.43a.448.448,0,0,1,.341.435v.068c0,1.324,0,2.2-1.621,2.882-1.085.457-3.08,1.4-3.1,1.409a.445.445,0,0,1-.191.043.455.455,0,0,1-.132-.02L.317,6.456A.448.448,0,0,1,0,6.05Zm1.756-.088L6.233,7.34c.5-.234,2.042-.956,2.977-1.35.99-.417,1.068-.738,1.073-1.774L5.363,3A2.222,2.222,0,0,1,3.89,5.063Z"></path></svg></div><div clas="number-doc" id="div57"><label id="text17" class="text-small-disabled text-dark ml-2">{{item.PA_COUNT}}</label></div></div></div></div></div></div></div></div></div><pg-footer/></div>

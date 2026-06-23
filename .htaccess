@@ -1,0 +1,10 @@
+RewriteEngine On
+RewriteCond %{REQUEST_URI} ^/slf03_e_tracking/templates/ [OR]
+RewriteCond %{REQUEST_URI} ^/slf03_e_tracking/img/ [OR]
+RewriteCond %{REQUEST_URI} ^/slf03_e_tracking/fonts/ [OR]
+RewriteCond %{REQUEST_URI} ^/slf03_e_tracking/icon/ [OR]
+RewriteCond %{REQUEST_URI} ^.*/*\.(js|css|png|jpg|gift|webp|webm|pdf|svg) [OR]
+RewriteCond %{DOCUMENT_ROOT}%{REQUEST_URI} -f [OR]
+RewriteCond %{DOCUMENT_ROOT}%{REQUEST_URI} -d
+RewriteRule ^ - [L]
+RewriteRule ^ /slf03_e_tracking/index.html

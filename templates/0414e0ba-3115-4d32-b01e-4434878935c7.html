@@ -1,0 +1,77 @@
+<div pg-connect-action="7975ae2e-fb69-4e7d-ba6a-accea1b8a611" pg-page-name="DB001_1_S" id="body_DB001_1_S"><style>.tr-897d70f96b-responsive{background-color:rgba(4, 75, 138, 1);color:rgba(255, 255, 255, 1);}.th-045389abf1-responsive{text-align:Center;}.td-ee630ec900-responsive{text-align:Center;}.th-8e8cd4c978-responsive{text-align:Center;font-weight:400;}@media (max-width : 1199px){}@media (max-width : 991px){}@media (max-width : 378px){}</style><style> #chart_DB001_1_1 {
+    margin: 35px auto 0px auto;
+}
+
+#body_DB001_1_S{
+  min-height: auto !important;
+}
+
+ .div_dashDB01 > .dashDB001	> .apexcharts-canvas  > .apexcharts-svg > .foreignDashDB001  > .apexcharts-legend, .apexcharts-align-center .apx-legend-position-bottom{    /* เส้นขีดของ legend dashboard  */
+  border-top: 2px solid #e6e6e6 !important;
+}
+
+
+.db_main_header{
+  font-size: 18px!important;
+  font-weight: 700 !important;
+}
+
+.div_dashDB01{
+  margin: 1rem 0 2rem 0 !important;
+  padding: 1px 15px 0px 15px !important;
+  border-radius: 1em !important;
+  background-color: rgb(255, 255, 255) !important;
+}
+
+.div_tableDB01{
+  background-color: #ffffff !important;
+}
+
+.div_status_tableDB01{
+  /* justify-content: center; */
+  margin-left: 22%;
+  display: flex;
+}
+
+@media (max-width: 1370px) {
+  .div_status_tableDB01{
+     margin-left: 7% !important;
+  }
+}
+
+
+@media (max-width: 1024px) {
+  .div_status_tableDB01{
+     margin-left: 0% !important;
+  }
+}
+
+.table td, .table th{
+  padding: 1.5rem;
+}
+
+
+.status_tableDB01{
+  margin: 5px 15px 5px 10px;
+  height: 12px;
+  width: 12px;
+  border-radius: 50px;
+}
+
+.statusDB01Color_orange{
+  background-color: #ED7D31;
+}
+
+.statusDB01Color_yellow{
+  background-color: #FFC000;
+}
+
+.statusDB01Color_green{
+  background-color: #70AD47;
+}
+
+.statusDB01Color_tan{
+  background-color: #9E480E;
+}</style><div id="div5" class="mt-3 text-header ml-10"><label id="text4" class="label-a231f2e26a-responsive mb-0 db_main_header">การเบิกจ่ายงบประมาณ</label></div><div id="div2" class="div_dashDB01"><div id="chart_DB001_1_1" class="dashDB001"></div></div><div id="div7" class="row"><div class="col-xl" id="div8"><table id="table2" style="
+  " class="table table-bordered"><thead id="thead2" style="
+  "><tr class="tr-897d70f96b-responsive" id="tr3"><th id="th6"></th><th ng-repeat="col in data_table.columns track by $index" class="th-045389abf1-responsive" id="th_{{$index}}">{{ col }} <br id="br2"/>( ล้านบาท )</th></tr></thead><tbody id="tbody2" class="div_tableDB01"><tr ng-repeat="r in data_table.cells " id="tr2"><th class="th-8e8cd4c978-responsive" id="th2"><div id="div3" class="div_status_tableDB01"><div class="status_tableDB01 statusDB01Color_{{r.stColor}}" id="div4"></div><div id="div6">{{r.name}}</div></div></th><td id="td_{{$index}}" ng-repeat="cell in r.dataTB track by $index" class="td-ee630ec900-responsive">{{cell}}</td></tr></tbody></table></div></div></div>

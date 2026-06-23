@@ -1,0 +1,1 @@
+"use strict";microflow.controller("pageCtrl",["$controller","$scope","$route","$routeParams","$location","$http","microflowFac","authenFac",function(a,b){try{angular.extend(this,a("microflowCtrl",{$scope:b}))}catch(a){console.error(a)}}]);

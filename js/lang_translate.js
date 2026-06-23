@@ -1,0 +1,1 @@
+"use strict";app.config(["$translateProvider",function($translateProvider){if(localStorage.getItem("NG_TRANSLATE_LANG_KEY")&&localStorage.getItem("NG_TRANSLATE_LANG_KEY")=="null"){localStorage.removeItem("NG_TRANSLATE_LANG_KEY")}$translateProvider.preferredLanguage("null");$translateProvider.useLocalStorage()}]);

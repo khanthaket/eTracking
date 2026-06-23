@@ -1,0 +1,473 @@
+<div id="body2" pg-page-name="RM001_S"><style>
+.input-invalid{
+  border-color: red !important;
+}
+
+.bg-color {
+  background-color: #F8F8F8;
+}
+
+.header-slide {
+  display: flex;
+  align-items: center;
+  padding: 20px;
+  border-bottom: 1px solid #E0E0E0;
+  box-shadow: rgb(0 0 0 / 10%) 0px 2px 5px;
+  position: fixed;
+  width: 100%;
+  background-color: white;
+  z-index: 500;
+  top: 0;
+}
+.header-slide label{
+  cursor: pointer;
+}
+
+.div-body {
+  padding: 30px;
+  margin-top: 3rem;
+}
+
+.page-wrapper {
+  width: 100%;
+  height: 100%;
+  padding: 24px;
+}
+.input-group {
+  height: 38px;
+  width: 100%;
+}
+.input-group-text {
+  background-color: white;
+}
+.border-none {
+  border: none;
+}
+.add-button {
+  margin-left: 16px;
+}
+.add-button button {
+  background-color: var(--main-color);
+  color: white;
+  border-radius: 8px;
+  font-size: 10px;
+  width: 100%;
+  height: 100%;
+}
+.main-card-wrapper {
+  width: 38%;
+  height: 220px;
+  padding: 0 15px;
+  margin-top: 24px;
+}
+.main-card {
+  width: 100%;
+  height: 100%;
+  background-color: #5C69A5;
+  border-radius: 10px;
+  padding: 24px
+}
+.sub-card-wrapper {
+  width: 20%;
+  height: 220px;
+  padding: 0 15px;
+  margin-top: 24px;
+}
+.sub-card {
+  border: none;
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+  padding: 16px 24px;
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  cursor: pointer;
+}
+.title-card {
+  font-family: var(--ftext-medium);
+  font-size: var(--stext-20);
+  color: white
+}
+.img-on-card {
+  float: right;
+  margin-top: 16px;
+}
+.head-card {
+  display: flex;
+  justify-content: space-between
+}
+.text-small-disabled {
+  font-size: 10px;
+  font-family: var(--ftext-regular);
+  color: #B7B7B7;
+}
+.header-12Medium {
+  font-size: 12px;
+  font-family: var(--ftext-medium);
+}
+.btn-more {
+  font-size: 5px;
+  color: #B7B7B7;
+}
+/* .dropdown-menu:before{
+  content: "";
+  position: absolute;
+  top: -27px;
+  left: 13px;
+  border-left: 12px solid transparent;
+  border-right: 12px solid transparent;
+  border-top: 14px solid transparent;
+  border-bottom: 14px solid white;
+} */
+.dropdown-menu.show {
+  top: 8px !important;
+  box-shadow: 0 0 10px rgb(0 0 0 / 8%);
+}
+.dropdown-item {
+  font-family: var(--ftext-regular);
+  font-size: 12px;
+}
+.cursor-pointer {
+  cursor: pointer;
+}
+
+.status-active {
+  background-color: #189852;
+  width: 65px;
+  height: 20px;
+  font-size: 10px;
+  font-family: var(--ftext-regular);
+  border-radius: 3px;
+  color: white;
+}
+.status-inactive {
+  background-color: #B1B1B1;
+  width: 65px;
+  height: 20px;
+  font-size: 10px;
+  font-family: var(--ftext-regular);
+  border-radius: 3px;
+  color: white;
+}
+.ellipse-status {
+  width: 9px;
+  height: 9px;
+  background-color: #D9D9D9;
+  border-radius: 50%;
+}
+.footer-card {
+  border-top: 1px solid #EAEAEA;
+}
+.icon-all-doc {
+  font-size: 10px;
+  color: #979797;
+  display: flex;
+  align-items: center;
+}
+
+@media (min-width: 200px) and (max-width: 767px){
+.main-card-wrapper {
+    width: 100%
+  }
+  .sub-card-wrapper {
+    width: 100%;
+  }
+}
+@media (min-width: 768px) and (max-width: 1024px){
+  .main-card-wrapper {
+    width: 50%
+  }
+  .sub-card-wrapper {
+    width: 25%;
+  }
+}
+
+/*-------------------- css slide --------------------*/
+
+#slide-createYear{
+  top: 0;
+  width: 30%;
+  position: fixed;
+  background-color: white;
+  height: 100vh;
+  z-index: 1500;
+  right: -150%;
+  box-shadow: rgb(0 0 0 / 10%) 0px 3px 6px 0px;
+  transition: all .5s !important;
+  overflow-y: auto;
+}
+
+#slide-createYear.add-slide{
+  right: 0;
+}
+
+.body-slide{
+  padding: 30px 30px;
+}
+.slide--header{
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid #E2E2E2;
+  padding-bottom: 20px;
+}
+.detail, .div-status {
+  margin-top: 15px;
+}
+
+/*------------------ radio ------------------*/
+    .checkbox-group {
+      display: flex;
+      flex-wrap: wrap;
+    }
+
+    .checkbox-input {
+      clip: rect(0 0 0 0);
+      clip-path: inset(100%);
+      height: 1px;
+      overflow: hidden;
+      position: absolute;
+      white-space: nowrap;
+      width: 1px;
+    }
+
+    .checkbox-input:checked + .checkbox-tile {
+      border-color: #282883;
+      color: #282883;
+      background-color: #f8f8fd;
+    }
+
+    .checkbox-input:checked + .checkbox-tile::before {
+      transform: scale(1);
+      opacity: 1;
+      background-color: #282883;
+      border-color: #282883;
+    }
+    .checkbox-input:checked + .checkbox-tile .checkbox-icon,
+    .checkbox-input:checked + .checkbox-tile .checkbox-label {
+      color: #282883;
+    }
+    .checkbox-input:focus + .checkbox-tile {
+      border-color: #282883;
+    }
+    .checkbox-input:focus + .checkbox-tile::before {
+      transform: scale(1);
+      opacity: 1;
+    }
+    .checkbox-tile {
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      justify-content: center;
+      /* width: 16rem; */
+      min-height: 3rem;
+      border-radius: 0.5rem;
+      border: 2px solid #e0e0e0;
+      background-color: #fff;
+      transition: 0.15s ease;
+      cursor: pointer;
+      position: relative;
+    }
+    .checkbox-tile::before {
+      content: "";
+      position: absolute;
+      display: block;
+      width: 1rem;
+      height: 1rem;
+      border: 2px solid #e0e0e0;
+      background-color: #fff;
+      border-radius: 50%;
+      top: 0.3rem;
+      right: 0.4rem;
+      opacity: 0;
+      transform: scale(0);
+      transition: 0.25s ease;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='192' height='192' fill='%23FFFFFF' viewBox='0 0 256 256'%3E%3Crect width='256' height='256' fill='none'%3E%3C/rect%3E%3Cpolyline points='216 72.005 104 184 48 128.005' fill='none' stroke='%23FFFFFF' stroke-linecap='round' stroke-linejoin='round' stroke-width='32'%3E%3C/polyline%3E%3C/svg%3E");
+      background-size: 10px;
+      background-repeat: no-repeat;
+      background-position: 50% 50%;
+    }
+    .checkbox-tile:hover {
+      border-color: #282883;
+    }
+    .checkbox-tile:hover::before {
+      transform: scale(1);
+      opacity: 1;
+    }
+    .checkbox-icon {
+      transition: 0.375s ease;
+      color: #494949;
+    }
+
+    .checkbox-icon svg {
+      width: 3rem;
+      height: 3rem;
+    }
+    .checkbox-label {
+      color: #707070;
+      transition: 0.375s ease;
+      text-align: center;
+    }
+
+/*------------------ end radio ------------------*/
+
+
+
+.div-radio{
+  justify-content: space-between !important;
+}
+.div-btn-create {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-top: 15px;
+  height: max-content;
+  top: 330px;
+  position: relative;
+}
+.btn-create{
+  width: 140px;
+  height: 34px;
+  background-color: var(--main-color);
+  color: white;
+  border-radius: 5px;
+  position: absolute;
+}
+.icon-back{
+  cursor: pointer;
+}
+
+@media (min-width: 768px) and (max-width: 1024px) {
+  #slide-createYear{
+    width: 50% !important;
+  }
+  .div-btn-create{
+    top: 270px !important;
+  }
+}
+
+@media (min-width: 200px) and (max-width: 767px) {
+  #slide-createYear{
+    width: 55% !important;
+  }
+  .div-radio{
+    flex-direction: column !important;
+  }
+  .radio{
+    width: 100% !important;
+    margin-bottom: 15px;
+  }
+  .div-btn-create{
+    top: 270px !important;
+  }
+  .btn-create{
+    width: 100% !important;
+  }
+}
+
+@media (max-width: 425px) {
+  #slide-createYear{
+    width: 100% !important;
+  }
+}
+/*------------------ end radio ------------------*/
+
+
+/*-------------------- end css slide --------------------*/
+
+/* -----------------------modal----------------------- */
+/* ----  modal ยืนยัน ตกลง ใช่ร่วมกันหมด----*/
+.modal-alern.show {
+  background-color: rgb(39 39 39 / 28%);
+}
+.modal-alern .modal-header {
+  display: none;
+}
+.modal-alern .modal-content {
+  border: none;
+  border-radius: 15px;
+  padding: 10px;
+  box-shadow: rgb(149 157 165 / 20%) 0px 8px 24px;
+  width: 80%;
+}
+.modal-dialog {
+  top: 30%;
+  display: flex;
+  justify-content: center;
+
+}
+.icon-modal {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.icon-frame {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.modal-btn {
+  width: 95px;
+  height: 35px;
+  background-color: #282883;
+  border-radius: 5px;
+}
+.modal-cancel-btn{
+  background-color: white;
+  color: #282883;
+  border: 1px solid #282883;
+}
+.modal-btn:hover{
+  background-color: #212176;
+}
+.modal-cancel-btn:hover {
+  background-color: #F7F7FF;
+  color: #282883;
+}
+/* ----  end  modal ยืนยัน ตกลง -----*/
+
+.ellipse-status {
+  width: 9px;
+  height: 9px;
+  background-color: #D9D9D9;
+  border-radius: 50%;
+}
+.approval-status {
+  width: 9px;
+  height: 9px;
+  background-color: #189852;
+  border-radius: 50%;
+}
+.reject-status {
+  width: 9px;
+  height: 9px;
+  background-color: red;
+  border-radius: 50%;
+}
+.pending-approval-status {
+  width: 9px;
+  height: 9px;
+  background-color: #0451a5;
+  border-radius: 50%;
+}
+
+</style><pg-header/><div pg-connect-action="a5ad9a98-353c-44f9-8bcc-6feced244b71" id="div2" class="page__content bg-color" style="min-height: 680px;"><div id="div4" class="page-wrapper header-padding"><div class="row search-group" id="div5"><div class="col-md-5 d-flex" id="div9"><div class="input-group" id="div10"><div class="input-group-prepend" id="div11"><div style="
+" id="div12" class="input-group-text d-flex align-items-center border-none"><svg class="bi bi-search" fill="currentColor" width="16" xmlns="http://www.w3.org/2000/svg" id="svg2" viewbox="0 0 16 16" height="16"><path id="path2" d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001c.03.04.062.078.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1.007 1.007 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0z"></path></svg></div></div><input pg-connect-action="0015a22a-6e08-486b-9f60-745307b41ca5" placeholder="Search" type="text" maxlength="200" id="input2" class="border-none form-control" ng-model="State.inp_search"></input></div><div id="div13" class="add-button"><button onclick="onclickSlideCreateYear(this)" class="btn btn_none" id="buttonAdd"><div id="div14"><span class="ow ow-add" id="text4"></span></div></button></div></div></div><div pg-connect-action="e934815e-d78d-4f7b-902a-192fce7fee43" id="div15" class="row"><div class="main-card-wrapper" id="div16"><div class="main-card" id="div17"><div class="title-card" id="div80"><label id="text42">กำหนดความเสี่ยงองค์กร</label></div><div class="img-on-card" id="div81"><svg height="125.247" viewbox="0 0 112.567 125.247" xmlns="http://www.w3.org/2000/svg" width="112.567" id="svg2"><g data-name="Group 32286" transform="translate(-436.779 -49.661)" id="Group_32286"><g transform="translate(436.779 73.027)" id="Group_32097" data-name="Group 32097"><g transform="translate(0)" data-name="Group 32062" id="Group_32062"><rect id="Rectangle_27162" data-name="Rectangle 27162" height="39.258" rx="7.882" fill="#e0dfe5" width="65.393"></rect></g><g data-name="Group 32093" id="Group_32093"><g data-name="Group 32073" transform="translate(0 6.377)" id="Group_32073"><g transform="translate(0)" data-name="Group 32064" id="Group_32064"><g data-name="Group 32063" id="Group_32063"><rect height="0.327" data-name="Rectangle 27163" fill="#f5f5f7" id="Rectangle_27163" width="65.393"></rect></g></g><g id="Group_32066" data-name="Group 32066" transform="translate(0 6.759)"><g data-name="Group 32065" id="Group_32065"><path transform="translate(-648.47 -53.959)" d="M713.863,53.959v.327H648.578a.158.158,0,0,1-.108-.042V54a.159.159,0,0,1,.108-.043Z" data-name="Path 56607" id="Path_56607" fill="#f5f5f7"></path></g></g><g data-name="Group 32068" id="Group_32068" transform="translate(0 13.117)"><g data-name="Group 32067" id="Group_32067"><path transform="translate(-648.47 -64.362)" fill="#f5f5f7" id="Path_56608" data-name="Path 56608" d="M713.863,64.372v.307a.15.15,0,0,1-.056.01H648.47v-.327h65.338A.15.15,0,0,1,713.863,64.372Z"></path></g></g><g transform="translate(0 19.876)" data-name="Group 32070" id="Group_32070"><g id="Group_32069" data-name="Group 32069"><path id="Path_56609" fill="#f5f5f7" d="M713.863,75.423v.327H648.523a.134.134,0,0,1-.053-.01v-.307a.134.134,0,0,1,.053-.01Z" data-name="Path 56609" transform="translate(-648.47 -75.423)"></path></g></g><g data-name="Group 32072" id="Group_32072" transform="translate(0 26.632)"><g data-name="Group 32071" id="Group_32071"><path transform="translate(-648.47 -86.479)" d="M713.863,86.488V86.8a.164.164,0,0,1-.056.01H648.47v-.327h65.338A.163.163,0,0,1,713.863,86.488Z" id="Path_56610" data-name="Path 56610" fill="#f5f5f7"></path></g></g></g><g transform="translate(6.508)" id="Group_32084" data-name="Group 32084"><g id="Group_32075" data-name="Group 32075"><g data-name="Group 32074" id="Group_32074"><rect height="39.258" width="0.327" data-name="Rectangle 27164" fill="#f5f5f7" id="Rectangle_27164"></rect></g></g><g data-name="Group 32077" transform="translate(6.756)" id="Group_32077"><g data-name="Group 32076" id="Group_32076"><rect fill="#f5f5f7" id="Rectangle_27165" height="39.258" width="0.327" data-name="Rectangle 27165"></rect></g></g><g data-name="Group 32079" transform="translate(13.117)" id="Group_32079"><g data-name="Group 32078" id="Group_32078"><rect width="0.327" data-name="Rectangle 27166" id="Rectangle_27166" fill="#f5f5f7" height="39.258"></rect></g></g><g data-name="Group 32081" transform="translate(19.873)" id="Group_32081"><g data-name="Group 32080" id="Group_32080"><rect data-name="Rectangle 27167" fill="#f5f5f7" height="39.258" id="Rectangle_27167" width="0.327"></rect></g></g><g data-name="Group 32083" id="Group_32083" transform="translate(26.632)"><g data-name="Group 32082" id="Group_32082"><rect height="39.258" id="Rectangle_27168" data-name="Rectangle 27168" fill="#f5f5f7" width="0.327"></rect></g></g></g><g transform="translate(39.716)" data-name="Group 32086" id="Group_32086"><g data-name="Group 32085" id="Group_32085"><rect data-name="Rectangle 27169" fill="#f5f5f7" height="39.258" id="Rectangle_27169" width="0.327"></rect></g></g><g id="Group_32088" transform="translate(46.475)" data-name="Group 32088"><g id="Group_32087" data-name="Group 32087"><rect fill="#f5f5f7" data-name="Rectangle 27170" id="Rectangle_27170" width="0.327" height="39.258"></rect></g></g><g transform="translate(52.832)" data-name="Group 32090" id="Group_32090"><g id="Group_32089" data-name="Group 32089"><rect fill="#f5f5f7" width="0.327" height="39.258" id="Rectangle_27171" data-name="Rectangle 27171"></rect></g></g><g data-name="Group 32092" id="Group_32092" transform="translate(59.592)"><g id="Group_32091" data-name="Group 32091"><rect id="Rectangle_27172" height="39.258" fill="#f5f5f7" width="0.327" data-name="Rectangle 27172"></rect></g></g></g><g id="Group_32094" data-name="Group 32094" transform="translate(11.683 11.718)"><circle r="1.581" data-name="Ellipse 2349" cx="1.581" id="Ellipse_2349" fill="#5c69a5" cy="1.581"></circle></g><g transform="translate(18.206 24.998)" data-name="Group 32095" id="Group_32095"><circle fill="#5c69a5" cy="1.581" id="Ellipse_2350" r="1.581" cx="1.581" data-name="Ellipse 2350"></circle></g><g data-name="Group 32096" transform="translate(45.057 11.882)" id="Group_32096"><path data-name="Path 56611" transform="translate(-722.201 -51.907)" id="Path_56611" fill="#5c69a5" d="M725.364,53.488a1.581,1.581,0,1,1-1.581-1.581A1.581,1.581,0,0,1,725.364,53.488Z"></path></g></g><g transform="translate(488.118 49.661)" id="Group_32207" data-name="Group 32207"><g id="Group_32163" transform="translate(19.503 107.962)" data-name="Group 32163"><path id="Path_56661" data-name="Path 56661" d="M555.788,331.692v5.952l-10.817-.42v-5.532Z" transform="translate(-544.971 -331.692)" fill="#f7b369"></path></g><g data-name="Group 32164" transform="translate(45.284 107.291)" id="Group_32164"><path transform="translate(-493.833 -330.32)" id="Path_56662" data-name="Path 56662" d="M503.846,330.32v5.952l-10.013-.42V330.32Z" fill="#f7b369"></path></g><g transform="translate(15.988 39.54)" id="Group_32165" data-name="Group 32165"><path fill="#a37b90" d="M500.263,194.558s-6.583,11.991-11.209,32.494a236.191,236.191,0,0,0-5.129,34.168h18.252s2.03-15.248,2.571-21.281a135.385,135.385,0,0,1,2.341-14.109s2.5,34.8,3.1,35.39,18.069.13,17.882-.669-6.634-58.944-7.107-62.749C519.511,186.1,500.263,194.558,500.263,194.558Z" data-name="Path 56663" transform="translate(-483.925 -191.605)" id="Path_56663"></path></g><g data-name="Group 32169" id="Group_32169" transform="translate(42.799 110.105)"><g id="Group_32168" data-name="Group 32168"><g data-name="Group 32167" id="Group_32167"><g id="Group_32166" data-name="Group 32166"><path transform="translate(-481.69 -336.081)" id="Path_56664" data-name="Path 56664" fill="#92b4ea" d="M481.69,348.027c0,1.051.341,2.252,1.038,2.555a42.364,42.364,0,0,0,11.285.487c4.73-.429,5.712-.79,6.06-1.235.17-.227-.162-1.278-.544-2.295-.024-.05-.04-.109-.065-.159-.195-.513-.4-1.009-.544-1.362a5.9,5.9,0,0,0-.535-.966,16.994,16.994,0,0,1-1.785-3.025c-.341-1.042-.86-3.294-1.209-4.353a1.894,1.894,0,0,0-1.2-1.26s-9.727-.689-10.425-.084-1.038,5.554-1.038,6.3v.748a19.064,19.064,0,0,1-.762,3.219c-.082.286-.146.554-.195.8A3.359,3.359,0,0,0,481.69,348.027Z"></path></g></g></g></g><g data-name="Group 32170" id="Group_32170" transform="translate(2.628 110.544)"><path id="Path_56665" d="M543.631,350.629c.617.277,26.86,1.059,27.469,0a9.74,9.74,0,0,0,.4-2.765c.216-3.21.216-7.983.216-7.983a20.678,20.678,0,0,0,.154-2.386c-.031-.748-12.655-.463-12.655-.463l-8.205,7.051a14.447,14.447,0,0,0-4.712,0c-1.3.227-2.144,1.966-2.56,3.605C543.369,349.142,543.338,350.494,543.631,350.629Z" data-name="Path 56665" transform="translate(-543.434 -336.979)" fill="#92b4ea"></path></g><g data-name="Group 32171" id="Group_32171" transform="translate(32.154 55.044)"><path data-name="Path 56666" fill="#f7b369" transform="translate(-526.539 -223.348)" id="Path_56666" d="M533.536,242.241a.174.174,0,0,0,.171-.185c-.006-.075-.575-7.568-.74-10.889s-.171-4.906-.171-4.922a.173.173,0,0,0-.1-.155l-5.913-2.726a.172.172,0,0,0-.144.312l5.814,2.68c0,.413.03,1.99.172,4.829.165,3.325.735,10.822.74,10.9A.171.171,0,0,0,533.536,242.241Z"></path></g><g transform="translate(47.086 112.554)" id="Group_32172" data-name="Group 32172"><path data-name="Path 56667" id="Path_56667" transform="translate(-493.988 -341.095)" d="M501.952,344.145a.172.172,0,0,0,.046-.338c-.158-.044-3.915-1.077-5.9-.723l-1.318.234c1.015-.786,3.32-2.362,4.732-1.738a.172.172,0,0,0,.139-.314c-2.047-.908-5.463,2.081-5.607,2.208a.171.171,0,0,0,.144.3l1.97-.35c1.909-.339,5.708.707,5.746.717A.167.167,0,0,0,501.952,344.145Z" fill="#a37b90"></path></g><g transform="translate(11.759 113.169)" data-name="Group 32173" id="Group_32173"><path d="M572.372,345.313l4.937-.525a.172.172,0,0,0,.115-.279l-1.716-2.092a.172.172,0,0,0-.265.218l1.513,1.846-4.6.491a.172.172,0,0,0,.018.342Z" id="Path_56668" fill="#a37b90" transform="translate(-572.2 -342.353)" data-name="Path 56668"></path></g><g transform="translate(48.473 49.081)" data-name="Group 32174" id="Group_32174"><path transform="translate(-498.127 -211.139)" fill="#f7b369" data-name="Path 56669" d="M502.682,217.677a.171.171,0,0,0,.1-.311,13.539,13.539,0,0,1-4.32-6.108.172.172,0,1,0-.327.1,13.9,13.9,0,0,0,4.446,6.282A.173.173,0,0,0,502.682,217.677Z" id="Path_56669"></path></g><g data-name="Group 32175" transform="translate(30.393 14.334)" id="Group_32175"><path id="Path_56670" transform="translate(-483.925 -139.997)" fill="#f7b369" d="M496.914,140a17.987,17.987,0,0,1,9.738,4.021c4.334,3.731,8.759,16.1,6.321,19.984s-5.541,4.154-5.541,4.154l.181,4.515-23.688.221s1.952-28.736,2.9-30.867S496.914,140,496.914,140Z" data-name="Path 56670"></path></g><g data-name="Group 32176" transform="translate(0 25.969)" id="Group_32176"><path transform="translate(-573.921 -163.82)" d="M587.584,165.124a6.467,6.467,0,0,0-3.536-1.213,13.11,13.11,0,0,0-4.009.138c-1.32.281,1.205,1.526,1.811,1.6s.949.808.949.808a61.047,61.047,0,0,0-6.953,1.806c-1.958.785-.632,1.9-.632,1.9s-1.515,1.114-1.264,1.843,2.943.1,2.943.1-2.487,1.3-1.847,2.006,13.275-.568,14.717-3.567S587.584,165.124,587.584,165.124Z" fill="#f48462" data-name="Path 56671" id="Path_56671"></path></g><g id="Group_32177" data-name="Group 32177" transform="translate(35.739 1.224)"><path transform="translate(-528.7 -113.156)" id="Path_56672" d="M529.917,113.156s-1.939,2.132-.923,4.527,2.234-4.293,2.234-4.293Z" data-name="Path 56672"></path></g><g data-name="Group 32179" id="Group_32179" transform="translate(37.453 11.013)"><g data-name="Group 32178" id="Group_32178" transform="translate(0)"><path data-name="Path 56673" fill="#f48462" transform="translate(-518.499 -133.199)" d="M524.283,133.2l.012,4.283s-.769,1.233-3.273,1.444a4.438,4.438,0,0,1-2.523-.263l.254-2.17.25-2.116,4.521-1.009Z" id="Path_56673"></path></g></g><g id="Group_32181" transform="translate(37.613 11.183)" data-name="Group 32181"><g id="Group_32180" transform="translate(0)" data-name="Group 32180"><path id="Path_56674" d="M523.677,133.547c-.011.117.682.5.614.654-.952,2.142-4.4,3.177-5.48,3.277l.345-2.922Z" transform="translate(-518.811 -133.547)" data-name="Path 56674"></path></g></g><g id="Group_32183" transform="translate(35.22 0.849)" data-name="Group 32183"><g data-name="Group 32182" id="Group_32182"><path id="Path_56675" transform="translate(-512.263 -112.389)" fill="#f48462" data-name="Path 56675" d="M514.809,112.989a4.043,4.043,0,0,0-1.268,1.838c-.583,1.645-1.766,5.487-1.06,7.863.918,3.088,3.7,2.551,5.356,1.922a5.508,5.508,0,0,0,2.411-1.679,2.331,2.331,0,0,0,2.584-.978,2.045,2.045,0,0,0-2.5-3.236l.8-1.62S518.1,110.385,514.809,112.989Z"></path></g></g><g transform="translate(43.316 7.52)" id="Group_32184" data-name="Group 32184"><path data-name="Path 56676" transform="translate(-513.718 -126.048)" id="Path_56676" d="M513.889,127.784a.172.172,0,0,0,.1-.033l1.926-1.393a.172.172,0,1,0-.2-.278l-1.925,1.393a.171.171,0,0,0,.1.311Z"></path></g><g transform="translate(43.803 8.561)" data-name="Group 32185" id="Group_32185"><path transform="translate(-514.059 -128.179)" d="M515.5,128.845a.172.172,0,0,0,.043-.338l-1.272-.323a.172.172,0,1,0-.085.333l1.272.323A.181.181,0,0,0,515.5,128.845Z" data-name="Path 56677" id="Path_56677"></path></g><g id="Group_32186" data-name="Group 32186" transform="translate(36.783 5.761)"><path transform="translate(-529.954 -122.445)" data-name="Path 56678" id="Path_56678" d="M530.317,125.249a.171.171,0,0,0,.154-.246,2.5,2.5,0,0,1,.322-2.286.172.172,0,1,0-.278-.2,2.813,2.813,0,0,0-.353,2.636A.173.173,0,0,0,530.317,125.249Z"></path></g><g id="Group_32187" transform="translate(36.267 5.087)" data-name="Group 32187"><path data-name="Path 56679" d="M531.723,122.392a.171.171,0,0,0,.165-.127l.266-.983a.172.172,0,0,0-.121-.211.17.17,0,0,0-.21.121l-.266.983a.172.172,0,0,0,.121.211A.177.177,0,0,0,531.723,122.392Z" id="Path_56679" transform="translate(-531.551 -121.065)"></path></g><g id="Group_32188" data-name="Group 32188" transform="translate(11.709 14.615)"><path fill="#f7b369" id="Path_56680" d="M552.47,145.076l-.658,28.8h-6.4l.76-12.591a62.174,62.174,0,0,1-10.311.935,37.086,37.086,0,0,1-8.108-.545l.993-10.1a31.031,31.031,0,0,0,12.866-3.9c5.845-3.545,8.019-7.2,11.716-7.108S552.47,145.076,552.47,145.076Z" data-name="Path 56680" transform="translate(-527.75 -140.574)"></path></g><g transform="translate(38.977 5.269)" data-name="Group 32189" id="Group_32189"><path transform="translate(-526.001 -121.438)" data-name="Path 56681" id="Path_56681" d="M526.173,122.765a.171.171,0,0,0,.165-.127l.266-.983a.172.172,0,0,0-.332-.089l-.266.983a.173.173,0,0,0,.122.211A.176.176,0,0,0,526.173,122.765Z"></path></g><g id="Group_32190" data-name="Group 32190" transform="translate(36.267 4.064)"><path id="Path_56682" transform="translate(-530.428 -118.972)" data-name="Path 56682" d="M530.6,119.392c.016,0,.83-.077.83-.077a.171.171,0,0,0,.154-.187.169.169,0,0,0-.187-.155l-.814.076a.172.172,0,0,0,.017.343Z"></path></g><g id="Group_32191" transform="translate(38.719 4.14)" data-name="Group 32191"><path data-name="Path 56683" id="Path_56683" transform="translate(-524.824 -119.127)" d="M526.094,119.949a.172.172,0,0,0,.069-.329l-1.1-.478a.172.172,0,0,0-.138.315l1.1.478A.173.173,0,0,0,526.094,119.949Z"></path></g><g transform="translate(36.396 0)" id="Group_32192" data-name="Group 32192"><path d="M517.956,117.83s-.469,1.776-.807,1.554-.622-2.8-.352-3.943.465-1.722.465-1.722-4.672-.482-5.889-1.61,1.4-1.81,4.054-1.268a7.723,7.723,0,0,1,3.693,1.558s1.673-.225,2.282.8-.865,4.876-.865,4.876S520.131,117.1,517.956,117.83Z" transform="translate(-511.066 -110.651)" data-name="Path 56684" id="Path_56684"></path></g><g transform="translate(38.096 9.243)" data-name="Group 32193" id="Group_32193"><path id="Path_56685" d="M526.173,130.694a.17.17,0,0,0,.1-.029l1.146-.777a.172.172,0,0,0-.193-.284l-1.146.777a.172.172,0,0,0,.1.314Z" transform="translate(-526.001 -129.575)" data-name="Path 56685"></path></g><g transform="translate(5.184 29.351)" id="Group_32194" data-name="Group 32194"><path d="M591.084,175.109a.172.172,0,0,0,.148-.085L593.587,171a.172.172,0,0,0-.3-.173l-2.355,4.022a.173.173,0,0,0,.062.235A.17.17,0,0,0,591.084,175.109Z" id="Path_56686" data-name="Path 56686" transform="translate(-590.912 -170.743)"></path></g><g transform="translate(31.851 17.304)" id="Group_32195" data-name="Group 32195"><path data-name="Path 56687" transform="translate(-534.054 -146.078)" d="M537.684,166.976a.17.17,0,0,0,.062-.011.173.173,0,0,0,.1-.222c-1.216-3.174-3.03-8.038-3.043-8.43a30.539,30.539,0,0,1,2.117-2.672.168.168,0,0,0,.04-.127.171.171,0,0,0-.062-.118,15.942,15.942,0,0,1-2.505-2.345c.026-.38,2.125-4.326,3.442-6.719a.171.171,0,1,0-.3-.166c-1.074,1.95-3.563,6.531-3.478,6.954a12.9,12.9,0,0,0,2.489,2.43,21.946,21.946,0,0,0-2.08,2.7c-.083.329,1.881,5.536,3.059,8.61A.172.172,0,0,0,537.684,166.976Z" fill="#5c69a5" id="Path_56687"></path></g><g id="Group_32196" transform="translate(35.749 19.849)" data-name="Group 32196"><path id="Path_56688" fill="#5c69a5" d="M516.981,178.669h8.243L523.15,151.29h-5.7Z" data-name="Path 56688" transform="translate(-516.981 -151.29)"></path></g><g transform="translate(41.919 23.458)" id="Group_32197" data-name="Group 32197"><path d="M495.878,158.679s1.935,24.569,2.056,24.46,10.324-.283,10.324-.283l-.339-7.163Z" fill="#f7b369" id="Path_56689" data-name="Path 56689" transform="translate(-495.878 -158.679)"></path></g><g data-name="Group 32198" transform="translate(43.803 17.304)" id="Group_32198"><path fill="#5c69a5" d="M509.753,166.976a.171.171,0,0,0,.16-.11c1.178-3.075,3.142-8.281,3.059-8.611a21.988,21.988,0,0,0-2.08-2.7,12.919,12.919,0,0,0,2.489-2.43c.084-.423-2.4-5-3.478-6.954a.172.172,0,1,0-.3.166,73.008,73.008,0,0,1,3.44,6.74,17.176,17.176,0,0,1-2.5,2.324.172.172,0,0,0-.022.244,26.806,26.806,0,0,1,2.121,2.7c-.017.365-1.831,5.229-3.047,8.4a.171.171,0,0,0,.16.233Z" data-name="Path 56690" transform="translate(-509.582 -146.078)" id="Path_56690"></path></g><g id="Group_32199" data-name="Group 32199" transform="translate(33.298 11.442)"><path fill="#f48462" id="Path_56691" transform="translate(-516.624 -134.076)" data-name="Path 56691" d="M523.963,137.718s-6.511-4.076-7.24-3.6,2.826,3.448,2.826,3.448a14.32,14.32,0,0,0-1.7,1.626c-.086.26-.473.9-.77,1.6s-.166,1.161.509,1.888a20.858,20.858,0,0,0,6.035,2.912l.971.067,2.892-4.96s.16-4.344-.773-4.87-1.379,2.858-1.379,2.858Z"></path></g><g transform="translate(39.11 13.014)" data-name="Group 32200" id="Group_32200"><path id="Path_56692" data-name="Path 56692" d="M520.774,140.5a.173.173,0,0,0,.169-.145s.078-.477.364-1.7c.249-1.059.8-1.018.825-1.016a.172.172,0,0,0,.044-.34c-.036-.006-.879-.1-1.2,1.278-.175.748-.272,1.214-.322,1.47l-2.508-1.576a.172.172,0,0,0-.183.291l2.723,1.71A.172.172,0,0,0,520.774,140.5Z" transform="translate(-517.88 -137.295)"></path></g><g transform="translate(36.051 14.756)" id="Group_32201" data-name="Group 32201"><path id="Path_56693" transform="translate(-531.034 -140.861)" d="M531.939,141.84a.172.172,0,0,0,.113-.3l-.734-.635a.172.172,0,0,0-.225.26l.734.635A.169.169,0,0,0,531.939,141.84Z" data-name="Path 56693"></path></g><g data-name="Group 32202" id="Group_32202" transform="translate(23.424 22.845)"><path data-name="Path 56694" id="Path_56694" transform="translate(-555.761 -157.424)" d="M556.913,160.9l.052,0a.432.432,0,0,0,.371-.24c.327-.671-.992-2.743-1.259-3.152a.172.172,0,0,0-.316.1c0,.255.051,2.508.733,3.126A.612.612,0,0,0,556.913,160.9Zm-.776-2.648c.53.9,1.037,1.956.891,2.255-.009.017-.021.042-.091.048a.27.27,0,0,1-.211-.082A4.288,4.288,0,0,1,556.136,158.249Z" fill="#5c69a5"></path></g><g data-name="Group 32203" id="Group_32203" transform="translate(29.956 33.373)"><path d="M544.643,181.1a.172.172,0,0,0,.17-.147l.266-1.783a.172.172,0,1,0-.339-.05l-.266,1.782a.172.172,0,0,0,.144.2Z" transform="translate(-544.471 -178.978)" data-name="Path 56695" fill="#5c69a5" id="Path_56695"></path></g><g data-name="Group 32204" transform="translate(40.352 17.475)" id="Group_32204"><path data-name="Path 56696" fill="#f7b369" transform="translate(-483.709 -146.429)" d="M487.968,146.429l-4.259,6.675s3.722,16.269,12.677,18.141,7.043-8.421,7.043-8.421Z" id="Path_56696"></path></g><g transform="translate(47.194 19.054)" data-name="Group 32205" id="Group_32205"><path fill="#5c69a5" id="Path_56697" data-name="Path 56697" transform="translate(-493.054 -149.661)" d="M501.366,158.918a.172.172,0,0,0,.142-.268c-2.126-3.138-8.1-8.883-8.164-8.941a.172.172,0,0,0-.238.248c.06.057,6.012,5.778,8.118,8.886A.171.171,0,0,0,501.366,158.918Z"></path></g><g id="Group_32206" data-name="Group 32206" transform="translate(52.009 23.964)"><path id="Path_56698" transform="translate(-492.37 -159.715)" fill="#5c69a5" d="M495.816,162.183a.631.631,0,0,0,.179-.024.518.518,0,0,0,.364-.4.473.473,0,0,0-.06-.369c-.468-.8-3.382-1.587-3.713-1.674a.172.172,0,0,0-.16.293C492.836,160.393,494.831,162.183,495.816,162.183Zm-2.587-1.92c1.039.319,2.509.854,2.772,1.3a.135.135,0,0,1,.025.108c-.029.111-.081.14-.129.153C495.443,161.962,494.193,161.074,493.229,160.263Z" data-name="Path 56698"></path></g></g></g></svg></div></div></div><div class="sub-card-wrapper" ng-repeat="item in listData" id="div18"><div class="sub-card" id="div19"><div id="div21" class="head-card"><div class="date-time d-flex" id="div20"><div id="div82" class="icon-clock d-flex align-items-center"><img id="img6" pg-image-id="61f8bee6-cc45-3641-8a8f-f3af98e9feaf.png" src="./img/61f8bee6-cc45-3641-8a8f-f3af98e9feaf.png" alt="clock.png" class="img-fluid"/></div><div class="text-date ml-2 d-flex" id="div3"><label class="mb-0 text-small-disabled" id="text2">{{item.UPDATE_DATE}}</label></div></div><div id="div90"><div class="btn-more cursor-pointer" id="div91" data-toggle="dropdown"><span id="text45" class="ow ow-btnmore"></span></div><div style="
+    border-radius: 8px;
+    will-change: transform;
+    position: absolute;
+    transform: translate3d(691px, 109px, 0px);
+    top: 8px;
+    left: 0px;
+    border: none;
+" id="div92" class="dropdown-menu"><a class="dropdown-item" id="{{item.RISK_PLAN_ID}}" onclick="clickEditRM001_S(this.id)" href="#">Edit</a><a href="#" id="{{item.RISK_PLAN_ID}}" onclick="clickDuplicateRM001_S(this.id)" class="dropdown-item">Duplicate</a><a onclick="clickDeleteRM001_S(this.id)" ng-if="item.STATE_NAME != &#x27;อนุมัติ&#x27;" id="{{item.RISK_PLAN_ID}}" href="#" class="dropdown-item">Delete</a></div></div></div><div onclick="gotoRM001_S_List(this.id)" class="sub-card-detail" id="{{item.RISK_PLAN_ID}}"><div id="div36"><div id="div22" class="status-card mt-3"><div class="status-active d-flex align-items-center justify-content-center" id="div23" ng-if="item.ACTIVE_FLAG == 1"><label class="mb-0" id="text5">Active</label></div><div ng-if="item.ACTIVE_FLAG == 0" class="status-inactive d-flex align-items-center justify-content-center" id="div23"><label class="mb-0" id="text5">Inactive</label></div></div><div class="detail-card" id="div84"><p class="mb-1 mt-2 main-header-16Medium" id="text6">{{item.YEARLY}}</p></div></div><div id="div85" class="footer-card"><div id="div24" class="sumary-status-card d-flex" style="
+    justify-content: space-between;
+"><div id="div26" class="d-flex align-items-center"><div ng-class="{&#x27;ellipse-status&#x27;: item.STATE_NAME == &#x27;บันทึกร่าง&#x27; || item.STATE_NAME== &#x27;รอส่งอนุมัติ&#x27; || item.STATE_NAME == null,&#x27;pending-approval-status&#x27;: item.STATE_NAME == &#x27;รออนุมัติ ลำดับที่ 1 ผอ.ฝ่ายยุทธศาสตร์&#x27; || item.STATE_NAME == &#x27;รออนุมัติ ลำดับที่ 2 รองผู้จัดการยุทธศาสตร์&#x27; || item.STATE_NAME == &#x27;รออนุมัติ ลำดับที่ 3 ผู้จัดการยุทธศาสตร์&#x27;,&#x27;approval-status&#x27;: item.STATE_NAME == &#x27;อนุมัติ&#x27;,&#x27;reject-status&#x27;: item.STATE_NAME == &#x27;ปฏิเสธ&#x27;}" id="div86"><span id="text44"></span></div><div id="div25" class="text-result ml-2"><label class="text-small-disabled text-dark" ng-if="item.STATE_NAME != null" id="text9">{{item.STATE_NAME}}</label><label id="text9" ng-if="item.STATE_NAME == null" class="text-small-disabled text-dark">-</label></div></div><div id="div27" class="d-flex"><div class="icon-all-doc" id="div28"><span class="ow ow-stack-of-sheets" id="text10"></span></div><div clas="number-doc" id="div87"><label class="text-small-disabled text-dark ml-2" id="text11">{{item.RISK_COUNT}}</label></div></div></div></div></div></div></div></div></div><div id="MD_CONFIRM_DELETE" class="modal fade modal-alern" name="warning-delete" role="dialog" tabindex="-1" style="display: none;"><div role="document" class="modal-dialog" id="div7"><div id="div8" class="modal-content"><div style="word-wrap: break-word;" class="modal-body" id="div18"><div class="detail-modal-wrapper" id="div29"><div id="div75" class="icon-modal"><svg height="60.75" width="60.75" viewbox="0 0 60.75 60.75" id="svg8" xmlns="http://www.w3.org/2000/svg"><g id="Group_33964" data-name="Group 33964" transform="translate(-175.625 -36.875)"><path transform="translate(175.625 36.875)" data-name="Path 56157" fill="#ffc955" d="M30.375,0A30.375,30.375,0,1,0,60.75,30.375,30.4,30.4,0,0,0,30.375,0Z" id="Path_56157" fill-rule="evenodd"></path><rect id="Rectangle_27133" data-name="Rectangle 27133" width="7" transform="translate(202.5 49)" rx="3.5" fill="#fff" height="28"></rect><circle cx="3.75" id="Ellipse_2341" r="3.75" cy="3.75" data-name="Ellipse 2341" fill="#fff" transform="translate(202.25 80)"></circle></g></svg></div><div id="div76" class="text-modal text-center mt-4"><p class="text-modal-19Medium" id="text48">ยืนยันการลบ</p><p id="text49" class="text-modal-15Regular mb-0">คุณต้องการลบใช่หรือไม่</p></div></div></div><div id="div77" class="modal-footer justify-content-center border-none"><button data-dismiss="modal" id="button7" type="button" class="btn btn-primary text-btn-14Regular modal-btn modal-cancel-btn">ยกเลิก</button><button pg-connect-action="68507fe7-710f-4965-82e4-870393cce948" class="btn btn-primary modal-btn text-btn-14Regular" id="button5" type="button">ตกลง
+            </button></div></div></div></div><div role="dialog" class="modal fade modal-alern" tabindex="-1" style="display: none;" name="warning-error" id="MD_ERROR"><div role="document" class="modal-dialog" id="div7"><div id="div8" class="modal-content"><div style="word-wrap: break-word;" id="div18" class="modal-body"><div class="detail-modal-wrapper" id="div29"><div class="icon-modal" id="div75"><svg id="svg8" xmlns="http://www.w3.org/2000/svg" width="60.75" height="60.75" viewbox="0 0 60.75 60.75"><g transform="translate(-175.625 -36.875)" id="Group_33964" data-name="Group 33964"><path fill-rule="evenodd" data-name="Path 56157" fill="#ffc955" d="M30.375,0A30.375,30.375,0,1,0,60.75,30.375,30.4,30.4,0,0,0,30.375,0Z" transform="translate(175.625 36.875)" id="Path_56157"></path><rect height="28" transform="translate(202.5 49)" data-name="Rectangle 27133" rx="3.5" fill="#fff" width="7" id="Rectangle_27133"></rect><circle cy="3.75" data-name="Ellipse 2341" transform="translate(202.25 80)" fill="#fff" r="3.75" id="Ellipse_2341" cx="3.75"></circle></g></svg></div><div class="text-modal text-center mt-4" id="div76"><p class="text-modal-19Medium" id="text48">แจ้งเตือน</p><p class="text-modal-15Regular mb-0" id="text49">กรุณาตรวจสอบข้อมูลที่ระบุ</p></div></div></div><div id="div77" class="modal-footer justify-content-center border-none"><button id="button5" data-dismiss="modal" type="button" class="btn btn-primary modal-btn text-btn-14Regular">ตกลง
+            </button></div></div></div></div><div class="modal fade modal-alern" name="Complete" id="MD_COMPLETE" role="dialog" tabindex="-1" style="display: none;"><div id="div30" class="modal-dialog" role="document"><div class="modal-content" id="div63"><div class="modal-body" id="div64" style="word-wrap: break-word;"><div id="div65" class="detail-modal-wrapper"><div id="div66" class="icon-modal"><svg id="correct" xmlns="http://www.w3.org/2000/svg" width="60.75" height="60.75" viewbox="0 0 60.75 60.75"><path fill="#4bae4f" fill-rule="evenodd" data-name="Path 56157" d="M30.375,0A30.375,30.375,0,1,0,60.75,30.375,30.4,30.4,0,0,0,30.375,0Z" id="Path_56157"></path><path id="Path_56158" d="M157.48,165.536a1.9,1.9,0,0,1,0,2.682l-17.8,17.8a1.891,1.891,0,0,1-2.682,0l-8.9-8.9a1.9,1.9,0,1,1,2.682-2.682l7.558,7.558L154.8,165.536A1.884,1.884,0,0,1,157.48,165.536Z" data-name="Path 56158" transform="translate(-112.416 -145.4)" fill-rule="evenodd" fill="#fff"></path></svg></div><div id="div68" class="text-modal text-center mt-4"><p id="msgText1" class="text-modal-19Medium">ลบ</p><p class="text-modal-15Regular mb-0" id="msgText2">ทำการลบเรียบร้อยแล้ว</p></div></div></div><div id="div69" class="modal-footer justify-content-center border-none"><button pg-connect-action="95b2be47-81b1-4fd4-9261-a11261aa6d66" type="button" class="btn btn-primary modal-btn text-btn-14Regular" id="button4">ตกลง</button></div></div></div></div><div class="add-slide-" id="slide-createYear"><div id="div29" class="header-slide"><svg id="svg2" class="icon-back ml-0" height="20px" viewbox="0 0 20 20" onclick="onclickSlideCreateYear(this)" width="20px" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" id="path2" d="M7.22165154,9.89744874 C9.52208535,7.58981934 11.7700755,5.33826192 13.9656219,3.14277649 C14.1209717,2.97988892 14.2765198,2.59362793 13.9656219,2.24739075 C13.6547241,1.90115356 13.1625366,1.93119812 12.9394989,2.16644287 C10.6628164,4.4490153 8.2816569,6.83439128 5.79602051,9.3225708 C5.5986735,9.48506673 5.5,9.67669271 5.5,9.89744874 C5.5,10.1182048 5.5986735,10.315327 5.79602051,10.4888153 C8.60631704,13.2334646 11.1006865,15.6689637 13.2791289,17.7953128 C13.4962463,18 13.9656219,18.1251984 14.3231659,17.7660828 C14.6807098,17.4069672 14.5432434,17.0530853 14.3809204,16.8845825 C12.3062744,14.866628 9.91985146,12.5375834 7.22165154,9.89744874 Z" fill="#555"></path></svg><label class="mb-0 main-header-16Medium ml-1" onclick="onclickSlideCreateYear(this)" id="text7">สร้างปี</label></div><div class="div-body" id="div6"><div id="div30" class="detail"><div id="div8"><label class="text-14Regular" id="text8">ปี</label><select id="year" onchange="onchangeYearRM001_S()" class="form-control inp-disabled text-14Regular"><option value="" id="option3">เลือกปีงบประมาณ</option><option value="{{item.choice_no}}" id="option3" ng-repeat="item in listBoxYear">{{item.display_name}}</option></select></div><div id="div7" class="div-status"><label class="text-14Regular" id="text12">สถานะเปิด/ปิดการใช้งาน</label><div id="div54"><div id="div32" class="checkbox-group row"><div id="div33" class="checkbox mb-2 col-xl-6"><label id="text18" class="checkbox-wrapper w-100"><input type="radio" checked="" name="activeFlag-radio" id="input4" class="checkbox-input" value="1"></input><span class="checkbox-tile select-status-btn" id="text19"><span class="checkbox-label" id="text20">Active</span></span></label></div><div id="div34" class="checkbox mb-2 col-xl-6"><label id="text21" class="checkbox-wrapper w-100"><input class="checkbox-input" type="radio" value="0" id="input5" name="activeFlag-radio"></input><span class="checkbox-tile select-status-btn" id="text22"><span id="text23" class="checkbox-label">Inactive</span></span></label></div></div></div></div></div><div class="div-btn-create" id="div31"><button pg-connect-action="9e751de3-9f05-47de-aec6-ddcfa42595c4" class="btn btn-create text-btn-14Regular" id="btn_create">สร้าง</button></div></div></div></div><pg-footer/></div>

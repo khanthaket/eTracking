@@ -1,0 +1,295 @@
+<div pg-page-name="SM007_S" id="body2"><style>/* width */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+  padding-top: 5px;
+  padding-bottom: 5px;
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+  background-color: lightgray;
+}
+ 
+/* Handle */
+::-webkit-scrollbar-thumb {
+  background: gray; 
+  border-radius: 10px;
+}
+
+/* Handle on hover */
+::-webkit-scrollbar-thumb:hover {
+  background: var(--main-color); 
+}
+
+.cursor-pointer {
+  cursor: pointer;
+}
+
+/* -----------------------modal----------------------- */
+/* ----  modal ยืนยัน ตกลง ใช่ร่วมกันหมด----*/
+.modal-alern.show {
+  background-color: rgb(39 39 39 / 28%);
+}
+.modal-alern .modal-header {
+  display: none;
+}
+.modal-alern .modal-content {
+  border: none;
+  border-radius: 15px;
+  padding: 10px;
+  box-shadow: rgb(149 157 165 / 20%) 0px 8px 24px;
+  width: 80%;
+}
+.modal-dialog {
+  top: 30%;
+  display: flex;
+  justify-content: center;
+
+}
+.icon-modal {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.icon-frame {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.modal-btn {
+  width: 95px;
+  height: 35px;
+  background-color: #282883;
+  border-radius: 5px;
+}
+.modal-cancel-btn{
+  background-color: white;
+  color: #282883;
+  border: 1px solid #282883;
+}
+.modal-btn:hover{
+  background-color: #212176;
+}
+.modal-cancel-btn:hover {
+  background-color: #F7F7FF;
+  color: #282883;
+}
+/* ----  end  modal ยืนยัน ตกลง -----*/
+
+.color-success {
+  background-color: #4BAE4F;
+  color: white;
+}
+
+.color-information {
+  color: #FDD23F;
+  /* background-color: #FDD23F; */
+  font-size: 60px;
+}
+
+.color-danger {
+  color: #F44336;
+}
+.color-lightgray {
+  color: #808080;
+}
+
+.title-frame {
+  padding: 24px;
+  width: 100%;
+  background-color: white;
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.05);
+}
+.search-frame {
+  padding: 24px;
+}
+.input-group {
+  width:30%;
+}
+.input-group input, .input-group-text {
+  border-color: #E6E6E6;
+  border-radius: 5px;
+  color: #E6E6E6;
+}
+.border-none {
+  border: none;
+}
+.border-left-none{
+  border-left: none;
+}
+.input-group-text {
+  background-color: white;
+}
+
+.main-detail-frame{
+  padding: 24px
+}
+
+.button-page-wrapper {
+  width: 100%;
+  padding: 0 32px;
+  /* text-align: right; */
+  /* height: 100%; */
+  display: grid;
+  justify-content: flex-end;
+  align-items: flex-end;
+  margin-top: 6em;
+}
+
+/* .table-wrapper{
+  overflow-x: auto;
+  display: block;
+} */
+
+table {
+  width: 100%;
+  overflow-x: auto;
+  display: block;
+  padding: 16px 8px;
+  border-collapse: unset;
+}
+table tr {
+  line-height: 16px;
+  /* padding-bottom: 16px; */
+  margin-bottom: 16px;
+  display: inline-table;
+}
+table tr th, table tr td {
+  width: 100%;
+  min-width: 20em;
+  max-width: 30em;
+}
+table th {
+  text-align: center;
+  color: #A8A8A8;
+  font-weight: unset;
+  height: 80px;
+}
+table td{
+  text-align: center;
+}
+.table-detail-frame{
+  background-color: white;
+  height: 80px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+  border-radius: 10px;
+}
+table tr td:first-child {
+  border-top-left-radius: 10px;
+  border-bottom-left-radius: 10px;
+}
+table tr td:last-child {
+  border-top-right-radius: 10px;
+  border-bottom-right-radius: 10px;
+}
+.icon-edit {
+  color: #77849E;
+}
+.no-data-frame {
+  border: 1px solid #D9D9D9;
+  border-radius: 10px;
+  margin-top: 24px;
+  height: 100%;
+}
+.no-data {
+    margin-top: 12em;
+    margin-bottom: 12em;
+}
+.no-data-text {
+  font-size: 13px;
+  color: #CECECE;
+}
+.border-bottom {
+  border-color: #263238;
+}
+/* -------------------------slide--------------------------- */
+#slide-input-object.slide-input-show {
+    right: 0;
+}
+#slide-input-object {
+    width: 100%;
+    position: absolute;
+    background-color: white;
+    height: 100%;
+    z-index: 1000;
+    right: -150%;
+    box-shadow: rgb(0 0 0 / 10%) 0px 3px 6px 0px;
+    transition: all 0.5s !important;
+    overflow-y: auto;
+    padding-bottom: 24px;
+}
+.input-frame {
+    padding: 32px;
+}
+
+/* -----------------radio btn--------------------- */
+.select-status-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 35px;
+  border-radius: 5px;
+  border: 2px solid #EBEBEB;
+  background-color: #fff;
+  transition: 0.15s ease;
+  cursor: pointer;
+  /* position: relative; */
+}
+.radio-status:checked+.select-status-btn{
+  background-color: #F8F8FD !important;
+  border: 1px solid #282883;
+}
+.radio-status:checked+ .select-status-btn:before{
+  transform: scale(1);
+  opacity: 1;
+  background-color: #282883;
+}
+.radio-wrapper {
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+.radio {
+  width: 50%
+}
+.radio-status {
+  clip: rect(0 0 0 0);
+  -webkit-clip-path: inset(100%);
+  clip-path: inset(100%);
+  height: 1px;
+  overflow: hidden;
+  position: absolute;
+  white-space: nowrap;
+  width: 1px;
+}
+
+.select-status-btn:before {
+  content: "";
+  position: absolute;
+  display: block;
+  width: 12px;
+  height: 12px;
+  /* border: 2px solid #b5bfd9; */
+  background-color: #fff;
+  border-radius: 100%;
+  left: 91%;
+  top: 10%;
+  opacity: 0;
+  transform: scale(0);
+  transition: 0.25s ease;
+  background-image: url("./img/e78a0048-9e8a-3522-8def-a23bb3234205.png");
+  background-size: 7px;
+  background-repeat: no-repeat;
+  background-position: 50% 50%;
+}
+/* -----------------------------end radio btn */</style><div id="div2" style="min-height: 680px;" class="page__content"><div id="slide-input-object"><div class="cursor-pointer title-frame top-navbar d-flex" id="div94" pg-connect-action="665f4a01-7b2b-412a-b9a5-7ebc23503007"><div id="div93" class="mr-3 d-flex align-items-center cursor-pointer"><span id="text60" class="ow ow-back"></span></div><label id="text56" class="main-header-16Medium mb-0 cursor-pointer">User Information</label></div><div class="input-frame" id="div25"><div id="div95" class="border-bottom pb-3"><div class="row" id="div19"><div class="col-lg-4 col-md-6 mb-3" id="div21"><label class="main-header-16Medium" id="text6">รหัสผู้ใช้</label><input class="form-control text-14Regular" type="text" id="input3" disabled="" value="krisada.w"></input></div><div id="div16" class="col-lg-4 col-md-6 mb-3"><label class="main-header-16Medium" id="text7">อีเมล</label><input type="text" class="form-control text-14Regular" id="input4" disabled="" value="krisada.w@gmail.com"></input></div><div class="col-lg-4 mb-3" id="div8"><label id="text7" class="main-header-16Medium">สถานะเปิด/ปิดใช้งาน</label><div style="
+" id="div14" class="d-flex"><div class="radio mr-2" id="div17"><label id="div16" class="radio-wrapper mb-0"><input value="Active" id="radio1" class="radio-status" type="radio" checked="" name="status-radio"></input><span class="select-status-btn" id="div15"><label class="mb-0" id="text10">Active</label></span></label></div><div id="div18" class="radio"><label id="text14" class="radio-wrapper mb-0"><input type="radio" class="radio-status" name="status-radio" value="Inactive" id="input6"></input><span class="select-status-btn" id="text15"><label id="text16" class="mb-0">Inactive</label></span></label></div></div></div></div><div class="row mt-3" id="div22"><div class="col-md-2 mb-3" id="div23"><label id="text8" class="main-header-16Medium">รหัสผู้ใช้</label><input class="form-control text-14Regular" id="input5" value="นาย" type="text" disabled=""></input></div><div id="div24" class="col-md-5 mb-3"><label id="text9" class="main-header-16Medium">ชื่อ</label><input value="กฤษดา" disabled="" type="text" id="input7" class="form-control text-14Regular"></input></div><div class="col-md-5 mb-3" id="div37"><label class="main-header-16Medium" id="text31">นามสกุล</label><input id="input14" disabled="" value="วิเชียรปัญญา" type="text" class="form-control text-14Regular"></input></div></div><div id="div29" class="row mt-3"><div class="col-md-6 mb-3" id="div30"><label id="text21" class="main-header-16Medium">หน่วยงาน</label><input class="form-control text-14Regular" value="ฝ่ายบัญชี" type="text" disabled="" id="input10"></input></div><div id="div32" class="col-md-6 mb-3"><label id="text22" class="main-header-16Medium">ตำแหน่ง</label><input type="text" disabled="" class="form-control text-14Regular" value="ชำนาญการพิเศษ วิเคราะห์ต้นทุน" id="input11"></input></div></div></div><div id="div26" class="mt-4"><label id="text11" class="main-header-16Medium">User Role Mapping</label><div id="div27" class="row"><div class="col-lg-4" id="div28"><label id="text33" class="main-header-16Medium">Role no.</label><select id="select2" value="0" class="form-control main-header-16Medium"><option value="0" id="option2">R001 - Admin</option><option value="1" id="option3">R002 - Admin2</option></select></div></div></div></div><div class="button-page-wrapper text-btn-14Regular" id="div50"><button class="btn btn-save" id="button8">บันทึก</button></div></div><div class="title-frame" id="div4"><div id="div5" class="name-page d-flex"><div class="text-title" id="div7"><label class="mb-0 main-header-16Medium" id="text3">User Information</label></div></div></div><div id="div6" class="search-frame"><div id="div10" class="input-group"><div class="input-group-prepend" id="div11"><div class="input-group-text d-flex align-items-center" id="div12"><span id="text3" class="ow ow-loupe"></span></div></div><input type="text" class="form-control border-left-none" id="input2" placeholder="Search"></input></div></div><div class="main-detail-frame" style="
+" id="div8"><div class="table-wrapper" id="div13"><table id="table2"><thead id="thead2"><tr id="tr2" class="main-header-16Medium"><th id="th2">รหัสผู้ใช้</th><th id="th3">Role No.</th><th id="th4">สถานะ</th><th id="th5"></th></tr></thead><tbody id="tbody2"><tr id="tr3" class="table-detail-frame"><td id="td2">krisada.w</td><td id="td3">R001 - Admin</td><td id="td4">Active</td><td id="td5"><div pg-connect-action="d75156a1-e2e2-4454-ab62-d73226714f4c" class="icon-edit cursor-pointer" id="div14"><span class="ow ow-path55167" id="text4"></span></div></td></tr><tr class="table-detail-frame" id="tr4"><td id="td6">krisada.w</td><td id="td7">R001 - Admin</td><td id="td8">Active</td><td id="td9"><div pg-connect-action="daecbb94-ffd2-41d7-b2b0-1ed0e11ad1e4" class="icon-edit cursor-pointer" id="div15"><span id="text5" class="ow ow-path55167"></span></div></td></tr></tbody></table><div id="div9" class="no-data-frame"><div class="no-data" id="div20"><div class="img-no-data text-center" id="div31"><img id="img2" src="./img/970161fa-aacd-3c9b-8ae5-acf25f729a2a.png" pg-image-id="970161fa-aacd-3c9b-8ae5-acf25f729a2a.png" alt="nodata.png" class="img-fluid mb-2 border-bottom"/></div><p id="text27" class="mb-2 text-center no-data-text">No data</p></div></div></div></div></div><div tabindex="-1" class="modal modal-alern fade" id="MD_429A" role="dialog" name="save-success" style="display: none;"><div class="modal-dialog" id="div33" role="document"><div id="div34" class="modal-content"><div style="word-wrap: break-word;" class="modal-body" id="div35"><div id="div36" class="detail-modal-wrapper"><div class="icon-modal" id="div38"><div class="icon-frame color-success" id="div39"><span class="ow ow-path56158" id="text12"></span></div></div><div id="div40" class="text-modal text-center mt-4"><p id="text13" class="text-modal-19Medium">บันทึก</p><p class="text-modal-15Regular mb-0" id="text17">ทำการบันทึกข้อมูลลงระบบสำเร็จ</p></div></div></div><div class="modal-footer justify-content-center border-none" id="div41"><button type="button" id="button2" class="btn btn-primary modal-btn text-btn-14Regular">ตกลง</button></div></div></div></div><div class="modal modal-alern fade" tabindex="-1" role="dialog" style="display: none;" id="MD_D3A2" name="warning-delete"><div role="document" id="div42" class="modal-dialog"><div class="modal-content" id="div43"><div style="word-wrap: break-word;" id="div44" class="modal-body"><div id="div45" class="detail-modal-wrapper"><div id="div46" class="icon-modal"><div id="div70" class="icon-frame color-information"><span class="ow ow-danger-sign" id="text18"></span></div></div><div class="text-modal text-center mt-4" id="div47"><p class="text-modal-19Medium" id="text19">ยืนยันการลบ</p><p class="text-modal-15Regular mb-0" id="text20">คุณต้องการลบใช่หรือไม่</p></div></div></div><div class="modal-footer justify-content-center border-none" id="div48"><button type="button" id="button7" class="btn btn-primary text-btn-14Regular modal-btn modal-cancel-btn">ยกเลิก</button><button id="button5" type="button" class="btn btn-primary modal-btn text-btn-14Regular">ตกลง</button></div></div></div></div><div class="modal modal-alern fade" tabindex="-1" style="display: none;" id="MD_D06B" name="delete-success" role="dialog"><div role="document" class="modal-dialog" id="div49"><div class="modal-content" id="div51"><div class="modal-body" style="word-wrap: break-word;" id="div52"><div id="div53" class="detail-modal-wrapper"><div id="div54" class="icon-modal"><div id="div55" class="icon-frame color-success"><span id="text23" class="ow ow-path56158"></span></div></div><div class="text-modal text-center mt-4" id="div56"><p id="text24" class="text-modal-19Medium">ลบ</p><p id="text25" class="text-modal-15Regular mb-0">ทำการลบเรียบร้อยแล้ว</p></div></div></div><div class="modal-footer justify-content-center border-none" id="div57"><button id="button3" class="btn btn-primary modal-btn text-btn-14Regular" type="button">ตกลง</button></div></div></div></div></div>

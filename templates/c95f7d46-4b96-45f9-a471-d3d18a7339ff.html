@@ -1,0 +1,380 @@
+<div data-autofill-highlight="false" pg-page-name="RM005_S_list" id="body2"><style>/* #slide-add-info {right: 0 !important} */
+
+.title-frame {
+    padding: 24px 50px;
+    width: 100%;
+    background-color: white;
+    box-shadow: 0 3px 6px rgb(0 0 0 / 10%);
+}
+.page-detail {
+    padding: 24px 50px 0;
+    height: 100%;
+}
+.cursor-pointer {
+  cursor: pointer;
+}
+.add-plan-risk {
+  display: flex;
+  align-items: center;
+}
+.add-plan-risk span:hover svg{
+  fill: #282883 !important;
+}
+.add-plan-risk label:hover {
+  color: #282883;
+}
+/* -----------------------modal----------------------- */
+/* ----  modal ยืนยัน ตกลง ใช่ร่วมกันหมด----*/
+.modal-large {
+  width: 800px !important;
+}
+.modal-alern.show {
+    background-color: rgb(39 39 39 / 28%);
+  }
+  .modal-alern .modal-header {
+    display: none;
+  }
+  .modal-alern .modal-content {
+    border: none;
+    border-radius: 15px;
+    padding: 10px;
+    box-shadow: rgb(149 157 165 / 20%) 0px 8px 24px;
+    width: 80%;
+  }
+  .modal-dialog {
+    top: 30%;
+    display: flex;
+    justify-content: center;
+  
+  }
+  .icon-modal {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .icon-frame {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .modal-btn {
+    width: 95px;
+    height: 35px;
+    background-color: #282883;
+    border-radius: 5px;
+  }
+  .modal-cancel-btn{
+    background-color: white;
+    color: #282883;
+    border: 1px solid #282883;
+  }
+  .modal-btn:hover{
+    background-color: #212176;
+  }
+  .modal-cancel-btn:hover {
+    background-color: #F7F7FF;
+    color: #282883;
+  }
+  .modal-footer {
+    border-top: none;
+  }
+  /* ----  end  modal ยืนยัน ตกลง -----*/
+  
+  .color-success {
+    background-color: #4BAE4F;
+    color: white;
+  }
+  
+  .color-information {
+    color: #FDD23F;
+    /* background-color: #FDD23F; */
+    font-size: 60px;
+  }
+  
+  .color-danger {
+    color: #F44336;
+  }
+  .color-lightgray {
+    color: #808080;
+  }
+  /* -------------------------------------------- */
+/* ----------radio----------- */
+.select-status-btn {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 40px;
+    border-radius: 5px;
+    border: 2px solid #EBEBEB;
+    background-color: #fff;
+    transition: 0.15s ease;
+    cursor: pointer;
+    /* position: relative; */
+  }
+  .radio-status:checked+.select-status-btn{
+    background-color: #F8F8FD !important;
+    border: 1px solid #282883;
+  }
+  .radio-status:checked+ .select-status-btn:before{
+    transform: scale(1);
+    opacity: 1;
+    background-color: #282883;
+  }
+  .radio-status:disabled+ .select-status-btn {
+    background-color: #F4F4F4;
+    color: #BEBEBE;
+  }
+  .radio-wrapper {
+    width: 100%;
+    height: 100%;
+    position: relative;
+  }
+  .radio {
+    width: 100%
+  }
+  .radio-status {
+    clip: rect(0 0 0 0);
+    -webkit-clip-path: inset(100%);
+    clip-path: inset(100%);
+    height: 1px;
+    overflow: hidden;
+    position: absolute;
+    white-space: nowrap;
+    width: 1px;
+  }
+  
+  .select-status-btn:before {
+    content: "";
+    position: absolute;
+    display: block;
+    width: 12px;
+    height: 12px;
+    /* border: 2px solid #b5bfd9; */
+    background-color: #fff;
+    border-radius: 100%;
+    left: 80%;
+    top: 10%;
+    opacity: 0;
+    transform: scale(0);
+    transition: 0.25s ease;
+    background-image: url("./img/e78a0048-9e8a-3522-8def-a23bb3234205.png");
+    background-size: 7px;
+    background-repeat: no-repeat;
+    background-position: 50% 50%;
+  }
+/* ----end radio----- */
+/* ------search group------- */
+.input-group {
+  height: 38px;
+  width: 100%;
+}
+.input-group-text {
+  background-color: white;
+  border-right: none;
+  border-color: #E6E6E6;
+  color: #C7C7C7;
+}
+.search-group .form-control {
+  border-left: none;
+  border-color: #E6E6E6;
+}
+.search-group input::-webkit-input-placeholder{
+  color: #C7C7C7;
+}
+
+/* -------end search group--------- */
+
+/* -----slide add information---- */
+#slide-add-info {
+  width: 100%;
+  position: fixed;
+  background-color: white;
+  height: 100%;
+  z-index: 1050;
+  right: -150%;
+  box-shadow: rgb(0 0 0 / 10%) 0px 3px 6px 0px;
+  transition: all 0.5s !important;
+  overflow-y: auto;
+}
+#slide-add-info.slide-show {
+  right: 0;
+}
+.slide-detail {
+  padding: 24px 50px;
+}
+.detail-name {
+  display: flex;
+  align-items: center;
+}
+/* ---end slide add information--- */
+
+/* ---- ตารางหลักหน้าแรก table main ----*/
+.wrapper__table--main {
+  margin-top: 32px;
+  /* margin-bottom: 16px; */
+  /* padding-bottom: 24px */
+}
+.table-responsive {
+  overflow-x: auto;
+  border-radius: 1rem;
+}
+.border-radius-table{
+  /* border-radius: 1rem; */
+  /* overflow-x: hidden; */
+  border: 1px solid #D9D9D9;
+  /* padding-bottom: 24px; */
+  margin-bottom: 24px;
+}
+.table-main {
+  background-color: white;
+  border-radius: 1rem;
+}
+
+.table-main thead tr th,
+.table-main tbody tr td {
+  width: 100%;
+  min-width: 10em;
+  max-width: 15em;
+  word-wrap: break-word;
+  white-space: nowrap;
+  vertical-align: middle;
+  vertical-align: text-top;
+  border: 1px solid #d9d9d9;
+}
+.table-main thead tr .large-th {
+  width: 100%;
+  min-width: 30em;
+}
+
+.table-main thead tr th {
+  background-color: #424e83;
+  color: #ffffff;
+  text-align: center;
+  padding: 1.4rem 2em;
+  vertical-align: middle;
+}
+
+.table-main tbody tr td {
+  color: #292929;
+  padding: 2rem 2.5em;
+  text-align: center;
+  border-color: #D9D9D9;
+}
+table .main-section {
+  background-color: #EFEFF7;
+}
+table .main-section td:first-child {
+  border-right: none;
+  text-align: left;
+  position: relative;
+}
+td .more-note {
+  width: 30em;
+  white-space: normal;
+  text-align: left;
+}
+.icon-edit, .icon-delete {
+  color: #77849E;
+  font-size: 25px;
+  cursor: pointer;
+}
+
+.icon-edit svg:hover,
+.icon-delete svg:hover {
+  fill: #292929;
+}
+/* ---- end table main ----*/
+
+/* --------date input format-------- */
+input#endDate {
+    position: relative;
+    width: 100%;
+    height: 37px;
+    /* color: white; */
+}
+
+input#endDate:before {
+    position: absolute;
+    content: attr(data-date);
+    display: inline-block;
+    color: black;
+}
+
+input#endDate::-webkit-datetime-edit, input::-webkit-inner-spin-button, input::-webkit-clear-button {
+    display: none;
+}
+
+input#endDate::-webkit-calendar-picker-indicator {
+    position: absolute;
+    right: 12px;
+    color: black;
+    opacity: 1;
+    cursor: pointer;
+}
+
+
+/* -------- สี Scrollbar Color -------- */
+::-webkit-scrollbar {
+  height: 0.5em;
+  width: 0.5em;
+  padding-top: 5px;
+  padding-bottom: 5px;
+}
+ 
+::-webkit-scrollbar-track {
+  background-color: #f2f2f2 !important;
+}
+ 
+::-webkit-scrollbar-thumb {
+  background: #282883 !important;
+  border-radius: 10px;
+}
+ 
+::-webkit-scrollbar-thumb:hover {
+  background: #282883 !important;
+}
+/* --------end Scrollbar Color -------- */
+</style><style>.button-8dddfc28fe-responsive{height:;}.div-ab874b8f54-responsive{padding-top:26px;padding-right:21px;padding-bottom:0px;padding-left:60px;}.button-b5b6a92c37-responsive{height:;}.button-633c684db5-responsive{height:;}@media (max-width : 1199px){}@media (max-width : 991px){}@media (max-width : 378px){}</style><div pg-connect-action="847f1a64-9e68-402b-99e4-a28fe62aa6a9" class="page__content" id="div2" style="min-height: 680px;"><div class="slide-sho" id="slide-add-info"><div pg-connect-action="2a1a8bd2-ceb3-41af-8fe4-4c1d2b6fa9b9" class="cursor-pointer title-frame top-navbar d-flex" id="div94"><div onclick="closeSlideAddInfo()" class="d-flex" id="div48"><div class="mr-3 d-flex align-items-center cursor-pointer" id="div93"><svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 11.728 21.773" height="15" id="svg21"><g transform="translate(0)" id="back"><g id="Group_694" data-name="Group 694" transform="translate(0 0)"><path id="Path_518" d="M104.32,10.892l9.461-9.462A.838.838,0,0,0,112.6.246L102.543,10.3a.838.838,0,0,0,0,1.185L112.6,21.538a.838.838,0,0,0,1.185-1.185Z" data-name="Path 518" transform="translate(-102.298 0)" fill="#2b2b2b"></path></g></g></svg></div><label id="text56" class="main-header-16Medium mb-0 cursor-pointer">กลับ</label></div></div><div class="div-ab874b8f54-responsive" id="div95"><div id="div19" class="detail-name"><div class="icon-tag" id="div20"><svg viewbox="0 0 21.29 20.637" xmlns="http://www.w3.org/2000/svg" id="price-tag" width="20"><g data-name="Group 29141" id="Group_29141"><path fill="#77849e" data-name="Path 55009" id="Path_55009" d="M19.073,0H13.446a4.032,4.032,0,0,0-2.824,1.133L.757,10.7a2.452,2.452,0,0,0,0,3.543L6.6,19.9a2.643,2.643,0,0,0,3.654,0l9.866-9.564A3.784,3.784,0,0,0,21.29,7.6V2.15A2.186,2.186,0,0,0,19.073,0ZM16.411,6.879a2.186,2.186,0,0,1-2.218-2.15,2.219,2.219,0,0,1,4.435,0A2.186,2.186,0,0,1,16.411,6.879Z"></path></g></svg></div><label id="text6" style="
+    font-family: var(--ftext-semiBold);
+width: 7em;" class="main-header-16Medium mt-1">ความเสี่ยง</label><select pg-connect-action="b9dafb11-fadd-4dbe-9127-e60e7cf8fe80" class="form-control text-14Regular" id="RiskIssuesRm005"><option label="กรุณาเลือกประเด็นความเสี่ยง" id="option2" value="">กรุณาเลือกประเด็นความเสี่ยง</option><option ng-repeat="item in ListTrnRiskWork | orderBy:&#x27;RISK_CODE&#x27;" label="{{item.RISK_CODE}} {{item.RISK_NAME}}" value="{{item.RISK_ID}}" id="Riskselect005">{{item.RISK_CODE}} {{item.RISK_NAME}}</option></select></div><div class="mt-3 border-bottom pb-4" id="div98"><label id="text59" class="main-header-16Medium">การควบคุมเพิ่มเติม</label><div id="RM005SL_MoreCtrl"></div></div><div class="mt-3 border-bottom pb-4" id="div100" ng-repeat="item in DetailPlanRisk"><div id="div18" class="detail-name"><label class="main-header-16Medium" id="text62" style="
+    width: 100%;
+">แผนปฏิบัติงานการบริหารความเสี่ยง</label><span onclick="onclickDelDetailPlanRisk(this.id)" ng-if="DetailPlanRisk.length &gt; 1" class="ow ow-group11288 icon-delete text-right pt-3" id="{{$index}}"></span></div><div id="RM005SL_PlanRisk_{{$index}}"></div><label id="text9" class="main-header-16Medium mt-4">แผน</label><div class="row text-14Regular" id="div68"><div id="div24" class="col-lg-2 col-md-6 col-12 d-flex"><div class="radio mr-2" id="div69"><label id="text35" class="radio-wrapper mb-0"><input type="radio" checked="" id="input13_{{$index}}" name="status-radio{{$index}}" value="Active" class="radio-status"></input><span id="text36" class="select-status-btn"><label class="mb-0" id="text37">แผนเดิม</label></span></label></div><div id="div72" class="radio"><label id="text39" class="radio-wrapper mb-0"><input value="Inactive" class="radio-status" name="status-radio{{$index}}" type="radio" id="input14_{{$index}}"></input><span id="text43" class="select-status-btn"><label id="text44" class="mb-0">แผนใหม่</label></span></label></div></div></div></div><div id="div23" class="add-plan-risk mt-4"><span id="text10" class="icon-pluse" onclick="clickAddDetailPlanRisk()"><svg fill="#2B2B2B" width="20px" id="svg4" viewbox="0 0 448 448" height="15px" xmlns="http://www.w3.org/2000/svg"><path d="m408 184h-136c-4.417969 0-8-3.582031-8-8v-136c0-22.089844-17.910156-40-40-40s-40 17.910156-40 40v136c0 4.417969-3.582031 8-8 8h-136c-22.089844 0-40 17.910156-40 40s17.910156 40 40 40h136c4.417969 0 8 3.582031 8 8v136c0 22.089844 17.910156 40 40 40s40-17.910156 40-40v-136c0-4.417969 3.582031-8 8-8h136c22.089844 0 40-17.910156 40-40s-17.910156-40-40-40zm0 0" id="path3"></path></svg><label id="text8" class="text-14Regular mb-0 ml-2">เพิ่มแผนปฏิบัติงานการบริหารความเสี่ยง</label></span></div><div id="div9" class="flex-column mb-4 mt-4"><label class="main-header-16Medium" id="text12">ระยะเวลา</label><div style="display: flex;" id="div14"><input type="text" placeholder="DD/MM/YYYY" style="
+    max-width: 33.333333%;
+" name="datepicker" onkeydown="return false;" set-date="off" autocomplete="off" id="endDate" class="form-control datepicker-input"></input><input class="form-control col-md-4" placeholder="วว/ดด/ปป" onchange="onchangeEndDate()" name="datepicker" type="date" data-date="" autocomplete="off" style="
+    display: none;
+" id="endDate11"></input></div></div><div id="div50" class="text-right text-btn-14Regular mt-4 mb-4"><button class="btn btn-save ml-2" onclick="ModalconfirmSave_RM005_S_List()" pg-connect-action="117b2ace-c342-43ce-8a50-2ab8ffc4d9fe" id="button9">บันทึก</button></div></div></div><div id="div4" class="title-frame"><div class="name-page d-flex cursor-pointer" id="div5" onclick="gotoRM005_S()"><div class="icon-back d-flex align-items-center" id="div6"><svg viewbox="0 0 11.728 21.773" height="15" id="svg2" xmlns="http://www.w3.org/2000/svg"><g id="back" transform="translate(0)"><g id="Group_694" data-name="Group 694" transform="translate(0 0)"><path fill="#2b2b2b" data-name="Path 518" d="M104.32,10.892l9.461-9.462A.838.838,0,0,0,112.6.246L102.543,10.3a.838.838,0,0,0,0,1.185L112.6,21.538a.838.838,0,0,0,1.185-1.185Z" id="Path_518" transform="translate(-102.298 0)"></path></g></g></svg></div><div id="div7" class="text-title"><label id="text4" class="mb-0 main-header-16Medium ml-3">กำหนดความเสี่ยงคงเหลือ (Residual Risks)</label></div></div></div><div id="div3" class="page-detail"><div id="div5" class="row search-group"><div id="div9" class="col-md-5 d-flex"><div class="input-group" id="div10"><div class="input-group-prepend" id="div11"><div class="input-group-text d-flex align-items-center" id="div12"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" fill="#E0E0E0" xml:space="preserve" id="Capa_1" width="15" x="0px" y="0px" viewbox="0 0 512.005 512.005" version="1.1" style="enable-background:new 0 0 512.005 512.005;"><g id="g2"><g id="g3"><path d="M505.749,475.587l-145.6-145.6c28.203-34.837,45.184-79.104,45.184-127.317c0-111.744-90.923-202.667-202.667-202.667    S0,90.925,0,202.669s90.923,202.667,202.667,202.667c48.213,0,92.48-16.981,127.317-45.184l145.6,145.6    c4.16,4.16,9.621,6.251,15.083,6.251s10.923-2.091,15.083-6.251C514.091,497.411,514.091,483.928,505.749,475.587z     M202.667,362.669c-88.235,0-160-71.765-160-160s71.765-160,160-160s160,71.765,160,160S290.901,362.669,202.667,362.669z" id="path2"></path></g></g><g id="g4"></g><g id="g5"></g><g id="g6"></g><g id="g7"></g><g id="g8"></g><g id="g9"></g><g id="g10"></g><g id="g11"></g><g id="g12"></g><g id="g13"></g><g id="g14"></g><g id="g15"></g><g id="g16"></g><g id="g17"></g><g id="g18"></g></svg></div></div><input pg-connect-action="981fa3ca-b6f8-49bb-8a5e-0f98be07ea41" type="text" placeholder="Search" class="form-control text-14Regular h-100" maxlength="200" id="input2" ng-model="State.input_search"></input></div><div pg-connect-action="47b901a5-7994-4173-9d4f-0d28825ac09e" id="div13"><button pg-connect-action="79cf534b-8a64-4e13-8d0a-d7b8b9c6aa13" class="btn btn-add ml-3" id="button2"><div id="div14">+</div></button></div></div></div><div id="div11" class="wrapper__table--main"><label id="text3" class="text-14Regular">ตัวชี้วัด : <span id="text5">{{dataTableFilter.length}}</span></label><div class="table-responsive" id="div15"><div id="div17" class="border-radius-table"><table class="table table-main mb-0" id="table2"><thead class="main-header-16Medium" id="thead2"><tr id="tr2" class="text-center"><th rowspan="2" class="performance-th" id="th25" scope="col" style="
+    white-space: normal;
+"><p id="text2">ประเภท
+                      /รหัส ความ เสี่ยง</p></th><th rowspan="2" scope="col" id="th26" class="large-th">ความเสี่ยง</th><th class="large-th" id="th17" rowspan="2" scope="col">การควบคุมเพิ่มเติม</th><th colspan="3" scope="col" id="th2">การประเมินความเสี่ยงที่คงเหลือ
+                    ณ 1 ตุลาคม {{setRiskPlan.YEARLY - 1}}</th><th class="large-th" rowspan="2" id="th18" scope="col">แผนปฏิบัติงานการบริหารความเสี่ยง</th><th scope="col" rowspan="2" id="th5">แผนเดิม</th><th rowspan="2" id="th19" scope="col">แผนใหม่</th><th id="th20" rowspan="2" scope="col">ระยะเวลา</th><th scope="col" style="
+    min-width: 250px !important;
+    max-width: 250px !important;
+" id="th21" rowspan="2">ผู้รับผิดชอบ</th><th id="th15" colspan="3" scope="col">เป้าหมายณ 30 กันยายน {{setRiskPlan.YEARLY}}</th><th rowspan="2" id="th14" scope="col"></th></tr><tr id="tr6"><th id="th4">โอกาส</th><th id="th8">ผลกระทบ</th><th id="th3">ระดับ</th><th id="th6">โอกาส</th><th id="th7">ผลกระทบ</th><th id="th9">ระดับ</th></tr></thead><tbody id="tbody-null"><tr class="text-14Regular" id="tr8"><td colspan="15" style="
+    white-space: normal;
+    vertical-align: top;
+" id="td11"><div id="div100" class="no_data"><div class="icon_no_data" id="div101"><svg height="74.542" width="170.281" viewbox="0 0 170.281 74.542" xmlns="http://www.w3.org/2000/svg" id="svg5"><g id="g23" transform="translate(0 0)"><g transform="translate(0 74.129)" id="g24"><g transform="translate(0 0)" data-name="Group 12444" id="g25"><g id="g26" data-name="Group 12443"><path data-name="Path 2159" fill="#263238" transform="translate(-86.334 -439.568)" id="path3" d="M256.615,439.645c0,.042-38.122.077-85.136.077-47.031,0-85.145-.034-85.145-.077s38.114-.077,85.145-.077C218.493,439.568,256.615,439.6,256.615,439.645Z"></path></g></g></g><g transform="translate(6.294 55.735)" id="g27"><g id="g28" data-name="Group 12454" transform="translate(0 0)"><g data-name="Group 12445" transform="translate(2.039)" id="g29"><path id="path16" fill="#d9d9d9" data-name="Path 2160" d="M115.68,377.2a3.718,3.718,0,0,1,2.591,1.327,6.564,6.564,0,0,1,1.319,2.658,11.581,11.581,0,0,1-.34,5.922c-2.019-.722-3.264-2.875-3.827-4.007-.89-1.789-1.412-5.563.257-5.9" transform="translate(-114.589 -377.201)"></path></g><g id="g30" data-name="Group 12446" transform="translate(9.101 6.819)"><path d="M139.037,405.668a3.172,3.172,0,0,1-.149-3.181,4.214,4.214,0,0,1,2.537-2.039,1.775,1.775,0,0,1,1.493.071,1.357,1.357,0,0,1,.522,1.272,2.748,2.748,0,0,1-.581,1.305,5.453,5.453,0,0,1-3.822,2.572" fill="#d9d9d9" data-name="Path 2161" transform="translate(-138.532 -400.32)" id="path17"></path></g><g data-name="Group 12448" id="g31" transform="translate(9.24 9.073)"><g data-name="Group 12447" id="g32"><path data-name="Path 2162" transform="translate(-139.003 -407.961)" id="path18" fill="#263238" d="M139.591,417.288a2.232,2.232,0,0,1-.09-.387l-.208-1.063a11.133,11.133,0,0,1-.221-3.57,6.814,6.814,0,0,1,1.324-3.309,4.641,4.641,0,0,1,.766-.774,2.854,2.854,0,0,1,.24-.173c.056-.037.087-.055.09-.051a7.277,7.277,0,0,0-1.018,1.058,7.036,7.036,0,0,0-1.264,3.267,11.987,11.987,0,0,0,.18,3.534c.072.451.131.817.164,1.071A2.1,2.1,0,0,1,139.591,417.288Z"></path></g></g><g transform="translate(3.78 2.839)" id="g33" data-name="Group 12450"><g data-name="Group 12449" id="g34"><path fill="#263238" d="M120.493,386.826a.817.817,0,0,1,.081.153l.208.45c.178.391.429.961.733,1.667.608,1.412,1.421,3.376,2.27,5.564s1.572,4.187,2.075,5.641c.252.726.45,1.316.583,1.725l.149.472a.786.786,0,0,1,.043.168.826.826,0,0,1-.07-.159l-.174-.463-.624-1.71c-.527-1.444-1.264-3.436-2.112-5.623s-1.646-4.154-2.231-5.576l-.692-1.684-.184-.46A.8.8,0,0,1,120.493,386.826Z" transform="translate(-120.492 -386.826)" data-name="Path 2163" id="path19"></path></g></g><g transform="translate(0 10.69)" data-name="Group 12451" id="g35"><path id="path20" d="M115.105,417.031a7.418,7.418,0,0,0-5.758-3.577c-.6-.043-1.315.057-1.581.593a1.537,1.537,0,0,0,.5,1.613,6.339,6.339,0,0,0,6.865,1.532" fill="#d9d9d9" transform="translate(-107.674 -413.445)" data-name="Path 2164"></path></g><g transform="translate(2.582 12.292)" id="g36" data-name="Group 12453"><g id="g37" data-name="Group 12452"><path transform="translate(-116.429 -418.876)" fill="#263238" d="M116.429,418.881a1.937,1.937,0,0,1,.374.014,3.621,3.621,0,0,1,.436.05c.168.032.364.05.572.108a6.558,6.558,0,0,1,.68.189,7.373,7.373,0,0,1,.759.288,8.26,8.26,0,0,1,1.6.947,8.086,8.086,0,0,1,1.321,1.307,7.057,7.057,0,0,1,.465.665,5.931,5.931,0,0,1,.346.616,5.486,5.486,0,0,1,.238.531,3.342,3.342,0,0,1,.148.413,1.938,1.938,0,0,1,.1.361c-.03.011-.173-.505-.571-1.26a6.489,6.489,0,0,0-.356-.6,7.473,7.473,0,0,0-.468-.647,8.391,8.391,0,0,0-1.306-1.277,8.573,8.573,0,0,0-1.565-.941,7.7,7.7,0,0,0-.742-.3,6.948,6.948,0,0,0-.667-.2C116.959,418.94,116.426,418.911,116.429,418.881Z" data-name="Path 2165" id="path21"></path></g></g></g></g><g transform="translate(25.436)" id="g38"><g id="g39" data-name="Group 12459"><g id="g40" data-name="Group 12455" transform="translate(25.481 10.038)"><path d="M270.763,225.89l-10.43,53.621-1.365,7.019,69.626-.343c3.125-.015,5.894-2.79,6.9-6.912l12.346-50.624c.763-3.129-.911-6.384-3.283-6.381l-70.469.074C272.53,222.346,271.17,223.8,270.763,225.89Z" transform="translate(-258.968 -222.27)" fill="#d1d1d1" data-name="Path 2166" id="path22"></path></g><g data-name="Group 12456" id="g41" transform="translate(25.481 10.038)"><path data-name="Path 2167" fill="#d1d1d1" transform="translate(-258.968 -222.27)" d="M270.763,225.89l-10.43,53.621-1.365,7.019,69.626-.343c3.125-.015,5.894-2.79,6.9-6.912l12.346-50.624c.763-3.129-.911-6.384-3.283-6.381l-70.469.074C272.53,222.346,271.17,223.8,270.763,225.89Z" id="path23"></path></g><g id="g42" data-name="Group 12457"><path id="path24" transform="translate(-172.575 -188.235)" d="M261,251.882l-7.372-59.4a4.675,4.675,0,0,0-4.53-4.242l-16.165.053a4.405,4.405,0,0,0-3.193,1.416l-7.676,8.159-44.957.235a4.782,4.782,0,0,0-4.494,5.535l6.844,54.9a4.676,4.676,0,0,0,4.524,4.239l78.351-.155c8.727.181,9.559-2.4,9.559-2.4C261.895,262.442,261,251.888,261,251.882Z" data-name="Path 2168" fill="#e5e5e5"></path></g><g data-name="Group 12458" id="g43" opacity="0.5" transform="translate(31.649 32.82)"><path id="path25" fill="#bababa" data-name="Path 2169" transform="translate(-279.88 -301.013)" d="M302.875,319.951l-2.642,2.838L279.88,304.48l2.642-2.838Z"></path><path fill="#bababa" id="path26" data-name="Path 2170" d="M301.108,299.509l2.92,2.627-18.415,19.778-2.92-2.627Z" transform="translate(-281.863 -299.509)"></path></g></g></g></g></svg></div><div id="div102" class="mt-3"><div id="div103"><label class="text-14Medium text-secondary" id="text62">No data</label></div></div></div></td></tr></tbody><tbody class="text-14Regular" id="tbody-data" ng-repeat="(key,item) in dataTableFilter"><tr ng-repeat="(keyKpi,kpi) in item.KPI" id="tr4"><td ng-if="keyKpi == 0" ng-style="{ &#x27;vertical-align&#x27; : (item.KPI.length &gt; 0) ? &#x27;top&#x27; : &#x27;middle&#x27; }" id="td8" rowspan="{{item.KPI.length}}">{{item.RISK_CODE}}</td><td class="text-left" ng-if="keyKpi == 0" rowspan="{{item.KPI.length}}" ng-style="{ &#x27;vertical-align&#x27; : (item.KPI.length &gt; 0) ? &#x27;top&#x27; : &#x27;middle&#x27; }" style="white-space: normal;" id="td2">{{item.RISK_NAME}}</td><td id="td3" style="
+    overflow: hidden;
+    text-align: left;
+    white-space: normal;
+    
+" ng-if="keyKpi == 0" class="text-left" ng-style="{ &#x27;vertical-align&#x27; : (item.KPI.length &gt; 0) ? &#x27;top&#x27; : &#x27;middle&#x27; }" rowspan="{{item.KPI.length}}"><div id="control_{{key}}"></div></td><td ng-if="keyKpi == 0" id="td10" ng-style="{ &#x27;vertical-align&#x27; : (item.KPI.length &gt; 0) ? &#x27;top&#x27; : &#x27;middle&#x27; }" rowspan="{{item.KPI.length}}">{{item.RISK_OPPORTUNITY_ID}}</td><td id="td12" ng-if="keyKpi == 0" rowspan="{{item.KPI.length}}" ng-style="{ &#x27;vertical-align&#x27; : (item.KPI.length &gt; 0) ? &#x27;top&#x27; : &#x27;middle&#x27; }">{{item.EFFECT_CODE}}</td><td rowspan="{{item.KPI.length}}" id="td13" ng-if="keyKpi == 0" ng-style="{ &#x27;vertical-align&#x27; : (item.KPI.length &gt; 0) ? &#x27;top&#x27; : &#x27;middle&#x27; }">{{item.LEVEL_DESC}}</td><td class="text-left" style="
+    overflow: hidden;
+    text-align: left;
+    white-space: normal;
+    
+" id="td4"><div id="riskPlan_{{key}}{{keyKpi}}"></div></td><td id="td14"><div class="icon-check" ng-if="kpi.OLD_PLAN == &#x27;Y&#x27;" id="div8"><svg id="svg3" width="20" fill="#009360" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 30.482 21.598"><path transform="translate(-127.55 -164.975)" data-name="Path 56158" d="M157.48,165.536a1.9,1.9,0,0,1,0,2.682l-17.8,17.8a1.891,1.891,0,0,1-2.682,0l-8.9-8.9a1.9,1.9,0,1,1,2.682-2.682l7.558,7.558L154.8,165.536A1.884,1.884,0,0,1,157.48,165.536Z" id="Path_56158" fill-rule="evenodd"></path></svg></div></td><td id="td7"><div ng-if="kpi.NEW_PLAN == &#x27;Y&#x27;" class="icon-check" id="div51"><svg viewbox="0 0 30.482 21.598" fill="#009360" xmlns="http://www.w3.org/2000/svg" id="svg9" width="20"><path transform="translate(-127.55 -164.975)" fill-rule="evenodd" id="path5" d="M157.48,165.536a1.9,1.9,0,0,1,0,2.682l-17.8,17.8a1.891,1.891,0,0,1-2.682,0l-8.9-8.9a1.9,1.9,0,1,1,2.682-2.682l7.558,7.558L154.8,165.536A1.884,1.884,0,0,1,157.48,165.536Z" data-name="Path 56158"></path></svg></div></td><td ng-if="keyKpi == 0" id="td5" ng-style="{ &#x27;vertical-align&#x27; : (item.KPI.length &gt; 0) ? &#x27;top&#x27; : &#x27;middle&#x27; }" rowspan="{{item.KPI.length}}">{{item.END_DATE}}</td><td rowspan="{{item.KPI.length}}" id="td6" ng-style="{ &#x27;vertical-align&#x27; : (item.KPI.length &gt; 0) ? &#x27;top&#x27; : &#x27;middle&#x27; }" ng-if="keyKpi == 0" style="
+    white-space: normal;
+    width: 100%;
+    =: 25em;
+    min-width: 250px !important;
+    max-width: 250px !important;
+" class="text-center">{{item.UNIT_DESC}}</td><td ng-if="keyKpi == 0" ng-style="{ &#x27;vertical-align&#x27; : (item.KPI.length &gt; 0) ? &#x27;top&#x27; : &#x27;middle&#x27; }" id="td15" rowspan="{{item.KPI.length}}">{{item.GOAL_OPPORTUNITY_CODE}}</td><td rowspan="{{item.KPI.length}}" id="td16" ng-style="{ &#x27;vertical-align&#x27; : (item.KPI.length &gt; 0) ? &#x27;top&#x27; : &#x27;middle&#x27; }" ng-if="keyKpi == 0">{{item.GOAL_EFFECT_CODE}}</td><td id="td17" rowspan="{{item.KPI.length}}" ng-style="{ &#x27;vertical-align&#x27; : (item.KPI.length &gt; 0) ? &#x27;top&#x27; : &#x27;middle&#x27; }" ng-if="keyKpi == 0">{{item.GOAL_LEVEL_DESC_CODE}}</td><td id="td11" ng-if="keyKpi == 0" style="
+    vertical-align: middle !important;
+" class="text-center" rowspan="{{item.KPI.length}}"><div class="d-flex align-items-center justify-content-center" id="div16"><div pg-connect-action="90764bf2-aeb8-48ae-b60a-3b5b4ccf09cb" id="{{key}}/{{item.CONTROL_SEQ}}" class="icon-edit d-flex cursor-pointer mr-3" onclick="openSlideInputDetailEdit_RM005(this.id)"><svg id="svg7" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 19.032 18.998" fill="#77849E" width="25"><path id="Path_55167" transform="translate(-4.57 -8.937)" d="M5.052,27.934a.458.458,0,0,1-.458-.6L6.2,22.507a.458.458,0,0,1,.11-.183l11.7-11.7,1.3-1.3a1.4,1.4,0,0,1,1.944,0l1.944,1.93a1.375,1.375,0,0,1,0,1.944l-1.3,1.311-11.7,11.7a.458.458,0,0,1-.183.11L5.194,27.911a.385.385,0,0,1-.142.023ZM18.738,11.148l2.586,2.615,1.23-1.185a.458.458,0,0,0,0-.651L20.61,9.974a.458.458,0,0,0-.651,0ZM5.767,26.761l3.864-1.293L20.537,14.512l-2.522-2.585.325-.33L7.059,22.9Z" data-name="Path 55167"></path></svg></div><div class="icon-delete d-flex cursor-pointer" id="{{key}}" onclick="ModalconfirmDelete_RM005_S_List(this.id)"><svg id="svg8" width="25" viewbox="0 0 19.032 18.998" xmlns="http://www.w3.org/2000/svg"><path fill="#77849e" transform="translate(-212.618 -147.899)" id="Path_56159" data-name="Path 56159" d="M222.838,154.7a.44.44,0,0,0-.44.44v8.312a.44.44,0,0,0,.88,0v-8.312A.44.44,0,0,0,222.838,154.7Zm0,0"></path><path data-name="Path 56160" d="M104.838,154.7a.44.44,0,0,0-.44.44v8.312a.44.44,0,0,0,.88,0v-8.312A.44.44,0,0,0,104.838,154.7Zm0,0" id="Path_56160" fill="#77849e" transform="translate(-99.807 -147.899)"></path><path data-name="Path 56161" id="Path_56161" d="M1.246,5.589V16.425A2.426,2.426,0,0,0,1.891,18.1a2.166,2.166,0,0,0,1.571.679h8.321a2.165,2.165,0,0,0,1.571-.679A2.426,2.426,0,0,0,14,16.425V5.589a1.68,1.68,0,0,0-.431-3.3H11.317v-.55A1.727,1.727,0,0,0,9.575,0H5.67A1.727,1.727,0,0,0,3.929,1.736v.55H1.677a1.68,1.68,0,0,0-.431,3.3ZM11.783,17.9H3.462a1.393,1.393,0,0,1-1.337-1.473V5.628H13.12v10.8A1.393,1.393,0,0,1,11.783,17.9ZM4.808,1.736A.847.847,0,0,1,5.67.878H9.575a.847.847,0,0,1,.862.858v.55H4.808ZM1.677,3.165H13.568a.792.792,0,0,1,0,1.583H1.677a.792.792,0,0,1,0-1.583Zm0,0" transform="translate(0.003 0.001)" fill="#77849e"></path><path data-name="Path 56162" d="M163.838,154.7a.44.44,0,0,0-.44.44v8.312a.44.44,0,0,0,.88,0v-8.312A.44.44,0,0,0,163.838,154.7Zm0,0" id="Path_56162" transform="translate(-156.213 -147.899)" fill="#77849e"></path></svg></div></div></td></tr></tbody></table></div></div></div></div></div><div data-backdrop="static" id="ModalDelete_RM005_S_List" tabindex="-1" class="modal modal-alern fade" name="ยืนยันการลบ" role="dialog" data-keyboard="false" style="display: none;"><div role="document" class="modal-dialog" id="div25"><div class="modal-content" id="div26"><div id="div27" style="word-wrap: break-word;" class="modal-body"><div class="detail-modal-wrapper" id="div28"><div class="icon-modal" id="div29"><div class="icon-frame color-information" id="div70"><svg fill="#FFC955" id="Capa_1" y="0px" xml:space="preserve" x="0px" viewbox="0 0 295.428 295.428" style="enable-background:new 0 0 295.428 295.428;" xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink"><path id="path4" d="M147.714,0C66.264,0,0,66.264,0,147.714s66.264,147.714,147.714,147.714c81.45,0,147.714-66.264,147.714-147.714  S229.164,0,147.714,0z M147.714,232.68c-8.284,0-15-6.716-15-15c0-8.284,6.716-15,15-15c8.284,0,15,6.716,15,15  C162.714,225.964,155.998,232.68,147.714,232.68z M162.714,155.68c0,8.284-6.716,15-15,15c-8.284,0-15-6.716-15-15v-79  c0-8.284,6.716-15,15-15c8.284,0,15,6.716,15,15V155.68z"></path><g id="g19"></g><g id="g20"></g><g id="g21"></g><g id="g22"></g><g id="g23"></g><g id="g24"></g><g id="g25"></g><g id="g26"></g><g id="g27"></g><g id="g28"></g><g id="g29"></g><g id="g30"></g><g id="g31"></g><g id="g32"></g><g id="g33"></g></svg></div></div><div id="div30" class="text-modal text-center mt-4"><p id="text11" class="text-modal-19Medium">ยืนยันการลบ</p><p id="text12" class="text-modal-15Regular mb-0">คุณต้องการลบใช่หรือไม่</p></div></div></div><div class="modal-footer justify-content-center border-none" id="div31"><button pg-connect-action="a2d8c38f-6076-4302-a083-38a1dde6e16a" id="button7" type="button" class="btn btn-primary text-btn-14Regular modal-btn modal-cancel-btn button-8dddfc28fe-responsive">ยกเลิก</button><button pg-connect-action="bb04721e-8c8c-42b9-b496-ddc1fd3fe369" type="button" class="btn btn-primary modal-btn text-btn-14Regular" id="button5">ตกลง</button></div></div></div></div><div tabindex="-1" data-backdrop="static" class="modal modal-alern fade" role="dialog" id="MD_CONFdelete" name="ยืนยันการลบ" style="display: none;" data-keyboard="false"><div class="modal-dialog" id="div66" role="document"><div class="modal-content" id="div67"><div class="modal-body" style="word-wrap: break-word;" id="div71"><div id="div73" class="detail-modal-wrapper"><div class="icon-modal" id="div74"><div id="div75" class="icon-frame color-information"><svg style="enable-background:new 0 0 295.428 295.428;" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 295.428 295.428" y="0px" x="0px" fill="#FFC955" xml:space="preserve" version="1.1" id="svg12" xmlns:xlink="http://www.w3.org/1999/xlink"><path d="M147.714,0C66.264,0,0,66.264,0,147.714s66.264,147.714,147.714,147.714c81.45,0,147.714-66.264,147.714-147.714  S229.164,0,147.714,0z M147.714,232.68c-8.284,0-15-6.716-15-15c0-8.284,6.716-15,15-15c8.284,0,15,6.716,15,15  C162.714,225.964,155.998,232.68,147.714,232.68z M162.714,155.68c0,8.284-6.716,15-15,15c-8.284,0-15-6.716-15-15v-79  c0-8.284,6.716-15,15-15c8.284,0,15,6.716,15,15V155.68z" id="path8"></path><g id="g59"></g><g id="g60"></g><g id="g61"></g><g id="g62"></g><g id="g63"></g><g id="g64"></g><g id="g65"></g><g id="g66"></g><g id="g67"></g><g id="g68"></g><g id="g69"></g><g id="g70"></g><g id="g71"></g><g id="g72"></g><g id="g73"></g></svg></div></div><div id="div76" class="text-modal text-center mt-4"><p class="text-modal-19Medium" id="text20">ยืนยันการลบ</p><p class="text-modal-15Regular mb-0" id="text21">คุณต้องการลบใช่หรือไม่</p></div></div></div><div class="modal-footer justify-content-center border-none" id="div77"><button id="button10" type="button" class="btn btn-primary text-btn-14Regular modal-btn modal-cancel-btn button-633c684db5-responsive" data-dismiss="modal">ยกเลิก</button><button class="btn btn-primary modal-btn text-btn-14Regular" id="button11" type="button" onclick="confrimdeleteonclickDelDetailPlanRisk()">ตกลง</button></div></div></div></div><div data-backdrop="static" role="dialog" style="display: none;" data-keyboard="false" id="MD_ERROR" tabindex="-1" name="ยืนยันการลบ" class="modal modal-alern fade"><div role="document" class="modal-dialog" id="div22"><div id="div49" class="modal-content"><div style="word-wrap: break-word;" id="div52" class="modal-body"><div class="detail-modal-wrapper" id="div53"><div id="div54" class="icon-modal"><div class="icon-frame color-information" id="div55"><svg version="1.1" xml:space="preserve" xmlns:xlink="http://www.w3.org/1999/xlink" id="svg10" viewbox="0 0 295.428 295.428" y="0px" x="0px" style="enable-background:new 0 0 295.428 295.428;" xmlns="http://www.w3.org/2000/svg" fill="#FFC955"><path d="M147.714,0C66.264,0,0,66.264,0,147.714s66.264,147.714,147.714,147.714c81.45,0,147.714-66.264,147.714-147.714  S229.164,0,147.714,0z M147.714,232.68c-8.284,0-15-6.716-15-15c0-8.284,6.716-15,15-15c8.284,0,15,6.716,15,15  C162.714,225.964,155.998,232.68,147.714,232.68z M162.714,155.68c0,8.284-6.716,15-15,15c-8.284,0-15-6.716-15-15v-79  c0-8.284,6.716-15,15-15c8.284,0,15,6.716,15,15V155.68z" id="path6"></path><g id="g44"></g><g id="g45"></g><g id="g46"></g><g id="g47"></g><g id="g48"></g><g id="g49"></g><g id="g50"></g><g id="g51"></g><g id="g52"></g><g id="g53"></g><g id="g54"></g><g id="g55"></g><g id="g56"></g><g id="g57"></g><g id="g58"></g></svg></div></div><div id="div56" class="text-modal text-center mt-4"><p id="text7" class="text-modal-19Medium">กรุณาตรวจสอบข้อมูลที่ระบุ</p><p class="text-modal-15Regular mb-0" id="text17"></p></div></div></div><div class="modal-footer justify-content-center border-none" id="div57"><button class="btn btn-primary modal-btn text-btn-14Regular" data-dismiss="modal" type="button" id="button8">ตกลง</button></div></div></div></div><div pg-connect-action="d6149a03-ff68-4dca-8eb1-0d396488a345" style="display: none;" tabindex="-1" id="MD_F858" class="modal modal-alern fade" role="dialog" data-backdrop="static" data-keyboard="false" name="ลบสำเร็จ"><div role="document" class="modal-dialog" id="div32"><div id="div33" class="modal-content"><div id="div34" style="word-wrap: break-word;" class="modal-body"><div class="detail-modal-wrapper" id="div35"><div class="icon-modal" id="div36"><div class="icon-frame color-success" id="div37"><svg viewbox="0 0 30.482 21.598" width="30.482" xmlns="http://www.w3.org/2000/svg" height="21.598" id="svg5" fill="#fff"><path fill-rule="evenodd" data-name="Path 56158" transform="translate(-127.55 -164.975)" d="M157.48,165.536a1.9,1.9,0,0,1,0,2.682l-17.8,17.8a1.891,1.891,0,0,1-2.682,0l-8.9-8.9a1.9,1.9,0,1,1,2.682-2.682l7.558,7.558L154.8,165.536A1.884,1.884,0,0,1,157.48,165.536Z" id="Path_56158"></path></svg></div></div><div id="div38" class="text-modal text-center mt-4"><p id="text13" class="text-modal-19Medium">ลบ</p><p id="text14" class="text-modal-15Regular mb-0">ทำการลบเรียบร้อยแล้ว</p></div></div></div><div class="modal-footer justify-content-center border-none" id="div39"><button id="button3" type="button" class="btn btn-primary modal-btn text-btn-14Regular">ตกลง</button></div></div></div></div><div role="dialog" tabindex="-1" style="display: none;" name="ลบสำเร็จ" class="modal modal-alern fade" data-keyboard="false" id="MD_DELETEDATA" data-backdrop="static"><div id="div58" role="document" class="modal-dialog"><div class="modal-content" id="div59"><div style="word-wrap: break-word;" id="div60" class="modal-body"><div class="detail-modal-wrapper" id="div61"><div class="icon-modal" id="div62"><div id="div63" class="icon-frame color-success"><svg viewbox="0 0 30.482 21.598" xmlns="http://www.w3.org/2000/svg" width="30.482" height="21.598" id="svg11" fill="#fff"><path id="path7" transform="translate(-127.55 -164.975)" d="M157.48,165.536a1.9,1.9,0,0,1,0,2.682l-17.8,17.8a1.891,1.891,0,0,1-2.682,0l-8.9-8.9a1.9,1.9,0,1,1,2.682-2.682l7.558,7.558L154.8,165.536A1.884,1.884,0,0,1,157.48,165.536Z" data-name="Path 56158" fill-rule="evenodd"></path></svg></div></div><div class="text-modal text-center mt-4" id="div64"><p id="text18" class="text-modal-19Medium">ลบ</p><p class="text-modal-15Regular mb-0" id="text19">ทำการลบเรียบร้อยแล้ว</p></div></div></div><div id="div65" class="modal-footer justify-content-center border-none"><button class="btn btn-primary modal-btn text-btn-14Regular" type="button" data-dismiss="modal" id="button6">ตกลง</button></div></div></div></div><div tabindex="-1" data-keyboard="false" data-backdrop="static" role="dialog" style="display: none;" class="modal modal-alern fade" id="MD_SAVE" name="บันทึกสำเร็จ"><div role="document" class="modal-dialog" id="div40"><div id="div41" class="modal-content"><div id="div42" class="modal-body" style="word-wrap: break-word;"><div class="detail-modal-wrapper" id="div43"><div class="icon-modal" id="div44"><div id="div45" class="icon-frame color-success"><svg id="svg6" height="21.598" width="30.482" viewbox="0 0 30.482 21.598" fill="#fff" xmlns="http://www.w3.org/2000/svg"><path data-name="Path 56158" id="Path_56158" fill-rule="evenodd" transform="translate(-127.55 -164.975)" d="M157.48,165.536a1.9,1.9,0,0,1,0,2.682l-17.8,17.8a1.891,1.891,0,0,1-2.682,0l-8.9-8.9a1.9,1.9,0,1,1,2.682-2.682l7.558,7.558L154.8,165.536A1.884,1.884,0,0,1,157.48,165.536Z"></path></svg></div></div><div id="div46" class="text-modal text-center mt-4"><p id="text15" class="text-modal-19Medium">บันทึก</p><p id="text16" class="text-modal-15Regular mb-0">ทำการบันทึกข้อมูลลงระบบสำเร็จ</p></div></div></div><div id="div47" class="modal-footer justify-content-center border-none"><button pg-connect-action="6da16c84-3bcb-4554-b396-f1dc6c575bfe" class="btn btn-primary modal-btn text-btn-14Regular" id="button4" type="button">ตกลง</button></div></div></div></div></div>

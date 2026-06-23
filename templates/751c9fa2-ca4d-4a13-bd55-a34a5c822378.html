@@ -1,0 +1,243 @@
+<div id="body2" pg-page-name="SurveyDashboard"><style>#SurveyDashboard {
+  padding: 0;
+  padding: 2em 3em !important;
+  margin-left: 6em !important;
+  background: #F4F4F4 !important;
+  padding-top: 0 !important;
+  font-family: Prompt-Regular;
+  & label {
+    margin: 0;
+  }
+}
+
+.dis-n {
+  display: none;
+}
+
+.container-all-content {
+  padding-top: 2em;
+}
+
+.container-header-data {
+  width: 100%;
+  height: auto;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 15px;
+
+  & .container-btn-header {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+
+    & label {
+      cursor: pointer;
+    }
+
+    &:hover {
+      color: #282883;
+
+      & svg path {
+        fill: #282883;
+      }
+    }
+  }
+}
+
+.container-data-one {
+  margin-top: 20px;
+  display: grid;
+  grid-template-columns: 10% auto;
+  grid-gap: 20px;
+
+  & .text-container {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+
+    & label {
+      font-size: 20px;
+    }
+  }
+
+  & .total-container {
+    height: 100px;
+    background: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: .5em;
+    border: 2px solid #ffffff;
+    gap: 10px;
+
+    & label {
+      font-size: 20px;
+    }
+  }
+
+  & .gender-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    height: 100px;
+    grid-gap: 20px;
+
+    & .gender {
+      width: 100%;
+      height: 100%;
+      background: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: .5em;
+      border: 2px solid #ffffff;
+      gap: 10px;
+      /* flex-direction: column; */
+
+      & label {
+        font-size: 20px;
+      }
+    }
+  }
+
+  & .status-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    height: 100px;
+    grid-gap: 20px;
+
+    & .status {
+      width: 100%;
+      height: 100%;
+      background: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: .5em;
+      border: 2px solid #ffffff;
+      flex-direction: column;
+
+      & label {
+        font-size: 20px;
+      }
+    }
+  }
+
+  & .workage-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    height: 100px;
+    grid-gap: 20px;
+
+    & .workage {
+      width: 100%;
+      height: 100%;
+      background: #ffffff;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      border-radius: .5em;
+      border: 2px solid #ffffff;
+
+      & label {
+        font-size: 20px;
+      }
+    }
+  }
+}
+
+.container-data-two {
+  margin-top: 20px;
+  border-radius: 1em;
+  background-color: rgb(255, 255, 255);
+}
+.container-text {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 15px;
+
+  & label {
+    font-size: 18px;
+  }
+}
+.chart-container {
+  width: 100%;
+  padding: 20px;
+  background: #ffffff;
+  /* background: repeating-linear-gradient(
+    to top,
+    #ddd,
+    #ddd 1px,
+    white 1px,
+    white 40px
+  ); */
+  border: 1px solid #ddd;
+  box-shadow: 0 22px 35px -16px rgba(0, 0, 0, 0.1);
+}
+.bar-group {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0 10px;
+}
+.bar-set {
+  display: flex;
+  gap: 4px;
+  align-items: flex-end;
+  height: 200px;
+  position: relative;
+}
+.bar {
+  width: 14px;
+  background-color: gray;
+  border-radius: 2px;
+}
+.bar.label {
+  height: auto;
+  text-align: center;
+}
+.bar1 { background-color: #5DA5DA; }
+.bar2 { background-color: #60BD68; }
+.bar3 { background-color: #F15854; }
+.bar4 { background-color: #FAA43A; }
+.bar5 { background-color: #B276B2; }
+.question-label {
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  text-align: center;
+  margin-top: 5px;
+  font-size: 12px;
+}
+.bars-wrapper {
+  display: flex;
+  overflow-x: auto;
+  justify-content: space-around;
+}
+.legend {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  gap: 20px;
+  margin-top: 20px;
+  font-size: 14px;
+}
+.legend span {
+  display: flex;
+  align-items: center;
+}
+.legend div {
+  width: 14px;
+  height: 14px;
+  margin-right: 5px;
+}
+
+#myChart, #myChartTwo, #myChartThree {
+  height: 40rem;
+  width: 100%;
+}</style><pg-header/><div pg-connect-action="a48767c8-92ff-4505-8719-ac21034938a1" class="page__content" id="SurveyDashboard" style="min-height: 680px;/* padding-top: 8em !important; */"><div class="container-all-content" id="div3"><div id="div31" class="container-header-data"><select id="fiscalYear" class="form-control text-14Regular inp-disabled" onchange="setCurrentYear()" style="
+    width: 160px;
+"><option value="" id="option2">เลือกปีงบประมาณ</option><option value="{{item.choice_no}}" ng-repeat="item in listBoxYear" id="option3">{{item.display_name}}</option></select><div class="container-btn-header" onclick="goToSurveyImport()" style="
+" id="div39"><svg id="svg4" xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewbox="0 0 90 89"><g data-name="Group 34094" transform="translate(-461 -334)" id="Group_34094"><g data-name="upload (2)" id="upload_2_" transform="translate(490.645 363.645)"><path d="M28.406,13A1.305,1.305,0,0,0,27.1,14.305v5.5a3.641,3.641,0,0,1-3.637,3.637H7.247A3.641,3.641,0,0,1,3.61,19.8v-5.5a1.305,1.305,0,1,0-2.61,0v5.5a6.254,6.254,0,0,0,6.247,6.247H23.464A6.254,6.254,0,0,0,29.711,19.8v-5.5A1.305,1.305,0,0,0,28.406,13Z" fill="#000000" id="Path_57691" transform="translate(0 3.661)" data-name="Path 57691"></path><path transform="translate(1.22)" fill="#000000" d="M7.228,11.058l5.6-5.6V21.881a1.305,1.305,0,1,0,2.61,0V5.455l5.6,5.6a1.3,1.3,0,1,0,1.846-1.846l-7.831-7.83a1.305,1.305,0,0,0-1.845,0l-7.83,7.83a1.3,1.3,0,1,0,1.846,1.845Z" data-name="Path 57692" id="Path_57692"></path></g></g></svg><label id="text17">นำเข้าข้อมูล/ดาวน์โหลด</label></div></div><div class="container-data-one" id="div41"><div id="div42"></div><div class="total-container" id="div43"><label id="text30">ทั้งหมด</label><label id="text25">{{path_one.total}}</label></div><div class="text-container" id="div44"><label id="text21">เพศ</label></div><div id="div45" class="gender-container"><div id="div50" class="gender"><label id="text31">ชาย</label><label id="text23">{{path_one.male}}</label></div><div class="gender" id="div51"><label id="text22">หญิง</label><label id="text24">{{path_one.female}}</label></div></div><div id="div46" class="text-container"><label id="text19">สถานะ</label></div><div class="status-container" id="div47"><div id="div52" class="status"><label id="text32">ผู้บริหาร และพนักงาน</label><label id="text26">{{path_one.admin}}</label></div><div id="div53" class="status"><label id="text27">ลูกจ้างชั่วคราว</label><label id="text29">{{path_one.employee}}</label></div></div><div id="div48" class="text-container"><label id="text18">อายุงาน</label></div><div id="div49" class="workage-container"><div id="div54" class="workage"><label id="text38">ต่ำกว่า 5 ปี</label><label id="text33">{{path_one.under5}}</label></div><div id="div55" class="workage"><label id="text34">5 - 10 ปี</label><label id="text35">{{path_one.mid}}</label></div><div id="div56" class="workage"><label id="text36">10 ปี ขึ้นไป</label><label id="text37">{{path_one.over10}}</label></div></div></div><div id="div57" class="container-data-two dis-n"><div id="div58" class="chart-container"><div class="container-text" id="div65"><label id="text44">Label</label></div><div class="bars-wrapper" id="chartDataOne"></div><div id="div59" class="legend"><span id="text39"><div id="div60" class="bar1"></div>ระดับ 1</span><span id="text40"><div id="div61" class="bar2"></div>ระดับ 2</span><span id="text41"><div class="bar3" id="div62"></div>ระดับ 3</span><span id="text42"><div id="div63" class="bar4"></div>ระดับ 4</span><span id="text43"><div class="bar5" id="div64"></div>ระดับ 5</span></div></div></div><div id="div66" class="container-data-two dis-n"><div id="div67" class="chart-container"><div class="container-text" id="div68"><label id="text45">Label</label></div><div class="bars-wrapper" id="chartDataTwo"></div><div id="div70" class="legend"><span id="text46"><div class="bar1" id="div71"></div>ระดับ 1</span><span id="text47"><div id="div72" class="bar2"></div>ระดับ 2</span><span id="text48"><div id="div73" class="bar3"></div>ระดับ 3</span><span id="text49"><div id="div74" class="bar4"></div>ระดับ 4</span><span id="text50"><div id="div75" class="bar5"></div>ระดับ 5</span></div></div></div><div id="div76" class="container-data-two dis-n"><div id="div77" class="chart-container"><div class="container-text" id="div78"><label id="text51">Label</label></div><div class="bars-wrapper" id="chartDataThree"></div><div class="legend" id="div80"><span id="text52"><div class="bar1" id="div81"></div>ระดับ 1</span><span id="text53"><div class="bar2" id="div82"></div>ระดับ 2</span><span id="text54"><div id="div83" class="bar3"></div>ระดับ 3</span><span id="text55"><div id="div84" class="bar4"></div>ระดับ 4</span><span id="text56"><div id="div85" class="bar5"></div>ระดับ 5</span></div></div></div><div id="myChart" class="container-data-two"></div><div id="myChartTwo" class="container-data-two"></div><div class="container-data-two" id="myChartThree"></div></div></div><pg-footer/></div>

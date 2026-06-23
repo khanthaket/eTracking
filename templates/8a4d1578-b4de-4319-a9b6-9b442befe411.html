@@ -1,0 +1,199 @@
+<div pg-page-name="RM004_3_S" id="body2"><style>input{
+  cursor: pointer;
+}
+.bg-color {
+  background-color: #F8F8F8;
+}
+.title-frame {
+    padding: 24px;
+    width: 100%;
+    background-color: white;
+    box-shadow: 0 3px 6px rgb(0 0 0 / 10%);
+}
+.page-wrapper {
+  width: 100%;
+  height: 100%;
+  padding: 24px;
+}
+.input-group {
+  height: 38px;
+  width: 100%;
+}
+.input-group input::-webkit-input-placeholder {
+  color: #C7C7C7;
+}
+.input-group-text {
+  background-color: white;
+}
+.input-group-text svg {
+  width: 15px;
+  fill: #C7C7C7;
+}
+.border-none {
+  border: none;
+}
+.add-button {
+  margin-left: 16px;
+}
+.add-button button {
+  background-color: var(--main-color);
+  color: white;
+  border-radius: 8px;
+  font-size: 10px;
+  width: 100%;
+  height: 100%;
+}
+.main-card-wrapper {
+  width: 40%;
+  height: 220px;
+  padding: 0 15px;
+  margin-top: 24px;
+}
+.main-card {
+  width: 100%;
+  height: 100%;
+  background-color: #5C69A5;
+  border-radius: 10px;
+  padding: 24px
+}
+.sub-card-wrapper {
+  width: 20%;
+  height: 220px;
+  padding: 0 15px;
+  margin-top: 24px;
+}
+.sub-card {
+  border: none;
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+  padding: 16px 24px;
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  cursor: pointer;
+}
+.status-active > label{
+  cursor: pointer;
+}
+.text-in-card {
+  font-family: var(--ftext-medium);
+  font-size: var(--stext-20);
+}
+.title-card {
+  font-family: var(--ftext-medium);
+  font-size: var(--stext-20);
+  color: white
+}
+.img-on-card {
+  float: right;
+  margin-top: 8px;
+}
+.head-card {
+  display: flex;
+  justify-content: space-between
+}
+.text-small-disabled {
+  font-size: 10px;
+  font-family: var(--ftext-regular);
+  color: #B7B7B7;
+}
+.header-12Medium {
+  font-size: 12px;
+  font-family: var(--ftext-medium);
+}
+.btn-more {
+  font-size: 5px;
+  color: #B7B7B7;
+}
+/* .dropdown-menu:before{
+  content: "";
+  position: absolute;
+  top: -27px;
+  left: 13px;
+  border-left: 12px solid transparent;
+  border-right: 12px solid transparent;
+  border-top: 14px solid transparent;
+  border-bottom: 14px solid white;
+} */
+.dropdown-menu.show {
+  top: 8px !important;
+  box-shadow: 0 0 10px rgb(0 0 0 / 8%);
+}
+/* .dropdown-menu{
+  display: block;
+} */
+.dropdown-item {
+  font-family: var(--ftext-regular);
+  font-size: 12px;
+  cursor: pointer;
+}
+.dropdown-item:active {
+  background-color: #FAFAFA;
+  color: black;
+}
+.cursor-pointer {
+  cursor: pointer;
+}
+
+.status-active {
+  background-color: #189852;
+  width: 65px;
+  height: 20px;
+  font-size: 10px;
+  font-family: var(--ftext-regular);
+  border-radius: 3px;
+  color: white;
+}
+.status-inactive {
+  background-color: #B1B1B1;
+  width: 65px;
+  height: 20px;
+  font-size: 10px;
+  font-family: var(--ftext-regular);
+  border-radius: 3px;
+  color: white;
+}
+.ellipse-status {
+  width: 9px;
+  height: 9px;
+  background-color: #D9D9D9;
+  border-radius: 50%;
+}
+.footer-card {
+  border-top: 1px solid #EAEAEA;
+}
+.icon-all-doc {
+  font-size: 10px;
+  color: #979797;
+  display: flex;
+  align-items: center;
+}
+
+@media (min-width: 200px) and (max-width: 767px){
+.main-card-wrapper {
+    width: 100%
+  }
+  .sub-card-wrapper {
+    width: 100%;
+  }
+}
+@media (min-width: 768px) and (max-width: 1024px){
+  .main-card-wrapper {
+    width: 50%
+  }
+  .sub-card-wrapper {
+    width: 25%;
+  }
+}</style><div pg-connect-action="e2a24d4c-08cc-4bc2-b12e-0d70799f8ae4" id="div2" style="min-height: 680px;" class="page__content bg-color"><div class="cursor-pointer title-frame d-flex" id="div69"><div id="div72" class="mr-3 d-flex align-items-center cursor-pointer" onclick="BackToHome()"><svg height="18" id="svg12" viewBox="0 0 11.728 21.773" xmlns="http://www.w3.org/2000/svg"><g transform="translate(0)" id="g21"><g id="g22" data-name="Group 694" transform="translate(0 0)"><path data-name="Path 518" transform="translate(-102.298 0)" d="M104.32,10.892l9.461-9.462A.838.838,0,0,0,112.6.246L102.543,10.3a.838.838,0,0,0,0,1.185L112.6,21.538a.838.838,0,0,0,1.185-1.185Z" fill="#2b2b2b" id="path13"></path></g></g></svg></div><label id="text24" class="main-header-16Medium mb-0 cursor-pointer">กลับ</label></div><div class="page-wrapper" id="div4"><div class="row search-group" id="div5"><div id="div9" class="col-md-5 d-flex"><div id="div10" class="input-group"><div id="div11" class="input-group-prepend"><div class="input-group-text d-flex align-items-center border-none" id="div12"><svg y="0px" xml:space="preserve" viewBox="0 0 512.005 512.005" style="enable-background:new 0 0 512.005 512.005;" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" id="Capa_1" xmlns="http://www.w3.org/2000/svg" x="0px"><g id="g2"><g id="g3"><path id="path2" d="M505.749,475.587l-145.6-145.6c28.203-34.837,45.184-79.104,45.184-127.317c0-111.744-90.923-202.667-202.667-202.667    S0,90.925,0,202.669s90.923,202.667,202.667,202.667c48.213,0,92.48-16.981,127.317-45.184l145.6,145.6    c4.16,4.16,9.621,6.251,15.083,6.251s10.923-2.091,15.083-6.251C514.091,497.411,514.091,483.928,505.749,475.587z     M202.667,362.669c-88.235,0-160-71.765-160-160s71.765-160,160-160s160,71.765,160,160S290.901,362.669,202.667,362.669z"></path></g></g><g id="g4"></g><g id="g5"></g><g id="g6"></g><g id="g7"></g><g id="g8"></g><g id="g9"></g><g id="g10"></g><g id="g11"></g><g id="g12"></g><g id="g13"></g><g id="g14"></g><g id="g15"></g><g id="g16"></g><g id="g17"></g><g id="g18"></g></svg></div></div><input pg-connect-action="af60f0c5-138c-46a1-9144-f0211529b2cb" placeholder="Search" maxlength="200" class="border-none form-control text-14Regular" type="text" id="search_textrm043" ng-model="State.inp_search"></input></div></div></div><div id="div15" class="row"><div class="main-card-wrapper" id="div16"><div id="div17" class="main-card"><div class="title-card" id="div80"><label id="text42">แผนบริหารความเสี่ยงองค์กร</label></div><div class="img-on-card" id="div81"><img pg-image-id="51a54547-266e-327d-a989-fa71c5b5e404.png" src="./img/51a54547-266e-327d-a989-fa71c5b5e404.png" class="img-fluid" id="img2" alt="Group 33968.png"/></div></div></div><div id="div18" ng-repeat="item in listData" class="sub-card-wrapper"><div onclick="gotoRM004_3_S_RMRejectsFromRM004_3_S(this.id)" class="sub-card" id="{{item.RISK_PLAN_ID}}"><div class="head-card" id="div21"><div class="date-time d-flex" id="div20"><div id="div82" class="icon-clock d-flex align-items-center"><img alt="clock.png" src="./img/61f8bee6-cc45-3641-8a8f-f3af98e9feaf.png" class="img-fluid" id="img6" pg-image-id="61f8bee6-cc45-3641-8a8f-f3af98e9feaf.png"/></div><div id="div3" class="text-date ml-2 d-flex"><label id="text2" class="mb-0 text-small-disabled">{{item.UPDATE_DATE}}</label></div></div><div id="div90"><div class="dropdown-menu" id="div92" style="
+    border-radius: 8px;
+    will-change: transform;
+    position: absolute;
+    transform: translate3d(691px, 109px, 0px);
+    top: 8px;
+    left: 0px;
+    border: none;
+"><div pg-connect-action="373acea1-2086-4757-bb07-4a1decc3f9d0" id="a10" class="dropdown-item">Edit</div><div href="#" class="dropdown-item" id="a4">Duplicate</div><div id="a5" href="#" class="dropdown-item">Delete</div></div></div></div><div class="status-card mt-3" id="div22"><div ng-if="item.ACTIVE_FLAG == 1" id="div23" class="status-active d-flex align-items-center justify-content-center"><label class="mb-0" id="text5">Active</label></div><div id="div23" class="status-inactive d-flex align-items-center justify-content-center" ng-if="item.ACTIVE_FLAG == 0"><label class="mb-0" id="text5">Inactive</label></div></div><div class="detail-card" id="div84"><p class="text-in-card mb-1" id="text6">{{item.YEARLY}}</p></div><div id="div85" class="footer-card"><div id="div24" class="sumary-status-card d-flex" style="
+    justify-content: space-between;
+"><div class="d-flex align-items-center" id="div26"><div id="div86" class="ellipse-status"><span id="text44"></span></div><div id="div25" class="text-result ml-2"><label class="text-small-disabled text-dark" id="text9">-</label></div></div><div id="div27" class="d-flex"><div class="icon-all-doc" id="div28"><svg width="15" viewBox="0 0 11.639 9.857" xmlns="http://www.w3.org/2000/svg" height="auto" fill="#979797" id="stack-of-sheets"><path id="Path_54921" data-name="Path 54921" transform="translate(0 -1.99)" d="M11.6,8.976a.447.447,0,0,1-.222.593L6.453,11.807a.444.444,0,0,1-.185.04.455.455,0,0,1-.132-.02L.317,10.037A.448.448,0,1,1,.58,9.181l5.657,1.741,4.769-2.168A.445.445,0,0,1,11.6,8.976Zm-5.362.155L.58,7.391a.448.448,0,1,0-.263.856l5.819,1.79a.455.455,0,0,0,.132.02.444.444,0,0,0,.185-.04l4.924-2.238a.448.448,0,1,0-.371-.815ZM0,6.05a.448.448,0,0,1,.273-.435L3.542,4.238c.643-.271.949-.61.949-1.8A.448.448,0,0,1,5.046,2L10.838,3.43a.448.448,0,0,1,.341.435v.068c0,1.324,0,2.2-1.621,2.882-1.085.457-3.08,1.4-3.1,1.409a.445.445,0,0,1-.191.043.455.455,0,0,1-.132-.02L.317,6.456A.448.448,0,0,1,0,6.05Zm1.756-.088L6.233,7.34c.5-.234,2.042-.956,2.977-1.35.99-.417,1.068-.738,1.073-1.774L5.363,3A2.222,2.222,0,0,1,3.89,5.063Z"></path></svg></div><div id="div87" clas="number-doc"><label class="text-small-disabled text-dark ml-2" id="text11">{{item.PROJECT_COUNT}}</label></div></div></div></div></div></div></div></div></div></div>

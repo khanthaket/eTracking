@@ -1,0 +1,1279 @@
+<div pg-connect-action="7e36d86f-0159-46cb-9f66-973b17f164c1" data-new-gr-c-s-check-loaded="14.1097.0" id="body2" data-gr-ext-installed="" pg-page-name="PA001_2_S_PA"><style>/* body {height: 4000px} */
+
+.page__content {
+    padding: 0em 0px 0px 6em !important;
+}
+
+/* #slide-indicator { right: 0 !important } */
+
+.header-slide {
+  display: flex;
+  align-items: center;
+  padding: 20px;
+  border-bottom: 1px solid #E0E0E0;
+  box-shadow: rgb(0 0 0 / 10%) 0px 2px 5px;
+  position: fixed;
+  width: 100%;
+  background-color: white;
+  z-index: 500;
+  top: 0;
+}
+.header-slide label{
+  cursor: pointer;
+}
+.pointer, .icon-back, .form-control {
+  cursor: pointer;
+}
+.icon-back{
+  display: flex;
+  align-items: center;
+}
+/*------------- header slide -------------*/
+
+/*------------ body slide ------------*/
+.div-body {
+  padding: 30px;
+  margin-top: 3rem;
+}
+/*------------ body slide ------------*/
+
+.pt-15 {
+  padding-top: 15px;
+}
+
+/*------------ table ------------*/
+  .wrapper__table--main {
+    border-radius: 1em !important;
+  }
+
+  .table-main {
+    background-color: white;
+    border-collapse: collapse !important;
+  }
+
+  .table-main thead tr th,
+  .table-main tbody tr td {
+    /* width: 100%;
+    min-width: 15em;
+    max-width: 15em; */
+    /* min-width: 35em; */
+    /* max-width: 35em; */
+    word-wrap: break-word;
+    white-space: nowrap;
+    vertical-align: middle;
+    border: 1px solid #d9d9d9;
+  }
+
+  .table-main thead tr th {
+    background-color: #424e83;
+    color: #ffffff;
+    text-align: center;
+    padding: 1.4rem 2em;
+  }
+
+  .table-main tbody tr td, .table-main tbody tr th {
+    color: #292929;
+    padding: 2rem 2.5em;
+    text-align: center;
+  }
+
+  .table-main tbody tr:hover {
+    background-color: #F4F4F4 !important;
+  }
+
+  .table-main tbody tr {
+    cursor: pointer;
+  }
+
+td .more-note {
+  width: 30em;
+  white-space: normal;
+  text-align: left;
+}
+
+  .icon-edit svg:hover path,
+  .icon-delete svg:hover path {
+    cursor: pointer;
+    fill: #292929;
+  }
+  .text-wrap{
+    white-space: unset !important;
+  }
+  .border-color-blue{
+    border-left: 7px solid #424e83 !important;
+  }
+  .border-color-red{
+    border-left: 7px solid red !important;
+  }
+  .border-color-gold{
+    border-left: 7px solid #DAA520 !important;
+  }
+  .border-color-yellow{
+    border-left: 7px solid yellow !important;
+  }
+  .border-color-green{
+    border-left: 7px solid #32CD32 !important;
+  }
+  .bd-bottom{
+    border-bottom: 0 !important;
+  }
+  .tb-min-2{
+    min-width: 1rem !important
+  }
+  .tb-min-6{
+    min-width: 18rem !important;
+  }
+  .wrapper_text{
+    word-wrap: break-word !important;
+    white-space: normal;
+  }
+/*------------end table ------------*/
+
+/* -------- à¸ªà¸µ Scrollbar Color -------- */
+    ::-webkit-scrollbar {
+      height: 0.5em;
+      width: 0.5em;
+      padding-top: 5px;
+      padding-bottom: 5px;
+    }
+
+    ::-webkit-scrollbar-track {
+      background-color: #f2f2f2;
+    }
+
+    ::-webkit-scrollbar-thumb {
+      background: #282883;
+      border-radius: 10px;
+    }
+
+    ::-webkit-scrollbar-thumb:hover {
+      background: #282883;
+    }
+  /* --------end Scrollbar Color -------- */
+
+  #slide-indicator{
+    top: 0;
+    width: 100%;
+    position: fixed;
+    background-color: white;
+    height: 100vh;
+    z-index: 2001;
+    right: -150%;
+    box-shadow: rgb(0 0 0 / 10%) 0px 3px 6px 0px;
+    transition: all .5s !important;
+    overflow-y: auto;
+  }
+
+  #slide-result {
+    top: 0;
+    width: 100%;
+    position: fixed;
+    background-color: white;
+    height: 100vh;
+    z-index: 2002;
+    right: -150%;
+    box-shadow: rgb(0 0 0 / 10%) 0px 3px 6px 0px;
+    transition: all .5s !important;
+    overflow-y: auto;
+  }
+
+  #slide-consider {
+    top: 0;
+    width: 100%;
+    position: fixed;
+    background-color: white;
+    height: 100vh;
+    z-index: 2002;
+    right: -150%;
+    box-shadow: rgb(0 0 0 / 10%) 0px 3px 6px 0px;
+    transition: all .5s !important;
+    overflow-y: auto;
+  }
+
+  #slide-indicator.add-slide, #slide-result.add-slide, #slide-consider.add-slide {
+    right: 0;
+  }
+
+/*---------------- input-group search ----------------*/
+.input-group {
+  /* height: 38px; */
+  width: 100%;
+  border: 1px #e6e6e6 solid;
+  border-radius: 8px;
+  overflow: hidden;
+}
+.input-group>.input-group-append:last-child>.btn:not(:last-child):not(.dropdown-toggle),
+ .input-group>.input-group-append:last-child>.input-group-text:not(:last-child),
+  .input-group>.input-group-append:not(:last-child)>.btn,
+   .input-group>.input-group-append:not(:last-child)>.input-group-text,
+    .input-group>.input-group-prepend>.btn, .input-group>.input-group-prepend>.input-group-text {
+  border-top-right-radius: 0;
+  border-bottom-right-radius: 0;
+}
+.border-none {
+  border: none;
+}
+.input-group-text {
+  background-color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.input-group-prepend{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.input-h{
+  height: 45px !important;
+}
+.add-button button {
+  background-color: var(--main-color);
+  color: white;
+  border-radius: 8px;
+  font-size: 12px;
+  width: 3.5em;
+  height: 3.5em;
+}
+.group-search-add{
+  display: flex;
+  /* justify-content: space-between; */
+  flex-wrap: wrap;
+}
+@media (max-width: 767px) {
+  .w-50 {
+    width: 100% !important;
+  }
+  .add-button{
+    margin-top: 15px !important;
+  }
+}
+/*---------------- input-group search ----------------*/
+
+.border-white {
+  background-color: white;
+  box-shadow: 0px 0px 10px 0px rgb(0 0 0 / 18%);
+  border-radius: 8px;
+  padding: 30px 25px;
+}
+.mt-20 {
+  margin-top: 20px;
+}
+.mt-15 {
+  margin-top: 15px;
+}
+.mt-30 {
+  margin-top: 30px;
+}
+.table-active {
+  background-color: #EFEFF7 !important;
+}
+.table-pd {
+  padding-left: 55px !important;
+}
+.table_pad {
+  padding-left: 75px !important;
+}
+.table--padding {
+  padding-left: 105px !important;
+}
+
+.div-inline {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+}
+.div-profile {
+  display: flex;
+  align-items: center;
+}
+.div-picture {
+  border-radius: 50%;
+  background-color: blue;
+  width: 50px;
+  height: 50px;
+}
+.div-detail {
+  padding-left: 20px;
+  display: flex;
+  flex-direction: column;
+}
+.div-date {
+  display: flex;
+  align-items: flex-end;
+  flex-direction: column;
+  height: 100%;
+}
+.div-comment {
+  padding-left: 70px;
+  padding-top: 20px;
+}
+.ip_pd {
+  padding: 30px 20px !important;
+}
+
+.btn-send-back, .btn-print, .btn-cancel {
+  width: 140px;
+  height: 34px;
+  background-color: white;
+  color: var(--main-color);
+  border: 1px solid var(--main-color);
+  border-radius: 5px;
+}
+.ml-15 {
+  margin-left: 15px;
+}
+.div-back {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+@media (min-width: 200px) and (max-width: 767px) {
+  .div-inline {
+    flex-direction: column !important;
+    align-items: unset !important;
+  }
+  .div-date {
+    margin-top: 10px !important;
+  }
+  .div-comment {
+    padding-left: 0px !important;
+  }
+  .div-btn {
+    display: flex !important;
+    flex-direction: column !important;
+  }
+  .btn-save, .btn-print, .btn-send-back, .btn-cancel {
+    width: 100% !important;
+    margin-left: 0px !important;
+  }
+  .btn-save, .btn-send-back {
+    margin-top: 15px !important;
+  }
+  .mt--15 {
+    margin-top: 15px !important;
+  }
+}
+
+/* -----------------------modal----------------------- */
+/* ----  modal à¸¢à¸·à¸™à¸¢à¸±à¸™ à¸•à¸à¸¥à¸‡ à¹ƒà¸Šà¹ˆà¸£à¹ˆà¸§à¸¡à¸à¸±à¸™à¸«à¸¡à¸”----*/
+.modal-large {
+  width: 800px !important;
+}
+.modal-alern.show {
+    background-color: rgb(39 39 39 / 28%);
+  }
+  .modal-alern .modal-header {
+    display: none;
+  }
+  .modal-alern .modal-content {
+    border: none;
+    border-radius: 15px;
+    padding: 10px;
+    box-shadow: rgb(149 157 165 / 20%) 0px 8px 24px;
+    width: 80%;
+  }
+  .modal-dialog {
+    display: flex;
+    justify-content: center;
+  
+  }
+  .icon-modal {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .icon-frame {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .modal-btn {
+    width: 95px;
+    height: 35px;
+    background-color: #282883;
+    border-radius: 5px;
+  }
+  .modal-cancel-btn{
+    background-color: white;
+    color: #282883;
+    border: 1px solid #282883;
+  }
+  .modal-btn:hover{
+    background-color: #212176;
+  }
+  .modal-cancel-btn:hover {
+    background-color: #F7F7FF;
+    color: #282883;
+  }
+  .modal-footer {
+    border-top: none;
+  }
+  /* ----  end  modal à¸¢à¸·à¸™à¸¢à¸±à¸™ à¸•à¸à¸¥à¸‡ -----*/
+  /*-------------- modal --------------*/
+    .modal-content{
+      border: 0;
+      border-radius: 15px;
+      padding: 10px;
+      box-shadow: rgb(149 157 165 / 20%) 0px 8px 24px;
+    }
+    .modal-conf-cancel{
+      max-width: 700px;
+    }
+    .modal-confirm{
+      z-index: 2000 !important;
+    }
+    .modal-success{
+      z-index: 2500 !important;
+    }
+
+    .pt-20 {
+      padding-top: 20px;
+    }
+    .pb-20 {
+      padding-bottom: 20px;
+    }
+  /*-------------- end modal --------------*/
+
+  /*------------------ radio ------------------*/
+    .checkbox-group {
+      display: flex;
+      flex-wrap: wrap;
+    }
+
+    .checkbox-input {
+      clip: rect(0 0 0 0);
+      clip-path: inset(100%);
+      height: 1px;
+      overflow: hidden;
+      position: absolute;
+      white-space: nowrap;
+      width: 1px;
+    }
+
+    .checkbox-input:checked + .checkbox-tile {
+      border-color: #282883;
+      color: #282883;
+      background-color: #f8f8fd;
+    }
+
+    .checkbox-input:checked + .checkbox-tile::before {
+      transform: scale(1);
+      opacity: 1;
+      background-color: #282883;
+      border-color: #282883;
+    }
+    .checkbox-input:checked + .checkbox-tile .checkbox-icon,
+    .checkbox-input:checked + .checkbox-tile .checkbox-label {
+      color: #282883;
+    }
+    .checkbox-input:focus + .checkbox-tile {
+      border-color: #282883;
+    }
+    .checkbox-input:focus + .checkbox-tile::before {
+      transform: scale(1);
+      opacity: 1;
+    }
+    .checkbox-tile {
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      justify-content: center;
+      /* width: 16rem; */
+      min-height: 3rem;
+      border-radius: 0.5rem;
+      border: 2px solid #e0e0e0;
+      background-color: #fff;
+      /* background-color: #e9ecef; */
+      transition: 0.15s ease;
+      cursor: pointer;
+      position: relative;
+    }
+    .checkbox-tile::before {
+      content: "";
+      position: absolute;
+      display: block;
+      width: 1rem;
+      height: 1rem;
+      border: 2px solid #e0e0e0;
+      background-color: #fff;
+      border-radius: 50%;
+      top: 0.3rem;
+      right: 0.4rem;
+      opacity: 0;
+      transform: scale(0);
+      transition: 0.25s ease;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='192' height='192' fill='%23FFFFFF' viewBox='0 0 256 256'%3E%3Crect width='256' height='256' fill='none'%3E%3C/rect%3E%3Cpolyline points='216 72.005 104 184 48 128.005' fill='none' stroke='%23FFFFFF' stroke-linecap='round' stroke-linejoin='round' stroke-width='32'%3E%3C/polyline%3E%3C/svg%3E");
+      background-size: 10px;
+      background-repeat: no-repeat;
+      background-position: 50% 50%;
+    }
+    .checkbox-tile:hover {
+      border-color: #282883;
+    }
+    .checkbox-tile:hover::before {
+      transform: scale(1);
+      opacity: 1;
+    }
+    .checkbox-icon {
+      transition: 0.375s ease;
+      color: #494949;
+    }
+
+    .checkbox-icon svg {
+      width: 3rem;
+      height: 3rem;
+    }
+    .checkbox-label {
+      color: #707070;
+      transition: 0.375s ease;
+      text-align: center;
+    }
+
+    @media (max-width: 1200px) {
+      .pr-1{
+        padding-right: 15px !important;
+      }
+      .pl-1{
+        padding-left: 15px !important;
+      }
+    }
+
+    .bg-grey {
+      background-color: #e9ecef;
+    }
+
+    /*------------------ end radio ------------------*/
+  
+  .div-head {
+    padding-bottom: 10px;
+    border-bottom: 1px solid lightgrey;
+  }
+
+  .div-level {
+    display: flex;
+    align-items: center;
+  }
+
+  .text-nowrap {
+    white-space: nowrap;
+  }
+
+  .table-data {
+    border-left: none !important;
+    border-right: none !important;
+    border-bottom: 1px solid lightgrey !important;
+    background-color: white;
+    border-collapse: collapse !important;
+  }
+  .table-data thead tr th {
+    background-color: #424e83;
+    color: #ffffff;
+    text-align: center;
+    padding: 1.4rem 2em;
+    border: 1px solid #424e83;
+  }
+  .table-data tbody tr td {
+    background-color: white;
+    border: none !important;
+    padding: 1.5rem 2.5em;
+  }
+
+  .note-editor {
+    margin-top: 20px !important;
+  }
+
+  /* -----------comment----------------- */
+.img-profile {
+    width: 3em;
+    height: 3em;
+    background-color: #424e83;
+    border-radius: 100%;
+    margin-right: 1em;
+}
+.more-comments {
+    text-align: right;
+    width: 100%;
+    height: 100%;
+    /* margin-bottom: 8px; */
+    color: #5C69A5;
+    display: grid;
+    justify-content: flex-end;
+    align-items: flex-end;
+}
+.tooltip-comment {
+  position: relative;
+  display: inline-block;
+  cursor: pointer;
+  width: 25px;
+  height: 25px;
+}
+.tooltip-comment .tooltiptext-comment {
+    visibility: hidden;
+    width: 10em;
+    background-color: #fff;
+    color: #292929;
+    text-align: center;
+    border-radius: 6px;
+    padding: 5px 0;
+    box-shadow: rgb(0 0 0 / 12%) 0px 1px 8px;
+    position: absolute;
+    z-index: 1;
+    top: 100%;
+    right: 0;
+}
+.tooltip-comment:hover .tooltiptext-comment{
+  visibility: visible;
+}
+
+#slide-comment {
+    width: 50%;
+    position: fixed;
+    background-color: white;
+    height: 100%;
+    z-index: 1000;
+    right: -150%;
+    box-shadow: rgb(0 0 0 / 10%) 0px 3px 6px 0px;
+    transition: all 0.5s !important;
+    overflow-y: auto;
+}
+#slide-comment.slide-show {
+    right: 0;
+}
+/* ----------radio----------- */
+.select-status-btn {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 40px;
+    border-radius: 5px;
+    border: 2px solid #EBEBEB;
+    background-color: #fff;
+    transition: 0.15s ease;
+    cursor: pointer;
+    /* position: relative; */
+  }
+  .radio-status:checked+.select-status-btn{
+    background-color: #F8F8FD !important;
+    border: 1px solid #282883;
+  }
+  .radio-status:checked+ .select-status-btn:before{
+    transform: scale(1);
+    opacity: 1;
+    background-color: #282883;
+  }
+  .radio-wrapper {
+    width: 100%;
+    height: 100%;
+    position: relative;
+  }
+  .radio {
+    width: 50%
+  }
+  .radio-status {
+    clip: rect(0 0 0 0);
+    -webkit-clip-path: inset(100%);
+    clip-path: inset(100%);
+    height: 1px;
+    overflow: hidden;
+    position: absolute;
+    white-space: nowrap;
+    width: 1px;
+  }
+  
+  .select-status-btn:before {
+    content: "";
+    position: absolute;
+    display: block;
+    width: 12px;
+    height: 12px;
+    /* border: 2px solid #b5bfd9; */
+    background-color: #fff;
+    border-radius: 100%;
+    left: 91%;
+    top: 10%;
+    opacity: 0;
+    transform: scale(0);
+    transition: 0.25s ease;
+    background-image: url("./img/e78a0048-9e8a-3522-8def-a23bb3234205.png");
+    background-size: 7px;
+    background-repeat: no-repeat;
+    background-position: 50% 50%;
+  }
+
+
+
+  .input-detail-frame {
+    background-color: white;
+    padding: 36px 24px;
+    border-radius: 10px;
+    box-shadow: 0 1px 8px rgba(0, 0, 0, 0.10);
+    margin-top: 24px;
+}
+.for-slide-frame {
+    background-color: white;
+    padding: 24px;
+    border: 1px solid #DDDDDD;
+    border-radius: 10px;
+}
+.for-slide-frame:hover {
+  border-color: #272780;
+}
+.for-slide {
+    display: flex;
+    justify-content: space-between;
+}
+
+/* ----------------------- */
+.page-detail {
+  padding: 24px 50px 0;
+  height: 100%;
+}
+.title-frame {
+  padding: 24px 50px;
+  width: 100%;
+  background-color: white;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.10);
+}
+.cursor-pointer {
+  cursor: pointer;
+}
+.button-page-wrapper {
+  width: 100%;
+  height: auto;
+  padding: 0 50px;
+  text-align: right;
+}
+.text-hover:hover {
+  color: #272780;
+  cursor: pointer;
+}
+.btn-cancel {
+    width: 140px;
+    height: 34px;
+    background-color: white;
+    color: var(--main-color);
+    border: 1px solid var(--main-color);
+    border-radius: 5px;
+}
+.btn-cancel:hover {
+    background-color: #F8F8FD;
+}
+
+/* -----slid------ */
+#slide-input-object, #slide-create-name, #slide-create-indicator, #slide-create-issue {
+   top: 0;
+    width: 100%;
+    position: fixed;
+    background-color: white;
+    height: 100vh;
+    z-index: 2500;
+    right: -150%;
+    box-shadow: rgb(0 0 0 / 10%) 0px 3px 6px 0px;
+    transition: all .5s !important;
+    overflow-y: auto;
+}
+#slide-create-name {
+  width: 100%;
+  position: fixed;
+  background-color: white;
+  height: 100%;
+  z-index: 1000;
+  right: -150%;
+  box-shadow: rgb(0 0 0 / 10%) 0px 3px 6px 0px;
+  transition: all 0.5s !important;
+  overflow-y: auto;
+
+
+}
+
+#slide-create-indicator {
+  width: 100%;
+  position: fixed;
+  background-color: white;
+  height: 100%;
+  z-index: 1000;
+  right: -150%;
+  box-shadow: rgb(0 0 0 / 10%) 0px 3px 6px 0px;
+  transition: all 0.5s !important;
+  overflow-y: auto;
+
+  
+}
+#slide-create-issue {
+  width: 100%;
+  position: fixed;
+  background-color: white;
+  height: 100%;
+  z-index: 1000;
+  right: -150%;
+  box-shadow: rgb(0 0 0 / 10%) 0px 3px 6px 0px;
+  transition: all 0.5s !important;
+  overflow-y: auto;
+}
+
+#slide-input-object.slide-show, #slide-create-name.slide-show, #slide-create-indicator.slide-show, #slide-create-issue.slide-show {
+  right: 0;
+}
+
+.input-frame {
+  padding: 32px ; 
+  display: flex;
+  height: 90vh;
+  flex-direction: column;
+  justify-content: space-between
+
+}
+/* ----------end slide-------- */
+/* ----------------------- */
+
+
+/* lock position table */
+.lock_top {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+}
+.lock_top-2 {
+  position: sticky;
+  top: 57px;
+  z-index: 20;
+}
+.lock_left {
+  position: sticky !important;
+  left: 0;
+  z-index: 200;
+}
+.lock_left-1 {
+  position: sticky !important;
+  left: 40em !important;
+  z-index: 200;
+}
+
+.bg_0 {
+  background: #424e83;
+}
+.bg_1 {
+  background: #EFEFF7;
+}
+.bg_2 {
+  background: #FFFFFF;
+}
+.bg_3 {
+  background: #EFEFF7 !important;
+}
+
+table tr:hover td,
+table tr:hover .main-section {
+  background-color: #D9D9D9 !important;
+}
+
+.table-active, .table-active>td, .table-active>th {
+  background-color: unset;
+}
+
+.w_t_1 {
+  min-width: 35em;
+  max-width: 35em;
+  position: sticky;
+  left: 0;
+  top: 0;
+  z-index: 210;
+}
+.w_t_2 {
+  min-width: 13em;
+  max-width: 13em;
+  position: sticky;
+  left: 35em;
+  top: 0;
+  z-index: 210;
+}
+
+
+/* <!-- css checkbox --> */
+.choose-ct {
+height: 1.2em;
+width: 1.2em;
+}
+.choose-ct[type="checkbox"] {
+accent-color: #282883;
+}
+input[type=checkbox], input[type=radio] {
+box-sizing: border-box;
+padding: 0;
+vertical-align: middle;
+}
+
+/* <!-- css modal --> */
+.modal-alern .modal-content {
+border: none;
+border-radius: 15px;
+padding: 10px;
+box-shadow: rgb(149 157 165 / 20%) 0px 8px 24px;
+}
+.modal-content {
+position: relative;
+display: flex;
+-webkit-box-orient: vertical;
+-webkit-box-direction: normal;
+flex-direction: column;
+pointer-events: auto;
+background-color: #fff;
+background-clip: padding-box;
+outline: 0;
+}
+
+#MD_Warning_PA001_2_S_PA {
+  z-index: 50000;
+}
+
+#send_approve_pa12s, #label_suc, #MD_successfully_PA001_2_S_PA, #md_suc_pa12s_in_slide {
+  z-index: 50000;
+}</style><style>.textarea-2cb43a5ed8-responsive{margin-top:0px;margin-right:0px;margin-bottom:0px;margin-left:0px;width:100%;height:155px;}.div-260673a791-responsive{padding-top:0px;padding-right:0px;padding-bottom:0px;padding-left:60px;}@media (max-width : 1199px){}@media (max-width : 991px){}@media (max-width : 378px){}</style><pg-header/><div id="div2" class="page__content" style="min-height: 680px;"><div id="div3"><div class="header-slide pointer" id="div18"><div id="div27"><svg xmlns="http://www.w3.org/2000/svg" height="20px" class="icon-back" viewbox="0 0 20 20" onclick="backToHome()" width="20px" id="svg2"><path id="path2" fill-rule="evenodd" fill="#555" d="M7.22165154,9.89744874 C9.52208535,7.58981934 11.7700755,5.33826192 13.9656219,3.14277649 C14.1209717,2.97988892 14.2765198,2.59362793 13.9656219,2.24739075 C13.6547241,1.90115356 13.1625366,1.93119812 12.9394989,2.16644287 C10.6628164,4.4490153 8.2816569,6.83439128 5.79602051,9.3225708 C5.5986735,9.48506673 5.5,9.67669271 5.5,9.89744874 C5.5,10.1182048 5.5986735,10.315327 5.79602051,10.4888153 C8.60631704,13.2334646 11.1006865,15.6689637 13.2791289,17.7953128 C13.4962463,18 13.9656219,18.1251984 14.3231659,17.7660828 C14.6807098,17.4069672 14.5432434,17.0530853 14.3809204,16.8845825 C12.3062744,14.866628 9.91985146,12.5375834 7.22165154,9.89744874 Z"></path></svg></div><label id="text46" class="mb-0 ml-1 main-header-16Medium">กลับ</label></div><div id="div29" class="div-body"><div id="div30"><label id="text2" class="main-header-16Medium">ตัวชี้วัดการดำเนินการหมุนเวียน (PA)</label></div><div class="pt-15" id="div31"><label class="header-14Medium" id="text3">รออนุมัติ {{listData.length}} รายการ</label></div><div id="div32" style="
+    height: 500px;
+" class="table-responsive wrapper__table--main mt-2"><table class="table table-main" id="table2"><thead class="main-header-16Medium" id="thead2"><tr id="tr2"><!-- table header checkbox --><th style="
+    /* position: sticky; */
+    z-index: 210;
+    top: 0;
+    left: 0;
+    min-width: 100px !important;
+    max-width: 100px!important;
+    " scope="col" id="th25_SM003_3_4_S_approve"><input name="check-all" class="choose-ct" id="" onclick="handleCheckAllClick_PA001_2_S_PA(this)" type="checkbox"></input></th><th id="th2" style="
+    /* position: sticky; */
+    /* top: 0; */
+    z-index: 210;
+    min-width: 150px !important;
+    max-width: 150px !important;
+">No.</th><th id="th6" style="
+    position: sticky;
+    top: 0;
+    z-index: 210;
+    min-width: 200px !important;
+    max-width: 200px !important;
+">ประจำปีงบประมาณ</th><th id="th7" style="
+    position: sticky;
+    top: 0;
+    z-index: 210;
+    min-width: 200px !important;
+    max-width: 200px !important;
+">สถานะ</th><th id="th8" style="
+    position: sticky;
+    top: 0;
+    z-index: 210;
+    min-width: 200px !important;
+    max-width: 200px !important;
+">ผู้ส่งอนุมัติ</th></tr></thead><tbody id="tbody2" class="text-14Regular"><tr id="{{item.PERFORMANCE_AGM_PLAN_ID}}" ng-repeat="item in listData"><!-- table body checkbox --><td id="{{item.PERFORMANCE_AGM_PLAN_ID}}" style="
+    min-width: 100px!important;
+    max-width: 100px!important;
+    text-align: center;
+    "><input value="{{$index}}" class="choose-ct" type="checkbox" id="input3" name="select-ct"></input></td><td style="
+    min-width: 150px !important;
+    max-width: 150px !important;
+    /* position: sticky; */
+    top: 0;
+    z-index: 210;
+" onclick="onClickSlideIndicatorPA001_2_S(this.id)" id="{{item.PERFORMANCE_AGM_PLAN_ID}}">{{$index+1}}</td><td onclick="onClickSlideIndicatorPA001_2_S(this.id)" style="
+    min-width: 200px !important;
+    max-width: 200px !important;
+" id="{{item.PERFORMANCE_AGM_PLAN_ID}}">{{item.YEARLY}}</td><td onclick="onClickSlideIndicatorPA001_2_S(this.id)" style="
+    min-width: 200px !important;
+    max-width: 200px !important;
+" ng-if="item.ACTIVE_FLAG == 1" id="{{item.PERFORMANCE_AGM_PLAN_ID}}">Active</td><td ng-if="item.ACTIVE_FLAG == 0" onclick="onClickSlideIndicatorPA001_2_S(this.id)" id="{{item.PERFORMANCE_AGM_PLAN_ID}}" style="
+    min-width: 200px !important;
+    max-width: 200px !important;
+">Inactive</td><td style="
+    min-width: 200px !important;
+    max-width: 200px !important;
+" onclick="onClickSlideIndicatorPA001_2_S(this.id)" id="{{item.PERFORMANCE_AGM_PLAN_ID}}">{{item.UPDATE_BY_NAME}}</td></tr></tbody></table></div><!-- div & button --><div style="
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    margin-top: 15px;
+    gap: 15px;" id="div3"><button id="b_return_approve" class="btn btn-save-draft ml-2" onclick="open_modal_reject_PA001_2_S_PA()">ส่งกลับแก้ไข</button><select id="select-name" class="form-control" style="width: 300px;color: var(--main-color);border: 1px solid var(--main-color);height: 34px;line-height: 34px;padding: 0px 5px;"><option id="option4" value="" label="รายชื่อส่งอนุมัติ">รายชื่อส่งอนุมัติ</option><option ng-repeat="us in user_role" value="{{us.user_id}}" id="option4" label="{{us.en_firstname}} {{us.en_lastname}}">{{us.en_firstname}} {{us.en_lastname}}</option></select><button id="sendAPbtn2" onclick="open_modal_appove_PA001_2_S_PA()" class="text-btn-14Regular btn btn-save">ส่งอนุมัติ</button><button class="text-btn-14Regular btn btn-save" id="app_no_role" onclick="set_Approve_new_no_role()">อนุมัติ</button></div></div></div><div class="add-slide-" id="slide-indicator"><div id="div33"><div class="header-slide pointer" id="div18"><div class="div-back" id="div64"><div onclick="onClickCloseSlideIndicatorPA001_2_S()" id="div27"><svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 20 20" width="20px" class="icon-back" id="svg2" height="20px"><path fill="#555" d="M7.22165154,9.89744874 C9.52208535,7.58981934 11.7700755,5.33826192 13.9656219,3.14277649 C14.1209717,2.97988892 14.2765198,2.59362793 13.9656219,2.24739075 C13.6547241,1.90115356 13.1625366,1.93119812 12.9394989,2.16644287 C10.6628164,4.4490153 8.2816569,6.83439128 5.79602051,9.3225708 C5.5986735,9.48506673 5.5,9.67669271 5.5,9.89744874 C5.5,10.1182048 5.5986735,10.315327 5.79602051,10.4888153 C8.60631704,13.2334646 11.1006865,15.6689637 13.2791289,17.7953128 C13.4962463,18 13.9656219,18.1251984 14.3231659,17.7660828 C14.6807098,17.4069672 14.5432434,17.0530853 14.3809204,16.8845825 C12.3062744,14.866628 9.91985146,12.5375834 7.22165154,9.89744874 Z" id="path2" fill-rule="evenodd"></path></svg></div><label class="mb-0 ml-1 main-header-16Medium" id="text46">กลับ</label></div></div><div class="div-body" id="div35"><div id="div36"><label class="main-header-16Medium" id="text4">ตัวชี้วัดการดำเนินงานทุนหมุนเวียน (PA)</label></div><div class="pt-15" id="div37"><div id="div41" class="row"><div id="div42" class="col-xl-4 col-lg-4 col-md-12"><div id="div43"><div id="div15"><div class="input-group" id="div10"><div id="div11" class="input-group-prepend"><div class="input-group-text d-flex align-items-center border-none" id="div12"><svg xmlns="http://www.w3.org/2000/svg" class="bi bi-search" fill="currentColor" viewbox="0 0 16 16" id="svg13" height="16" width="16"><path id="path3" d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001c.03.04.062.078.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1.007 1.007 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0z"></path></svg></div></div><input pg-connect-action="8ca76c85-0050-4c27-8ce4-ef7606413753" class="border-none form-control text-14Regular ng-pristine ng-untouched ng-valid ng-empty ng-valid-maxlength" placeholder="Search" id="SearchPA001_2_SA" maxlength="200" type="text" ng-model="State.inp_search"></input></div></div></div></div></div></div><div class="mt-20" id="div38"><div id="div45" class="border-white"><div class="row" id="div49"><div class="col-xl-6 col-lg-6 col-md-6" id="div46"><div id="div50"><label id="text7" class="text-14Regular">ชื่อบันทึกข้อตกลง</label><input placeholder="Name" name="input" type="text" disabled="" id="Performance_name" class="form-control"></input></div></div><div class="col-xl-6 col-lg-6 col-md-6 mt--15" id="div51"><div id="div52"><label id="text8" class="text-14Regular">ปีงบประมาณ</label><select id="select2" disabled="" class="form-control"><option value="" id="option2">{{performancePlanDetail.YEARLY}}</option></select></div></div></div></div></div><label class="text-14Regular mt-5" id="text13">ตัวชี้วัด : <span id="text16">{{level1.length}}</span></label><div class="mt-3 for-slide-frame cursor-pointer" id="div20" onclick="openSlideInputShow()"><div class="for-slide" id="div33"><label id="text18" class="mb-0 header-14Medium cursor-pointer">กรอก วัตถุประสงค์จัดตั้ง/วิสัยทัศน์/พันธกิจ/ข้อสังเกตที่เกี่ยวข้อง/เป้าหมายของผลการดำเนินงาน</label><div id="div34" style="
+    transform: rotate(180deg);
+" class="d-flex align-items-center cursor-pointer"><svg viewbox="0 0 11.728 21.773" xmlns="http://www.w3.org/2000/svg" id="svg15" height="15"><g id="g22" transform="translate(0)"><g data-name="Group 694" id="g23" transform="translate(0 0)"><path id="path9" data-name="Path 518" fill="#2b2b2b" transform="translate(-102.298 0)" d="M104.32,10.892l9.461-9.462A.838.838,0,0,0,112.6.246L102.543,10.3a.838.838,0,0,0,0,1.185L112.6,21.538a.838.838,0,0,0,1.185-1.185Z"></path></g></g></svg></div></div></div><div id="div44" class="mt-30 table-responsive wrapper__table--main" style="
+    overflow-y: scroll;
+    height: 500px;
+"><table class="table table-main" id="table3"><thead class="main-header-16Medium" id="thead3"><tr id="tr8"><th rowspan="2" id="th10" class="w_t_1">ผลการดำเนินงาน</th><th style="
+    min-width: 150px !important;
+    max-width: 150px !important;
+" id="th17" class="w_t_2" rowspan="2">หน่วยวัด</th><th colspan="3" id="th18" class="lock_top">ผลการดำเนินงานในอดีต</th><th id="th19" style="
+    min-width: 150px !important;
+    max-width: 150px !important;
+" rowspan="2" class="lock_top">น้ำหนัก<br id="br2"/>(ร้อยละ)</th><th class="lock_top" colspan="5" id="th9">ค่าเกณฑ์วัด</th><th id="th3" class="lock_top" rowspan="2" style="
+    min-width: 250px !important;
+    max-width: 250px !important;
+">การปรับค่า<br id="br3"/>เกณฑ์วัด</th><th id="th26" rowspan="2" style="
+    min-width: 150px !important;
+    max-width: 150px !important;
+" class="lock_top">หน่วยงาน<br id="br4"/>ที่รับผิดชอบ</th><th style="
+    min-width: 200px !important;
+    max-width: 200px !important;
+    text-wrap: wrap;
+" id="th27" class="lock_top" rowspan="2">หมายเหตุ</th></tr><tr id="tr10"><th class="lock_top-2" id="th13" rowspan="2" style="
+    min-width: 200px !important;
+    max-width: 200px !important;
+">{{performancePlanDetail.YEARLY-3}}</th><th id="th20" class="lock_top-2" rowspan="2" style="
+    min-width: 200px !important;
+    max-width: 200px !important;
+">{{performancePlanDetail.YEARLY-2}}</th><th style="
+    min-width: 200px !important;
+    max-width: 200px !important;
+" id="th21" class="lock_top-2" rowspan="2">{{performancePlanDetail.YEARLY-1}}</th><th class="lock_top-2" style="
+    min-width: 150px !important;
+    max-width: 150px !important;
+" id="th14">ระดับที่ 1</th><th style="
+    min-width: 150px !important;
+    max-width: 150px !important;
+" id="th22" class="lock_top-2">ระดับที่ 2</th><th id="th23" style="
+    min-width: 150px !important;
+    max-width: 150px !important;
+" class="lock_top-2">ระดับที่ 3</th><th id="th15" class="lock_top-2" style="
+    min-width: 150px !important;
+    max-width: 150px !important;
+">ระดับที่ 4</th><th id="th16" class="lock_top-2" style="
+    min-width: 150px !important;
+    max-width: 150px !important;
+">ระดับที่ 5</th></tr></thead><tbody ng-repeat="item in list_data" class="text-14Regular" id="tbody3"><tr class="table-active" id="tr13" ng-if="item.Level == 1"><td id="td63" class="text-left lock_left bg_3"><label class="more-note mb-0" id="text5">{{item.indexlv1}}.) {{item.OVERALL_OPERATION_NAME}}</label></td><td class="lock_left-1 bg_3" style="
+    min-width: 150px !important;
+    max-width: 150px !important;
+" id="td64"></td><td style="
+    min-width: 200px !important;
+    max-width: 200px !important;
+" id="td65" class="text-right"></td><td style="
+    min-width: 200px !important;
+    max-width: 200px !important;
+" id="td66" class="text-right"></td><td class="text-right" id="td67" style="
+    min-width: 200px !important;
+    max-width: 200px !important;
+"></td><td id="td68" style="
+    min-width: 150px !important;
+    max-width: 150px !important;
+">{{item.NewSUMMASS ||&#x27;0&#x27;}}</td><td style="
+    min-width: 150px !important;
+    max-width: 150px !important;
+" id="td69" class="text-right"></td><td id="td70" style="
+    min-width: 150px !important;
+    max-width: 150px !important;
+" class="text-right"></td><td id="td71" style="
+    min-width: 150px !important;
+    max-width: 150px !important;
+" class="text-right"></td><td class="text-right" id="td72" style="
+    min-width: 150px !important;
+    max-width: 150px !important;
+"></td><td id="td73" class="text-right" style="
+    min-width: 150px !important;
+    max-width: 150px !important;
+"></td><td style="
+    min-width: 250px !important;
+    max-width: 250px !important;
+" id="td74"></td><td style="
+    min-width: 150px !important;
+    max-width: 150px !important;
+" id="td75"></td><td style="
+    min-width: 200px !important;
+    max-width: 200px !important;
+    text-wrap: wrap;
+" class="text-left" id="td76"></td></tr><tr onclick="openSlideUpdateIndicatorPA002_1(this.id)" ng-if="item.Level == 2" id="{{item.OVERALL_OPERATION_ID}}/{{item.PERFORMANCE_AGM_KPI_ID}}/select/{{item.MASS_PERCENT}}/{{item.PAST_OPERATION_1}}/{{item.PAST_OPERATION_2}}/{{item.PAST_OPERATION_3}}"><td class="text-left table-pd lock_left bg_2" id="td77" style="
+    padding-left: 4em !important;
+"><label id="text6" class="more-note mb-0">{{item.indexlv2}} {{item.KPI_NAME}}</label></td><td id="td78" class="lock_left-1 bg_2" style="
+    min-width: 150px !important;
+    max-width: 150px !important;
+">{{item.MEASURE}}</td><td style="
+    min-width: 200px !important;
+    max-width: 200px !important;
+" id="td79">{{item.PAST_OPERATION_1 ||&#x27;0.0000&#x27;}}</td><td id="td80" style="
+    min-width: 200px !important;
+    max-width: 200px !important;
+">{{item.PAST_OPERATION_2 ||&#x27;0.0000&#x27;}}</td><td style="
+    min-width: 200px !important;
+    max-width: 200px !important;
+" id="td81">{{item.PAST_OPERATION_3 ||&#x27;0.0000&#x27;}}</td><td style="
+    min-width: 150px !important;
+    max-width: 150px !important;
+" id="td82">{{item.MASS_PERCENT}}</td><td id="td83" style="
+    min-width: 150px !important;
+    max-width: 150px !important;
+">{{item.V_START_L1}}</td><td id="td84" style="
+    min-width: 150px !important;
+    max-width: 150px !important;
+">{{item.V_START_L2}}</td><td id="td85" style="
+    min-width: 150px !important;
+    max-width: 150px !important;
+">{{item.V_START_L3}}</td><td id="td86" style="
+    min-width: 150px !important;
+    max-width: 150px !important;
+">{{item.V_START_L4}}</td><td style="
+    min-width: 150px !important;
+    max-width: 150px !important;
+" id="td87">{{item.V_START_L5}}</td><td id="td88" style="
+    min-width: 250px !important;
+    max-width: 250px !important;
+">{{ item.markdee ==&#x27;มากดี&#x27; ? &#x27;-/+&#x27; : &#x27;+/-&#x27; }} {{ item.RANGE || &#x27;0&#x27;}}</td><td id="td89" style="
+    min-width: 150px !important;
+    max-width: 150px !important;
+">{{item.UNIT_DESC}}</td><td id="td90" class="text-left" style="white-space: break-spaces !important;min-width: 200px !important;max-width: 200px !important;">{{item.REMARK_TEXT}}</td></tr><tr id="{{item.PERFORMANCE_AGM_ISSUES_ID}}/select/{{item.MASS_PERCENT}}/{{item.OVERALL_OPERATION_ID}}/{{item.PAST_OPERATION_1}}/{{item.PAST_OPERATION_2}}/{{item.PAST_OPERATION_3}}" ng-if="item.Level == 3" onclick="clickUpdateIssuesPA001_2(this.id)"><td style="
+    padding: 0.2rem 0.2rem 0.2rem 8em !important;
+" class="text-left table_pad lock_left bg_2" id="td119"><label id="text10" class="more-note mb-0">{{item.indexlv3}} {{item.ISSUE_NAME}}</label></td><td class="lock_left-1 bg_2" id="td120" style="
+    min-width: 150px !important;
+    max-width: 150px !important;
+">{{item.MEASURE}}</td><td style="
+    min-width: 200px !important;
+    max-width: 200px !important;
+" id="td121">{{item.PAST_OPERATION_1 ||&#x27;0.0000&#x27;}}</td><td id="td122" style="
+    min-width: 200px !important;
+    max-width: 200px !important;
+">{{item.PAST_OPERATION_2 ||&#x27;0.0000&#x27;}}</td><td id="td123" style="
+    min-width: 200px !important;
+    max-width: 200px !important;
+">{{item.PAST_OPERATION_3 ||&#x27;0.0000&#x27;}}</td><td style="
+    min-width: 150px !important;
+    max-width: 150px !important;
+" id="td124">{{item.MASS_PERCENT}}</td><td style="
+    min-width: 150px !important;
+    max-width: 150px !important;
+" id="td125">{{item.V_START_L1}}</td><td style="
+    min-width: 150px !important;
+    max-width: 150px !important;
+" id="td126">{{item.V_START_L2}}</td><td id="td127" style="
+    min-width: 150px !important;
+    max-width: 150px !important;
+">{{item.V_START_L3}}</td><td id="td128" style="
+    min-width: 150px !important;
+    max-width: 150px !important;
+">{{item.V_START_L4}}</td><td id="td129" style="
+    min-width: 150px !important;
+    max-width: 150px !important;
+">{{item.V_START_L5}}</td><td id="td130" style="
+    min-width: 250px !important;
+    max-width: 250px !important;
+">{{ item.markdee ==&#x27;มากดี&#x27; ? &#x27;-/+&#x27; : &#x27;+/-&#x27; }} {{ item.RANGE || &#x27;0&#x27;}}</td><td style="
+    min-width: 150px !important;
+    max-width: 150px !important;
+" id="td131">{{item.UNIT_DESC}}</td><td class="text-left" id="td132" style="white-space: break-spaces !important;min-width: 200px !important;max-width: 200px !important;">{{item.REMARK_TEXT}}</td></tr><tr onclick="clickUpdateSubIssuesPA001_2(this.id)" id="{{item.PERFORM_AGM_SUB_ISSUES_ID}}/select/{{item.MASS_PERCENT}}/{{item.OVERALL_OPERATION_ID}}/{{item.PAST_OPERATION_1}}/{{item.PAST_OPERATION_2}}/{{item.PAST_OPERATION_3}}" ng-if="item.Level == 4"><td style="
+    padding-left: 12em !important;
+" class="text-left table--padding lock_left bg_2" id="td147"><label class="more-note mb-0" id="text11">{{item.indexlv4}} {{item.ISSUE_NAME}}</label></td><td class="lock_left-1 bg_2" style="
+    min-width: 150px !important;
+    max-width: 150px !important;
+" id="td148">{{item.MEASURE}}</td><td id="td149" style="
+    min-width: 200px !important;
+    max-width: 200px !important;
+">{{item.PAST_OPERATION_1 ||&#x27;0.0000&#x27;}}</td><td id="td150" style="
+    min-width: 200px !important;
+    max-width: 200px !important;
+">{{item.PAST_OPERATION_2 ||&#x27;0.0000&#x27;}}</td><td style="
+    min-width: 200px !important;
+    max-width: 200px !important;
+" id="td151">{{item.PAST_OPERATION_3 ||&#x27;0.0000&#x27;}}</td><td style="
+    min-width: 150px !important;
+    max-width: 150px !important;
+" id="td152">{{item.MASS_PERCENT}}</td><td style="
+    min-width: 150px !important;
+    max-width: 150px !important;
+" id="td153">{{item.V_START_L1}}</td><td id="td154" style="
+    min-width: 150px !important;
+    max-width: 150px !important;
+">{{item.V_START_L2}}</td><td style="
+    min-width: 150px !important;
+    max-width: 150px !important;
+" id="td155">{{item.V_START_L3}}</td><td style="
+    min-width: 150px !important;
+    max-width: 150px !important;
+" id="td156">{{item.V_START_L4}}</td><td id="td157" style="
+    min-width: 150px !important;
+    max-width: 150px !important;
+">{{item.V_START_L5}}</td><td style="
+    min-width: 250px !important;
+    max-width: 250px !important;
+" id="td158">{{ item.markdee ==&#x27;มากดี&#x27; ? &#x27;-/+&#x27; : &#x27;+/-&#x27; }} {{ item.RANGE || &#x27;0&#x27;}}</td><td id="td159" style="
+    min-width: 150px !important;
+    max-width: 150px !important;
+">{{item.UNIT_DESC}}</td><td style="white-space: break-spaces !important;min-width: 200px !important;max-width: 200px !important;" id="td160" class="text-left">{{item.REMARK_TEXT}}</td></tr><tr id="" class="total-sub" style="
+    background-color: #a4c8a2;
+" ng-if="item.Level == &#x27;summary&#x27;"><td style="
+    background-color: #a4c8a2;
+" id="" class="lock_left bg_2"><label id="" class="more-note2 mb-0 cursor-pointer">ผลประเมินคะแนนรวม</label></td><td id="" style="
+    background-color: #a4c8a2;
+    min-width: 150px !important;
+    max-width: 150px !important;
+" class="bg_2 lock_left-1">น้ำหนัก</td><td style="min-width: 200px !important;max-width: 200px !important;" id=""></td><td style="background-color: #a4c8a2;min-width: 200px !important;max-width: 200px !important;" id=""></td><td style="background-color: #a4c8a2;min-width: 200px !important;max-width: 200px !important;" id=""></td><td id="" style="background-color: #a4c8a2;min-width: 150px !important;max-width: 150px !important;" class="text-center">{{item.NewSUMMASS_sum}}</td><td style="
+    white-space: normal;
+    word-break: break-word;
+    background-color: #a4c8a2;
+    min-width: 150px !important;
+    max-width: 150px !important;
+" id=""></td><td style="
+    white-space: normal;
+    word-break: break-word;
+    background-color: #a4c8a2;
+    min-width: 150px !important;
+    max-width: 150px !important;
+" id=""></td><td id="" style="
+    white-space: normal;
+    word-break: break-word;
+    background-color: #a4c8a2;
+    min-width: 150px !important;
+    max-width: 150px !important;
+    "></td><td style="
+    white-space: normal;
+    word-break: break-word;
+    background-color: #a4c8a2;
+    min-width: 150px !important;
+    max-width: 150px !important;
+    " id=""></td><td id="" style="
+    white-space: normal;
+    word-break: break-word;
+    background-color: #a4c8a2;
+    min-width: 150px !important;
+    max-width: 150px !important;
+    "></td><td style="background-color: #a4c8a2;min-width: 250px !important;max-width: 250px !important;" id=""></td><td style="background-color: #a4c8a2;min-width: 150px !important;max-width: 150px !important;" id=""></td><td id="" style="background-color: #a4c8a2;min-width: 200px !important;max-width: 200px !important;"><label id="text20" class="more-note mb-0"></label></td></tr></tbody></table></div><div id="div53" class="mt-20"><div id="div55"><label class="header-14Medium" id="text9">ความคิดเห็นเพิ่มเติม</label><textarea class="form-control" maxlength="1000" id="comment" rows="6" placeholder=""></textarea></div><div ng-repeat="comment in comments" id="div213" class="mt-4 mb-4 section-comment"><div class="d-flex justify-content-between align-items-center mb-3" id="div214"><div id="div215" class="d-flex align-items–center"><div class="img-profile mr-2" id="div61"><img id="img3" ng-if="comment.AVATAR_PATH != null" class="img-fluid w-100" src="{{comment.AVATAR_PATH}}"/></div><div class="d-flex flex-column justify-content-center" id="div217"><label id="text20" class="text-14Regular m-0">{{comment.FIRSTNAME+&quot; &quot;+comment.LASTNAME}}</label><label id="text23" class="m-0 text-14Regular color-lightgray">{{comment.POSITION || &#x27;-&#x27;}}</label></div></div><div id="div218" class="text-14Regular"><label class="m-0 color-lightgray text-modal-15Regular" id="text31">{{comment.COMMENT_DATE}}</label></div></div><div id="div219" class="comment-text div-260673a791-responsive"><textarea id="textarea3" class="form-control ip_pd text-14Regular m-0 textarea-2cb43a5ed8-responsive" placeholder="{{comment.COMMENTS}}" rows="6" disabled=""></textarea></div></div></div><div style="
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 20px;
+" class="text-right mt-20 div-btn" id="div54"><button pg-connect-action="234d4108-a52d-4dd3-b2dc-ac8fc23ddb64" class="btn text-btn-14Regular btn-print" id="button3">พิมพ์เอกสาร</button><button data-toggle="modal" id="button4" data-target="#MD_REJECT" class="btn text-btn-14Regular btn-send-back">ส่งกลับแก้ไข</button><button pg-connect-action="9d11d3bd-da6f-44e9-8cc4-aa4f499ba9aa" id="button5" data-toggle="modal" data-target="#MD_4C3D" class="btn btn-save text-btn-14Regular ml-15" style="
+    display: none;
+">อนุมัติ</button><!-- user role detail for approve --><select id="select-name-in-slide" style="width: 300px;color: var(--main-color);border: 1px solid var(--main-color);height: 34px;line-height: 34px;padding: 0px 5px;" class="form-control"><option value="" label="รายชื่อส่งอนุมัติ" id="option4">รายชื่อส่งอนุมัติ</option><option id="option4" label="{{us.en_firstname}} {{us.en_lastname}}" value="{{us.user_id}}" ng-repeat="us in user_role">{{us.en_firstname}} {{us.en_lastname}}</option></select><!-- button for send for approve --><button class="text-btn-14Regular btn btn-save" onclick="md_send_approve_pa12s_in_slide()" id="send-approve-in-slide">ส่งอนุมัติ</button><!-- button for approve --><button id="approve-in-slide" class="text-btn-14Regular btn btn-save" onclick="md_approve_pa12s_in_slide()">อนุมัติ</button></div></div></div></div><div id="slide-result" class="add-slid"><div id="div92"><div id="div18"><div pg-connect-action="367ddd98-647c-44b1-b95f-a0b4833c42c6" id="div98" class="header-slide pointer"><div id="div27"><svg xmlns="http://www.w3.org/2000/svg" width="20px" class="icon-back" id="svg2" height="20px" viewbox="0 0 20 20"><path d="M7.22165154,9.89744874 C9.52208535,7.58981934 11.7700755,5.33826192 13.9656219,3.14277649 C14.1209717,2.97988892 14.2765198,2.59362793 13.9656219,2.24739075 C13.6547241,1.90115356 13.1625366,1.93119812 12.9394989,2.16644287 C10.6628164,4.4490153 8.2816569,6.83439128 5.79602051,9.3225708 C5.5986735,9.48506673 5.5,9.67669271 5.5,9.89744874 C5.5,10.1182048 5.5986735,10.315327 5.79602051,10.4888153 C8.60631704,13.2334646 11.1006865,15.6689637 13.2791289,17.7953128 C13.4962463,18 13.9656219,18.1251984 14.3231659,17.7660828 C14.6807098,17.4069672 14.5432434,17.0530853 14.3809204,16.8845825 C12.3062744,14.866628 9.91985146,12.5375834 7.22165154,9.89744874 Z" fill-rule="evenodd" fill="#555" id="path2"></path></svg></div><label id="text46" class="mb-0 ml-1 main-header-16Medium">ตัวชี้วัดผลการดำเนินงาน</label></div></div><div id="div94" class="div-body"><div id="div95"><div class="row" id="div8"><div id="div100" class="col-xl-12 col-lg-12 col-md-12"><div id="div99"><label id="text16" class="text-14Regular">ชื่อตัวชี้วัด</label><input type="text" name="input" disabled="" placeholder="อัตราส่วนการชำระหนี้ต่อยอดหนี้ที่ต้องชำระคืน (กยศ. และ กรอ.)" id="inputKpiName" class="form-control text-14Regular"></input></div></div><div id="div102" class="col-xl-12 col-lg-12 col-md-12"><div class="mt-15" id="div101"><div id="div103"><div class="row" id="div17"><div id="div106" class="col-xl-9 col-lg-9 col-md-9"><div id="div22"><label id="text18" class="header-15Medium">ผลการดำเนินงานที่ผ่านมา</label></div><div id="div107"><div class="row" id="div111"><div class="col-xl-4 col-lg-4 col-md-4" id="div108"><div id="div112"><label id="text23" class="text-14Regular">{{performancePlanDetail.YEARLY - 3}}
+
+</label><input disabled="" placeholder="" name="input" type="text" class="form-control text-right text-14Regular" id="PAST_OPERATIONS_1"></input></div></div><div id="div115" class="col-xl-4 col-lg-4 col-md-4 mt--15"><div id="div116"><label id="text24" class="text-14Regular">{{performancePlanDetail.YEARLY - 2}}
+
+</label><input type="text" placeholder="" name="input" id="PAST_OPERATIONS_2" disabled="" class="form-control text-right text-14Regular"></input></div></div><div class="col-xl-4 col-lg-4 col-md-4 mt--15" id="div117"><div id="div118"><label class="text-14Regular" id="text26">{{performancePlanDetail.YEARLY - 1}}</label><input name="PAST_OPERATIONS_3" placeholder="" oldid="input6" class="form-control text-right text-14Regular" disabled="" type="text" id="PAST_OPERATIONS_3"></input></div></div></div></div></div><div class="col-xl-2 col-lg-3 col-md-3 mt--15" id="div105"><div id="div23"><label id="text27" class="header-15Medium">ค่าเป้าหมาย</label><div id="div119"><label class="text-14Regular" id="text28">{{performancePlanDetail.YEARLY}}</label><input class="form-control text-right text-14Regular" name="input" disabled="" id="inputGoalValue" placeholder="" type="text"></input></div></div></div><div class="col-md-3 col-lg-3 col-xl-3 mt-30" id="div120"><div id="div121"><div id="div122"><label id="text30" class="text-14Regular">น้ำหนัก (ร้อยละ)</label><input name="input" class="form-control text-right text-14Regular" disabled="" type="text" placeholder="" id="inputMassPercent"></input></div></div></div></div></div></div></div></div></div><div class="row" id="div220"><div id="div221" class="col-lg-6 text-14Regular mt-3"><label id="text129" class="main-header-16Medium">กำหนดการรายงานผล</label><div class="d-flex" style="
+" id="div222"><div id="div223" class="radio mr-2"><label class="radio-wrapper mb-0" id="text130"><input class="radio-status" type="radio" id="report1" name="status-radio" disabled="" value="Active"></input><span class="select-status-btn" id="text131"><label class="mb-0" id="text132">คำนวนจากการรายงานผล</label></span></label></div><div id="div224" class="radio mr-2"><label id="text133" class="radio-wrapper mb-0"><input type="radio" name="status-radio" id="report2" disabled="" class="radio-status" value="Inactive"></input><span id="text134" class="select-status-btn"><label class="mb-0" id="text135">คำนวนจากตัวชี้วัดย่อย</label></span></label></div><div id="div225" class="radio"><label id="text136" class="radio-wrapper mb-0"><input disabled="" class="radio-status" type="radio" name="status-radio" id="report3" value="Inactive"></input><span class="select-status-btn" id="text141"><label id="text142" class="mb-0">ไม่รายงานผล</label></span></label></div></div></div><div class="col-lg-6 text-14Regular mt-3" id="div226"><label id="text143" class="main-header-16Medium">รูปแบบการรายงานผล</label><div style="
+" class="d-flex" id="div227"><div class="radio mr-2" id="div228"><label id="text144" class="radio-wrapper mb-0"><input name="set-radioType" type="radio" class="radio-status" id="reportType1" disabled="" value="1"></input><span id="text145" class="select-status-btn"><label id="text146" class="mb-0">รูปแบบที่ 1</label></span></label></div><div id="div229" class="radio mr-2"><label id="text147" class="radio-wrapper mb-0"><input class="radio-status" type="radio" value="2" name="set-radioType" id="reportType2" disabled=""></input><span class="select-status-btn" id="text134abc"><label id="text149" class="mb-0">รูปแบบที่ 2</label></span></label></div><div class="radio" id="div230"><label id="text150" class="radio-wrapper mb-0"><input disabled="" class="radio-status" name="set-radioType" type="radio" id="reportType3" value="3"></input><span class="select-status-btn" id="text151"><label class="mb-0" id="text152">รูปแบบที่ 3</label></span></label></div></div></div></div><div id="div97" class="mt-30"><div class="div-head" id="div134"><label class="header-15Medium" id="text39">เป้าหมายประจำปี</label></div><div id="div135" class="mt-20"><div id="div146" class="row"><div class="col-xl-4 col-lg-4 col-md-6" id="div136"><div id="div137"><label id="text41" class="text-14Regular">หน่วยวัด</label><select id="selecttypes" class="form-control text-14Regular" disabled=""><option label="{{t.DISPLAY_NAME}}" value="{{t.CHOICE_NO}}" ng-repeat="t in MasterTypes" id="option3">{{t.DISPLAY_NAME}}</option></select></div></div><div id="div140" class="col-xl-4 col-lg-4 col-md-6 mt--15"><div id="div141"><label id="text43" class="text-14Regular">การคำนวณระดับคะแนน</label><select disabled="" class="form-control text-14Regular" id="selectCalType"><option id="option4" value="{{t.CHOICE_NO}}" ng-repeat="t in MasterCalTypes" label="{{t.DISPLAY_NAME}}">{{t.DISPLAY_NAME}}</option></select></div></div><div class="col-xl-4 col-lg-4 col-md-6 mt--15" id="div142"><div id="div143"><label class="text-14Regular" id="text44">Interval</label><select id="selectInterval" class="form-control text-14Regular" disabled=""><option id="option9" value="{{t.CHOICE_NO}}" label="{{t.DISPLAY_NAME}}" ng-repeat="t in MasterInterval">{{t.DISPLAY_NAME}}</option></select></div></div><div id="div138" class="col-xl-4 col-lg-4 col-md-6 mt-15"><div id="div139"><label id="text42" class="text-14Regular">(+ ค่ามากดี, - ค่าน้อยดี)</label><input id="inputRange" name="input" placeholder="0" type="text" disabled="" class="form-control text-14Regular text-right"></input></div></div></div></div></div><div class="mt-30" id="div133"><div id="div24"><div class="col-md-6 d-flex" id="div231"><label class="text-14Regular w-50" id="text153">ระดับ 1</label><input name="input" id="lv1start" placeholder="0.00" maxlength="200" class="text-14Regular text-right form-control" disabled="" data-type="currency"></input><label class="ml-2 mr-2" id="text154">-</label><input maxlength="200" id="lv1end" data-type="currency" placeholder="0.00" disabled="" class="text-14Regular text-right form-control endval" name="input"></input></div></div><div id="div149"><div pg-connect-action="95f088b4-501a-4440-851d-a0e828ded6be" id="summer_noteLV1" class="mt-15"></div></div></div><div id="div154" class="mt-30"><div id="div155"><div id="div231" class="col-md-6 d-flex"><label id="text153" class="text-14Regular w-50">ระดับ 2</label><input placeholder="0.00" id="lv2start" name="input" data-type="currency" class="text-14Regular text-right form-control" disabled="" maxlength="200"></input><label class="ml-2 mr-2" id="text154">-</label><input placeholder="0.00" disabled="" class="text-14Regular text-right form-control endval" data-type="currency" name="input" id="lv2end" maxlength="200"></input></div></div><div id="div159"><div pg-connect-action="c9597a52-eefc-4da3-9421-172b82ba5d9c" id="summer_noteLV2" class="mt-15"></div></div></div><div id="div161" class="mt-30"><div id="div162"><div class="col-md-6 d-flex" id="div231"><label id="text153" class="text-14Regular w-50">ระดับ 3</label><input name="input" maxlength="200" class="text-14Regular text-right form-control" id="lv3start" placeholder="0.00" disabled="" data-type="currency"></input><label class="ml-2 mr-2" id="text154">-</label><input name="input" disabled="" id="lv3end" maxlength="200" placeholder="0.00" data-type="currency" class="text-14Regular text-right form-control endval"></input></div></div><div id="div166"><div pg-connect-action="7ac77d70-461c-4b56-9b4f-6c8bb9da6900" class="mt-15" id="summer_noteLV3"></div></div></div><div class="mt-30" id="div168"><div id="div169"><div id="div231" class="col-md-6 d-flex"><label class="text-14Regular w-50" id="text153">ระดับ 4</label><input placeholder="0.00" disabled="" maxlength="200" class="text-14Regular text-right form-control" id="lv4start" data-type="currency" name="input"></input><label class="ml-2 mr-2" id="text154">-</label><input placeholder="0.00" name="input" data-type="currency" disabled="" id="lv4end" maxlength="200" class="text-14Regular text-right form-control endval"></input></div></div><div id="div173"><div pg-connect-action="667c39dc-c87d-44ef-989f-0baec6a9c1f0" class="mt-15" id="summer_noteLV4"></div></div></div><div class="mt-30" id="div175"><div id="div176"><div class="col-md-6 d-flex" id="div231"><label id="text153" class="text-14Regular w-50">ระดับ 5</label><input id="lv5start" placeholder="0.00" maxlength="200" data-type="currency" name="input" disabled="" class="text-14Regular text-right form-control"></input><label class="ml-2 mr-2" id="text154">-</label><input id="lv5end" disabled="" maxlength="200" placeholder="0.00" class="text-14Regular text-right form-control endval" name="input" data-type="currency"></input></div></div><div id="div180"><div pg-connect-action="e2362f7b-7bd1-44c6-bc17-e4848cc25c28" class="mt-15" id="summer_noteLV5"></div></div></div><div class="mt-30" id="div182"><div id="div183"><div id="div184" class="row"><div id="div185" class="col-xl-3 col-lg-3 col-md-6"><div id="div186" class="div-level"><label id="text52" class="text-14Regular text-nowrap">คำจำกัดความหรือสูตรการคำนวณ</label></div></div></div></div><div id="div187"><div pg-connect-action="83cabe3a-6bb6-40e2-aba5-90a93fff4091" id="summer_noteSolution" class="mt-15"></div></div></div><div id="div189" class="mt-30"><div id="div190"><div class="row" id="div191"><div class="col-xl-3 col-lg-3 col-md-6" id="div192"><div class="div-level" id="div193"><label class="text-14Regular text-nowrap" id="text54">หน่วยงานที่รับผิดชอบ</label></div></div></div></div><div id="div194"><div class="mt-15 table-responsive" id="div195"><table id="table4" class="table table-data"><thead id="thead4" class="main-header-16Medium"><tr id="tr21"><th id="th29"></th><th id="th28">หน่วยงาน</th><th id="th30">ตำแหน่ง</th><th id="th31">ผู้รับผิดชอบ</th></tr></thead><tbody id="tbody4"><tr class="text-14Regular" id="tr22"><td class="text-center header-14Medium" id="td175">1</td><td class="text-center header-14Medium" id="td176"><select id="select7" disabled="" class="form-control text-14Regular"><option value="" label="{{unitKpi.UNIT_DESC}}" id="option3">{{unitKpi.UNIT_DESC}}</option></select></td><td class="text-center header-14Medium" id="td179"><select disabled="" class="form-control text-14Regular" id="select8"><option id="option4" value="" label="{{unitKpi.POSITION_DESC}}">{{unitKpi.POSITION_DESC}}</option></select></td><td class="text-center header-14Medium" id="td180"><select id="select9" class="form-control text-14Regular" disabled=""><option label="{{unitKpi.EMPLOYEE_NAME}}" id="option5" value="">{{unitKpi.EMPLOYEE_NAME}}</option></select></td></tr></tbody></table></div></div></div><div id="div147"><div id="div196" class="mt-30"><div id="div197"><div class="row" id="div198"><div class="col-xl-3 col-lg-3 col-md-6" id="div199"><div class="div-level" id="div200"><label class="text-14Regular text-nowrap" id="text55">หมายเหตุ</label></div></div></div></div><div id="div201"><div pg-connect-action="eec0e221-6c41-4514-bb3f-f17f0846b43c" id="summer_noteRemark" class="mt-15"></div></div></div></div></div></div></div><div class="container" id="div25"></div><div class="slide-sho" id="slide-input-object"><div pg-connect-action="665f4a01-7b2b-412a-b9a5-7ebc23503007" class="cursor-pointer title-frame top-navbar d-flex" id="div33" onclick="openSlideInputShow()"><div class="mr-3 d-flex align-items-center cursor-pointer" id="div34"><svg height="15" viewbox="0 0 11.728 21.773" xmlns="http://www.w3.org/2000/svg" id="svg15"><g transform="translate(0)" id="g22"><g id="g23" transform="translate(0 0)" data-name="Group 694"><path d="M104.32,10.892l9.461-9.462A.838.838,0,0,0,112.6.246L102.543,10.3a.838.838,0,0,0,0,1.185L112.6,21.538a.838.838,0,0,0,1.185-1.185Z" transform="translate(-102.298 0)" id="path9" fill="#2b2b2b" data-name="Path 518"></path></g></g></svg></div><label class="main-header-16Medium mb-0 cursor-pointer" id="text13">วัตถุประสงค์จัดตั้ง/วิสัยทัศน์/พันธกิจ/ข้อสังเกตที่เกี่ยวข้อง/เป้าหมายของผลการดำเนินงาน</label></div><div id="div42" class="input-frame"><div id="div43" class="input-object mt-3"><label class="header-15Medium" id="text16">วัตถุประสงค์จัดตั้ง</label><div id="PA001SLIST_snehOjectiveDiv"><div id="PA001SLIST_snehOjective"></div></div></div><div class="input-object mt-3" id="div52"><label class="header-15Medium" id="text18">วิสัยทัศน์</label><div id="PA001SLIST_snvisionDiv"><div id="PA001SLIST_snvision"></div></div></div><div class="input-object mt-3" id="div59"><label id="text19" class="header-15Medium">พันธกิจ</label><div id="PA001SLIST_SNmissionDiv"><div id="PA001SLIST_SNmission" pg-connect-action="833c4ebd-8f94-4b09-b778-80d39a3b8908"></div></div></div><div id="div68" class="input-object mt-3"><label class="header-15Medium" id="text22">ข้อสังเกตที่เกี่ยวข้อง</label><div id="PA001SLIST_SNremarkDiv"><div pg-connect-action="d3f76ed9-8610-46f3-93be-2b791f33850e" id="PA001SLIST_SNremark"></div></div></div><div id="div115" class="input-object mt-3 div-09082a3e91-responsive"><label id="text23" class="header-15Medium">เป้าหมายของผลการดำเนินงาน</label><div id="PA001SLIST_SNpmGOALSDiv"><div id="PA001SLIST_SNpmGOALS"></div></div></div><div id="div174" class="text-right text-btn-14Regular mt-4 mb-4 div-ef57e6188c-responsive"><button onclick="confirmSlideInputShow()" style="
+    margin-bottom: 40px;
+    display: none;
+" class="btn btn-save ml-2" id="button2">ตกลง</button></div></div></div><div id="slide-consider" class="add-slid"><div id="div203"><div id="div18" class="header-slide pointer"><div pg-connect-action="bb7dffb9-1e5e-4b7a-ac67-a0348308c7e1" class="div-back" id="div98"><div id="div27"><svg class="icon-back" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 20 20" id="svg2" height="20px" width="20px"><path fill-rule="evenodd" id="path2" d="M7.22165154,9.89744874 C9.52208535,7.58981934 11.7700755,5.33826192 13.9656219,3.14277649 C14.1209717,2.97988892 14.2765198,2.59362793 13.9656219,2.24739075 C13.6547241,1.90115356 13.1625366,1.93119812 12.9394989,2.16644287 C10.6628164,4.4490153 8.2816569,6.83439128 5.79602051,9.3225708 C5.5986735,9.48506673 5.5,9.67669271 5.5,9.89744874 C5.5,10.1182048 5.5986735,10.315327 5.79602051,10.4888153 C8.60631704,13.2334646 11.1006865,15.6689637 13.2791289,17.7953128 C13.4962463,18 13.9656219,18.1251984 14.3231659,17.7660828 C14.6807098,17.4069672 14.5432434,17.0530853 14.3809204,16.8845825 C12.3062744,14.866628 9.91985146,12.5375834 7.22165154,9.89744874 Z" fill="#555"></path></svg></div><label class="mb-0 ml-1 main-header-16Medium" id="text46">ประเด็นพิจารณา</label></div></div><div id="div205" class="div-body"><div id="div206"><div id="div26" class="row"><div id="div210" class="col-xl-6 col-lg-6 col-md-6"><div id="div211"><label class="text-14Regular" id="text16">ชื่อประเด็นพิจารณา</label><input disabled="" placeholder="4.1.3.1 สารสนเทศและการสื่อสาร" class="form-control text-14Regular" name="inputIssuesName" type="text" id="inputIssuesName"></input></div></div><div class="col-xl-6 col-lg-6 col-md-6 mt--15" id="div212"><div id="div213"><label class="text-14Regular" id="text57">ชื่อประเด็นพิจารณาหลัก</label><input name="input" placeholder="4.1.3 การระบุความเสี่ยงระดับองค์กร" value="{{Pname}}" id="input19" class="form-control text-14Regular" type="text" disabled=""></input></div></div></div></div><div class="mt-30" id="div103"><div id="div17" class="row"><div class="col-xl-9 col-lg-9 col-md-9" id="div106"><div id="div22"><label id="text18" class="header-15Medium">ผลการดำเนินงานที่ผ่านมา</label></div><div id="div107"><div class="row" id="div111"><div class="col-xl-4 col-lg-4 col-md-4" id="div108"><div id="div112"><label id="text23" class="text-14Regular">{{performancePlanDetail.YEARLY - 3}}</label><input id="PAST_OPERATIONS_1is" type="text" placeholder="" name="input" class="form-control text-right text-14Regular" disabled=""></input></div></div><div class="col-xl-4 col-lg-4 col-md-4 mt--15" id="div115"><div id="div116"><label id="text24" class="text-14Regular">{{performancePlanDetail.YEARLY - 2}}</label><input id="PAST_OPERATIONS_2is" placeholder="" name="input" class="form-control text-right text-14Regular" type="text" disabled=""></input></div></div><div id="div117" class="col-xl-4 col-lg-4 col-md-4 mt--15"><div id="div118"><label class="text-14Regular" id="text26">{{performancePlanDetail.YEARLY- 1}}</label><input name="input" class="form-control text-right text-14Regular" placeholder="" type="text" disabled="" id="PAST_OPERATIONS_3is"></input></div></div></div></div></div><div class="col-xl-2 col-lg-3 col-md-3 mt--15" id="div105"><div id="div23"><label id="text27" class="header-15Medium">ค่าเป้าหมาย</label><div id="div119"><label class="text-14Regular" id="text28">{{performancePlanDetail.YEARLY}}</label><input disabled="" type="text" placeholder="" name="input" id="inputGoalValueis" class="form-control text-right text-14Regular"></input></div></div></div><div class="col-md-3 col-lg-3 col-xl-3 mt-30" id="div120"><div id="div121"><div id="div122"><label id="text30" class="text-14Regular">น้ำหนัก (ร้อยละ)</label><input name="input" disabled="" type="text" placeholder="" class="form-control text-right text-14Regular" id="inputMassPercentis"></input></div></div></div></div></div><div id="div28" class="row"><div class="col-lg-6 text-14Regular mt-3" id="div34"><label id="text12" class="main-header-16Medium">กำหนดการรายงานผล</label><div class="d-flex" id="div39" style="
+"><div id="div40" class="radio mr-2"><label class="radio-wrapper mb-0" id="text13"><input class="radio-status" name="status-radio" disabled="" type="radio" value="Active" id="reportis1"></input><span id="text14" class="select-status-btn"><label id="text15" class="mb-0">คำนวนจากการรายงานผล</label></span></label></div><div class="radio mr-2" id="div47"><label id="text17" class="radio-wrapper mb-0"><input value="Inactive" disabled="" id="reportis2" type="radio" class="radio-status" name="status-radio"></input><span id="text21" class="select-status-btn"><label class="mb-0" id="text22">คำนวนจากตัวชี้วัดย่อย</label></span></label></div><div class="radio" id="div48"><label id="text29" class="radio-wrapper mb-0"><input name="status-radio" id="reportis3" class="radio-status" value="Inactive" type="radio" disabled=""></input><span class="select-status-btn" id="text32"><label id="text40" class="mb-0">ไม่รายงานผล</label></span></label></div></div></div><div id="div56" class="col-lg-6 text-14Regular mt-3"><label class="main-header-16Medium" id="text45">รูปแบบการรายงานผล</label><div style="
+" class="d-flex" id="div57"><div id="div58" class="radio mr-2"><label class="radio-wrapper mb-0" id="text48"><input class="radio-status" type="radio" disabled="" name="set-radioType" id="reportTypeis1" value="1"></input><span class="select-status-btn" id="text49"><label class="mb-0" id="text50">รูปแบบที่ 1</label></span></label></div><div class="radio mr-2" id="div59"><label id="text51" class="radio-wrapper mb-0"><input value="2" type="radio" id="reportTypeis2" name="set-radioType" disabled="" class="radio-status"></input><span id="text56" class="select-status-btn"><label class="mb-0" id="text63">รูปแบบที่ 2</label></span></label></div><div id="div60" class="radio"><label class="radio-wrapper mb-0" id="text64"><input class="radio-status" value="3" disabled="" name="set-radioType" id="reportTypeis3" type="radio"></input><span class="select-status-btn" id="text65"><label id="text66" class="mb-0">รูปแบบที่ 3</label></span></label></div></div></div></div><div class="mt-30" id="div97"><div class="div-head" id="div134"><label id="text39" class="header-15Medium">เป้าหมายประจำปี</label></div><div id="div135" class="mt-20"><div class="row" id="div146"><div id="div136" class="col-xl-4 col-lg-4 col-md-6"><div id="div137"><label class="text-14Regular" id="text41">หน่วยวัด</label><select class="form-control text-14Regular" id="selecttypesis" disabled=""><option label="{{t.DISPLAY_NAME}}" id="option3" ng-repeat="t in MasterTypes" value="{{t.CHOICE_NO}}">{{t.DISPLAY_NAME}}</option></select></div></div><div id="div140" class="col-xl-4 col-lg-4 col-md-6 mt--15"><div id="div141"><label class="text-14Regular" id="text43">การคำนวณระดับคะแนน</label><select disabled="" id="selectCalTypeis" class="form-control text-14Regular"><option value="{{t.CHOICE_NO}}" label="{{t.DISPLAY_NAME}}" ng-repeat="t in MasterCalTypes" id="option4">{{t.DISPLAY_NAME}}</option></select></div></div><div id="div142" class="col-xl-4 col-lg-4 col-md-6 mt--15"><div id="div143"><label class="text-14Regular" id="text44">Interval</label><select id="selectIntervalis" disabled="" class="form-control text-14Regular"><option ng-repeat="t in MasterCalTypes" label="{{t.DISPLAY_NAME}}" value="{{t.CHOICE_NO}}" id="option4">{{t.DISPLAY_NAME}}</option></select></div></div><div class="col-xl-4 col-lg-4 col-md-6 mt-15" id="div138"><div id="div139"><label id="text42" class="text-14Regular">(+ ค่ามากดี, - ค่าน้อยดี)</label><input placeholder="0" name="input" type="text" id="inputRangeis" class="form-control text-14Regular text-right" disabled=""></input></div></div></div></div></div><div id="div208"><div id="div214" class="mt-30"><div id="div62"><div id="div63" class="col-md-6 d-flex"><label id="text69" class="text-14Regular w-50">ระดับ 1</label><input maxlength="200" data-type="currency" placeholder="0.00" id="lv1startis" disabled="" name="input" class="text-14Regular text-right form-control"></input><label class="ml-2 mr-2" id="text70">-</label><input name="input" maxlength="200" class="text-14Regular text-right form-control endval" data-type="currency" disabled="" id="lv1endis" placeholder="0.00"></input></div></div><div pg-connect-action="ed913acf-4eaf-44a1-b76f-3ffae9cecaa3" id="summer_noteCSLV1" class="mt-15"></div></div><div id="div216" class="mt-30"><div id="div62"><div id="div63" class="col-md-6 d-flex"><label class="text-14Regular w-50" id="text69">ระดับ 2</label><input placeholder="0.00" id="lv2startis" disabled="" name="input" maxlength="200" data-type="currency" class="text-14Regular text-right form-control"></input><label id="text70" class="ml-2 mr-2">-</label><input id="lv2endis" class="text-14Regular text-right form-control endval" name="input" placeholder="0.00" disabled="" maxlength="200" data-type="currency"></input></div></div><div pg-connect-action="3c5df097-1642-4660-a500-213cfbe72f19" id="summer_noteCSLV2" class="mt-15"></div></div><div class="mt-30" id="div222"><div id="div62"><div id="div63" class="col-md-6 d-flex"><label id="text69" class="text-14Regular w-50">ระดับ 3</label><input name="input" maxlength="200" placeholder="0.00" disabled="" id="lv3startis" class="text-14Regular text-right form-control" data-type="currency"></input><label class="ml-2 mr-2" id="text70">-</label><input disabled="" class="text-14Regular text-right form-control endval" data-type="currency" name="input" id="lv3endis" maxlength="200" placeholder="0.00"></input></div></div><div pg-connect-action="a32e2d85-34ff-4456-a407-9b307ce015b1" class="mt-15" id="summer_noteCSLV3"></div></div><div id="div228" class="mt-30"><div id="div62"><div class="col-md-6 d-flex" id="div63"><label id="text69" class="text-14Regular w-50">ระดับ 4</label><input class="text-14Regular text-right form-control" name="input" placeholder="0.00" disabled="" id="lv4startis" maxlength="200" data-type="currency"></input><label id="text70" class="ml-2 mr-2">-</label><input maxlength="200" name="input" class="text-14Regular text-right form-control endval" data-type="currency" placeholder="0.00" id="lv4endis" disabled=""></input></div></div><div pg-connect-action="181ed1b1-8966-4231-9fc0-4e15a9d06673" class="mt-15" id="summer_noteCSLV4"></div></div><div id="div234" class="mt-30"><div id="div62"><div id="div63" class="col-md-6 d-flex"><label class="text-14Regular w-50" id="text69">ระดับ 5</label><input placeholder="0.00" maxlength="200" name="input" class="text-14Regular text-right form-control" data-type="currency" disabled="" id="lv5startis"></input><label id="text70" class="ml-2 mr-2">-</label><input data-type="currency" id="lv5endis" name="input" placeholder="0.00" class="text-14Regular text-right form-control endval" maxlength="200" disabled=""></input></div></div><div pg-connect-action="b1adc0f2-c73a-42db-bc5c-a687658492e0" id="summer_noteCSLV5" class="mt-15"></div></div><div class="mt-30" id="div241"><div id="div242"><div class="row" id="div243"><div class="col-xl-3 col-lg-3 col-md-6" id="div244"><div class="div-level" id="div245"><label class="text-14Regular text-nowrap" id="text62">คำจำกัดความหรือสูตรการคำนวณ</label></div></div></div></div><div pg-connect-action="eaa061dc-7ad9-4350-aa43-e74a428ad251" class="mt-15" id="summer_noteCSSolution"></div></div></div><div id="div189" class="mt-30"><div id="div190"><div id="div191" class="row"><div id="div192" class="col-xl-3 col-lg-3 col-md-6"><div class="div-level" id="div193"><label id="text54" class="text-14Regular text-nowrap">หน่วยงานที่รับผิดชอบ</label></div></div></div></div><div id="div194"><div id="div195" class="mt-15 table-responsive"><table id="table4" class="table table-data"><thead id="thead4" class="main-header-16Medium"><tr id="tr21"><th id="th29"></th><th id="th28">หน่วยงาน</th><th id="th30">ตำแหน่ง</th><th id="th31">ผู้รับผิดชอบ</th></tr></thead><tbody id="tbody4"><tr id="tr22" class="text-14Regular"><td id="td175" class="text-center header-14Medium">1</td><td class="text-center header-14Medium" id="td176"><select disabled="" class="form-control text-14Regular" id="select7"><option label="{{unitKpi.UNIT_DESC}}" id="option3" value="">{{unitKpi.UNIT_DESC}}</option></select></td><td id="td179" class="text-center header-14Medium"><select class="form-control text-14Regular" disabled="" id="select8"><option label="{{unitKpi.POSITION_DESC}}" id="option4" value="">{{unitKpi.POSITION_DESC}}</option></select></td><td id="td180" class="text-center header-14Medium"><select id="select9" class="form-control text-14Regular" disabled=""><option value="" id="option5" label="{{unitKpi.EMPLOYEE_NAME}}">{{unitKpi.EMPLOYEE_NAME}}</option></select></td></tr></tbody></table></div></div></div><div class="mt-30" id="div240"><div id="div200" class="div-level"><label class="text-14Regular text-nowrap" id="text55">หมายเหตุ</label></div><div pg-connect-action="b29e2187-9dff-4991-b1ef-60366683b6e2" class="mt-15" id="summer_noteCSRemark"></div></div></div></div></div></div><div data-keyboard="false" tabindex="-1" data-backdrop="static" role="dialog" style="display: none;" class="modal fade modal-confirm" id="MD_Appove" name="ยืนยันการอนุมัติ"><div class="modal-dialog modal-dialog-centered" role="document" id="div75"><div class="modal-content" id="div68"><div pg-hidden-onload="true" id="div66"><button type="button" id="button8" data-dismiss="modal" class="close">×</button></div><div id="div69" class="modal-body"><div id="div70" class="text-center pb-20 pt-20"><div id="div71"><svg height="60.75" width="60.75" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 60.75 60.75" id="svg3"><g id="Group_33974" transform="translate(-175.625 -36.875)" data-name="Group 33974"><path id="Path_56157" fill-rule="evenodd" data-name="Path 56157" d="M30.375,0A30.375,30.375,0,1,0,60.75,30.375,30.4,30.4,0,0,0,30.375,0Z" transform="translate(175.625 36.875)" fill="#ffc955"></path><rect width="7" data-name="Rectangle 27133" rx="3.5" fill="#fff" id="Rectangle_27133" height="28" transform="translate(202.5 49)"></rect><circle cx="3.75" id="Ellipse_2341" cy="3.75" fill="#fff" data-name="Ellipse 2341" r="3.75" transform="translate(202.25 80)"></circle></g></svg></div><div id="div72" class="pt-15"><label class="text-modal-19Medium mb-1" id="text25">ยืนยันการอนุมัติ</label></div><div class="pt-15" id="div74"><label id="text53" class="text-modal-15Regular m-0">คุณต้องการอนุมัติข้อมูลหรือไม่</label></div><div id="div73" class="pt-20"><button pg-connect-action="b2dc143c-958e-4526-b98c-fe6dd7c357bf" class="btn text-btn-14Regular btn-cancel" id="button10" data-dismiss="modal">ยกเลิก</button><button pg-connect-action="149ab5fc-57a7-4bfd-a174-5cecfdeb7eba" data-dismiss="modal" id="button11" data-toggle="modal" data-target="#MD_171E" class="btn btn-save text-btn-14Regular ml-15">ยืนยัน</button></div></div></div></div></div></div><div tabindex="-1" id="MD_SSAppove" name="อนุมัติสำเร็จ" style="display: none;" data-backdrop="static" role="dialog" class="modal fade modal-success" data-keyboard="false"><div role="document" id="div4" class="modal-dialog modal-dialog-centered"><div id="div5" class="modal-content"><div id="div6" pg-hidden-onload="true"><button pg-connect-action="0ee35a5a-3853-45c4-a418-2eab805b568d" data-dismiss="modal" id="button2" type="button" class="close">×</button></div><div id="div7" class="modal-body"><div id="div76" class="pt-20 pb-20 text-center"><div id="div77"><svg id="correct" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 60.75 60.75" height="60.75" width="60.75"><path data-name="Path 56157" fill="#4bae4f" id="Path_56157" fill-rule="evenodd" d="M30.375,0A30.375,30.375,0,1,0,60.75,30.375,30.4,30.4,0,0,0,30.375,0Z"></path><path fill="#fff" data-name="Path 56158" transform="translate(-112.416 -145.4)" d="M157.48,165.536a1.9,1.9,0,0,1,0,2.682l-17.8,17.8a1.891,1.891,0,0,1-2.682,0l-8.9-8.9a1.9,1.9,0,1,1,2.682-2.682l7.558,7.558L154.8,165.536A1.884,1.884,0,0,1,157.48,165.536Z" fill-rule="evenodd" id="Path_56158"></path></svg></div><div id="div78" class="pt-15"><label class="text-modal-19Medium mb-1" id="text25">อนุมัติสำเร็จ</label></div><div class="pt-15" id="div80"><label id="text53" class="text-modal-15Regular m-0">ทำการบันทึกข้อมูลลงระบบสำเร็จ</label></div><div class="pt-20" id="div79"><button pg-connect-action="fb6c078b-916d-46e7-8f74-aa571fe91a52" id="button18" data-dismiss="modal" class="btn btn-save text-btn-14Regular">ตกลง</button></div></div></div></div></div></div><div data-backdrop="static" id="MD_REJECT" class="modal fade modal-confirm" style="display: none;" role="dialog" data-keyboard="false" name="ส่งกลับแก้ไข" tabindex="-1"><div id="div9" role="document" class="modal-dialog modal-dialog-centered"><div class="modal-content" id="div13"><div pg-hidden-onload="true" id="div14"><button data-dismiss="modal" class="close" type="button" id="button12">×</button></div><div id="div16" class="modal-body"><div class="text-center pt-20 pb-20" id="div81"><div id="div82"><svg width="60.75" xmlns="http://www.w3.org/2000/svg" id="svg4" viewbox="0 0 60.75 60.75" height="60.75"><g id="Group_33974" data-name="Group 33974" transform="translate(-175.625 -36.875)"><path data-name="Path 56157" fill-rule="evenodd" id="Path_56157" d="M30.375,0A30.375,30.375,0,1,0,60.75,30.375,30.4,30.4,0,0,0,30.375,0Z" transform="translate(175.625 36.875)" fill="#ffc955"></path><rect height="28" id="Rectangle_27133" fill="#fff" data-name="Rectangle 27133" rx="3.5" width="7" transform="translate(202.5 49)"></rect><circle cy="3.75" cx="3.75" fill="#fff" data-name="Ellipse 2341" transform="translate(202.25 80)" id="Ellipse_2341" r="3.75"></circle></g></svg></div><div id="div83" class="pt-15"><label class="text-modal-19Medium mb-1" id="text25">ยืนยันการส่งกลับแก้ไข</label></div><div id="div84"><label class="text-modal-15Regular m-0" id="text53">คุณต้องการส่งกลับแก้ไขใช่หรือไม่?<br id="br5"/></label></div><div class="pt-20" id="div86"><button data-dismiss="modal" class="btn text-btn-14Regular btn-cancel" id="button19">ยกเลิก</button><button pg-connect-action="8efa3eb0-df18-4848-837c-1ac20e2ff653" data-dismiss="modal" data-target="#MD_4EBF" data-toggle="modal" class="btn text-btn-14Regular btn-save ml-15" id="button20">ยืนยัน</button></div></div></div></div></div></div><div role="dialog" class="modal fade modal-success" style="display: none;" id="MD_4EBF" data-keyboard="false" data-backdrop="static" tabindex="-1" name="ส่งกลับสำเร็จ"><div id="div19" class="modal-dialog modal-dialog-centered" role="document"><div class="modal-content" id="div20"><div pg-hidden-onload="true" id="div65"><button id="button7" class="close" data-dismiss="modal" type="button">×</button></div><div class="modal-body" id="div21"><div id="div87" class="pt-20 text-center pb-20"><div id="div88"><svg id="correct" height="60.75" xmlns="http://www.w3.org/2000/svg" width="60.75" viewbox="0 0 60.75 60.75"><path id="Path_56157" fill-rule="evenodd" d="M30.375,0A30.375,30.375,0,1,0,60.75,30.375,30.4,30.4,0,0,0,30.375,0Z" fill="#4bae4f" data-name="Path 56157"></path><path id="Path_56158" fill="#fff" d="M157.48,165.536a1.9,1.9,0,0,1,0,2.682l-17.8,17.8a1.891,1.891,0,0,1-2.682,0l-8.9-8.9a1.9,1.9,0,1,1,2.682-2.682l7.558,7.558L154.8,165.536A1.884,1.884,0,0,1,157.48,165.536Z" fill-rule="evenodd" transform="translate(-112.416 -145.4)" data-name="Path 56158"></path></svg></div><div id="div89" class="pt-15"><label id="text25" class="text-modal-19Medium mb-1">ส่งกลับแก้ไข</label></div><div id="div90" class="pt-15"><label class="text-modal-15Regular m-0" id="text53">การส่งกลับแก้ไขเรียบร้อยแล้ว</label></div><div class="pt-20" id="div91"><button pg-connect-action="69822f49-7b27-455f-a365-865dc9bc613c" id="button21" data-dismiss="modal" class="btn text-btn-14Regular btn-save">ตกลง</button></div></div></div></div></div></div><!-- modal waning --><div data-keyboard="false" id="MD_Warning_PA001_2_S_PA" class="modal modal-alern fade" name="warning" tabindex="-1" data-backdrop="static" style="padding-right: 8px; display: none;"><div class="modal-dialog modal-dialog-centered" style="min-width: 450px !important; max-width: 450px !important;" id="div79"><div class="modal-content" style="width: 100%;" id="div78"><div class="modal-header" style="display: none;" id="div77"><h5 class="modal-title" id="title3">Modal title</h5><button data-dismiss="modal" type="button" id="button4" class="close" aria-label="Close"><span id="text24" aria-hidden="true">×</span></button></div><div class="modal-body text-center mt-2" id="div81"><div class="mb-3" id="div82"><svg height="60.75" xmlns="http://www.w3.org/2000/svg" width="60.75" viewbox="0 0 60.75 60.75" id="svg8"><g id="Group_33964" transform="translate(-175.625 -36.875)" data-name="Group 33964"><path fill-rule="evenodd" transform="translate(175.625 36.875)" fill="#ffc955" data-name="Path 56157" id="Path_56157" d="M30.375,0A30.375,30.375,0,1,0,60.75,30.375,30.4,30.4,0,0,0,30.375,0Z"></path><rect transform="translate(202.5 49)" data-name="Rectangle 27133" rx="3.5" id="Rectangle_27133" height="28" width="7" fill="#fff"></rect><circle fill="#fff" transform="translate(202.25 80)" id="Ellipse_2341" data-name="Ellipse 2341" cx="3.75" cy="3.75" r="3.75"></circle></g></svg></div><div id="div83"><label id="errText" class="text-modal-19Medium mb-1">กรุณาเลือกตัวชี้วัดการดำเนินการหมุนเวียน</label></div></div><div id="div80" class="modal-footer border-0 justify-content-center mb-2"><button type="button" class="btn btn-save text-btn-14Regular" data-dismiss="modal" id="button7">ตกลง</button></div></div></div></div><!-- modal successfully --><div data-keyboard="false" class="modal modal-alern fade" name="success" id="MD_successfully_PA001_2_S_PA" style="padding-right: 8px; display: none;" data-backdrop="static" tabindex="-1"><div style="
+    min-width: 450px !important;
+    max-width: 450px !important;
+" class="modal-dialog modal-dialog-centered" id="div53"><div class="modal-content" style="
+    width: 100%;
+" id="div54"><div id="div56" style="
+    display: none;
+" class="modal-header"><h5 class="modal-title" id="title4">Modal title</h5><button aria-label="Close" id="button16" data-dismiss="modal" type="button" class="close"><span id="text20" aria-hidden="true">×</span></button></div><div id="div57" class="modal-body text-center mt-2"><div class="mb-3" id="div59"><svg id="correct" xmlns="http://www.w3.org/2000/svg" width="60.75" height="60.75" viewbox="0 0 60.75 60.75"><path d="M30.375,0A30.375,30.375,0,1,0,60.75,30.375,30.4,30.4,0,0,0,30.375,0Z" data-name="Path 56157" id="Path_56157" fill-rule="evenodd" fill="#4bae4f"></path><path transform="translate(-112.416 -145.4)" d="M157.48,165.536a1.9,1.9,0,0,1,0,2.682l-17.8,17.8a1.891,1.891,0,0,1-2.682,0l-8.9-8.9a1.9,1.9,0,1,1,2.682-2.682l7.558,7.558L154.8,165.536A1.884,1.884,0,0,1,157.48,165.536Z" fill-rule="evenodd" data-name="Path 56158" id="Path_56158" fill="#fff"></path></svg></div><div id="div60"><label class="text-modal-19Medium mb-1" id="label_suc">อนุมัติสำเร็จแล้ว</label></div></div><div id="div96" class="modal-footer border-0 justify-content-center mb-2"><button class="btn btn-save text-btn-14Regular" id="button17" type="button" data-dismiss="modal">ตกลง</button></div></div></div></div><div name="อนุมัติสำเร็จในสไลด์" class="modal modal-alern fade" data-backdrop="static" style="padding-right: 8px; display: none;" id="md_suc_pa12s_in_slide" data-keyboard="false" tabindex="-1"><div id="div114" style="
+    min-width: 450px !important;
+    max-width: 450px !important;
+" class="modal-dialog modal-dialog-centered"><div style="
+    width: 100%;
+" class="modal-content" id="div124"><div class="modal-header" style="
+    display: none;
+" id="div125"><h5 class="modal-title" id="title6">Modal title</h5><button aria-label="Close" type="button" id="button22" data-dismiss="modal" class="close"><span aria-hidden="true" id="text36">×</span></button></div><div id="div126" class="modal-body text-center mt-2"><div id="div127" class="mb-3"><svg width="60.75" xmlns="http://www.w3.org/2000/svg" id="svg16" height="60.75" viewbox="0 0 60.75 60.75"><path data-name="Path 56157" id="path21" d="M30.375,0A30.375,30.375,0,1,0,60.75,30.375,30.4,30.4,0,0,0,30.375,0Z" fill-rule="evenodd" fill="#4bae4f"></path><path fill="#fff" d="M157.48,165.536a1.9,1.9,0,0,1,0,2.682l-17.8,17.8a1.891,1.891,0,0,1-2.682,0l-8.9-8.9a1.9,1.9,0,1,1,2.682-2.682l7.558,7.558L154.8,165.536A1.884,1.884,0,0,1,157.48,165.536Z" fill-rule="evenodd" transform="translate(-112.416 -145.4)" data-name="Path 56158" id="path22"></path></svg></div><div id="div128"><label class="text-modal-19Medium mb-1" id="label_suc_in_slide">อนุมัติสำเร็จแล้ว</label></div></div><div id="div129" class="modal-footer border-0 justify-content-center mb-2"><button class="btn btn-save text-btn-14Regular" data-dismiss="modal" onclick="toggle_slide_suc_pa12s()" type="button" id="button23">ตกลง</button></div></div></div></div><!-- modal approve --><div style="padding-right: 8px; display: none;" id="MD_Comfirm_Approve_PA001_2_S_PA" tabindex="-1" class="modal modal-alern fade" data-keyboard="false" data-backdrop="static" name="approve"><div id="div79" class="modal-dialog modal-dialog-centered"><div id="div78" class="modal-content" style="
+    width: 100%;
+"><div id="div77" style="
+    display: none;
+" class="modal-header"><h5 class="modal-title" id="title3">Modal title</h5><button data-dismiss="modal" class="close" aria-label="Close" id="button4" type="button"><span id="text24" aria-hidden="true">×</span></button></div><div class="modal-body text-center mt-2" id="div81"><div class="mb-3" id="div82"><svg viewbox="0 0 60.75 60.75" xmlns="http://www.w3.org/2000/svg" id="svg8" height="60.75" width="60.75"><g id="Group_33964" transform="translate(-175.625 -36.875)" data-name="Group 33964"><path fill="#ffc955" d="M30.375,0A30.375,30.375,0,1,0,60.75,30.375,30.4,30.4,0,0,0,30.375,0Z" fill-rule="evenodd" transform="translate(175.625 36.875)" id="Path_56157" data-name="Path 56157"></path><rect id="Rectangle_27133" transform="translate(202.5 49)" width="7" height="28" data-name="Rectangle 27133" fill="#fff" rx="3.5"></rect><circle cy="3.75" data-name="Ellipse 2341" cx="3.75" transform="translate(202.25 80)" fill="#fff" id="Ellipse_2341" r="3.75"></circle></g></svg></div><div id="div83"><label class="text-modal-19Medium mb-1" id="text25">ยืนยันการส่งอนุมัติ</label></div><div id="div84" class="mb-4"><label id="text53" class="text-modal-15Regular m-0">คุณต้องการส่งอนุมัติใช่หรือไม่?<br id="br3"/></label></div><div id="div28"><textarea placeholder="แสดงความคิดเห็นเพิ่ม" id="comment-area" rows="6" maxlength="1000" class="form-control"></textarea></div></div><div class="modal-footer border-0 justify-content-center mb-2" id="div80"><button id="button6" class="btn btn-save-draft text-btn-14Regular" data-dismiss="modal" type="button">ยกเลิก</button><button pg-connect-action="1993ff2b-755c-41b3-b5b9-5ab2d8fec0c6" class="btn btn-save text-btn-14Regular" onclick="" type="button" id="button7">ตกลง</button></div></div></div></div><div tabindex="-1" data-backdrop="static" data-keyboard="false" class="modal modal-alern fade" id="send_approve_pa12s" name="ส่งอนุมัติในสไลด์" style="padding-right: 8px; display: none;"><div id="div67" class="modal-dialog modal-dialog-centered"><div style="
+    width: 100%;
+" id="div85" class="modal-content"><div id="div93" style="
+    display: none;
+" class="modal-header"><h5 class="modal-title" id="title5">Modal title</h5><button data-dismiss="modal" aria-label="Close" class="close" id="button9" type="button"><span aria-hidden="true" id="text33">×</span></button></div><div id="div104" class="modal-body text-center mt-2"><div id="div109" class="mb-3"><svg id="svg14" width="60.75" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 60.75 60.75" height="60.75"><g transform="translate(-175.625 -36.875)" data-name="Group 33964" id="g4"><path fill-rule="evenodd" data-name="Path 56157" id="path20" d="M30.375,0A30.375,30.375,0,1,0,60.75,30.375,30.4,30.4,0,0,0,30.375,0Z" transform="translate(175.625 36.875)" fill="#ffc955"></path><rect data-name="Rectangle 27133" id="rect3" fill="#fff" rx="3.5" transform="translate(202.5 49)" width="7" height="28"></rect><circle r="3.75" cy="3.75" cx="3.75" data-name="Ellipse 2341" id="circle5" transform="translate(202.25 80)" fill="#fff"></circle></g></svg></div><div id="div110"><label class="text-modal-19Medium mb-1" id="text34">ยืนยันการส่งอนุมัติ</label></div><div id="div113" class="mb-4"><label id="text35" class="text-modal-15Regular m-0">คุณต้องการส่งอนุมัติใช่หรือไม่?<br id="br6"/></label></div></div><div id="div123" class="modal-footer border-0 justify-content-center mb-2"><button data-dismiss="modal" type="button" id="button13" class="btn btn-save-draft text-btn-14Regular">ยกเลิก</button><button id="button15" type="button" onclick="ApprovePA001_2_S_new_in_slide()" class="btn btn-save text-btn-14Regular">ตกลง</button></div></div></div></div><!-- modal reject --><div style="padding-right: 8px; display: none;" class="modal modal-alern fade" data-backdrop="static" data-keyboard="false" name="reject" id="MD_return_edit_PA001_2_S_PA" tabindex="-1"><div id="div39" class="modal-dialog modal-dialog-centered"><div class="modal-content" id="div40" style="width: 100%;"><div style="
+    display: none;
+" class="modal-header" id="div41"><h5 id="title2" class="modal-title">Modal title</h5><button aria-label="Close" data-dismiss="modal" id="button3" class="close" type="button"><span id="text17" aria-hidden="true">×</span></button></div><div id="div42" class="modal-body text-center mt-2"><div class="mb-3" id="div43"><svg viewbox="0 0 60.75 60.75" height="60.75" id="svg13" width="60.75" xmlns="http://www.w3.org/2000/svg"><g transform="translate(-175.625 -36.875)" data-name="Group 33964" id="g3"><path fill="#ffc955" fill-rule="evenodd" d="M30.375,0A30.375,30.375,0,1,0,60.75,30.375,30.4,30.4,0,0,0,30.375,0Z" id="path19" transform="translate(175.625 36.875)" data-name="Path 56157"></path><rect rx="3.5" data-name="Rectangle 27133" width="7" height="28" fill="#fff" transform="translate(202.5 49)" id="rect2"></rect><circle cx="3.75" data-name="Ellipse 2341" transform="translate(202.25 80)" r="3.75" id="circle4" cy="3.75" fill="#fff"></circle></g></svg></div><div id="div44"><label id="text18" class="text-modal-19Medium mb-1">ยืนยันการส่งกลับแก้ไข</label></div><div id="div45" class="mb-4"><label id="text19" class="text-modal-15Regular m-0">คุณต้องการส่งกลับแก้ไขใช่หรือไม่?<br id="br2"/></label></div><div id="div46"><textarea maxlength="1000" rows="6" id="comment-area-reject" class="form-control" placeholder="แสดงความคิดเห็นเพิ่ม"></textarea></div></div><div id="div47" class="modal-footer border-0 justify-content-center mb-2"><button id="button5" data-dismiss="modal" class="btn btn-save-draft text-btn-14Regular" type="button">ยกเลิก</button><button pg-connect-action="1dcd6b02-a7dc-47f6-a8e7-5f67b3bc0b30" id="button8" class="btn btn-save text-btn-14Regular" onclick="" type="button">ตกลง</button></div></div></div></div><pg-footer/></div>

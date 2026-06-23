@@ -1,0 +1,236 @@
+<div id="body2" pg-page-name="SM007_2_S_control"><style>*{
+    font-family: var(--ftext-regular) !important;
+}
+.cursor_pointer {
+  cursor: pointer;
+}
+
+.color-lightgray {
+  color: #a2a2a2;
+}
+
+/* -------- navbar ใช้ทุกอัน -------- */
+.top-navbar {
+  display: flex;
+  padding: 1.5em 3em;
+  box-shadow: rgba(0, 0, 0, 0.08) 0px 1px 10px;
+  background-color: #ffffff;
+  position: fixed;
+  width: 100%;
+  z-index: 500;
+}
+
+@media (min-width: 200px) and (max-width: 767px){
+.top-navbar{
+    padding: 1.5em;
+  }
+ 
+}
+/* -------- end navbar -------- */
+
+
+/* -------- ช่องค้นหา text input with search icon -------- */
+.input-group {
+  /* height: 38px; */
+  width: 100%;
+  border: 1px #e6e6e6 solid;
+  border-radius: 8px;
+  overflow: hidden;
+}
+.input-group-text {
+  background-color: white;
+}
+.border-none {
+  border: none;
+}
+.add-button {
+  margin-left: 16px;
+}
+.add-button button {
+  background-color: var(--main-color);
+  color: white;
+  border-radius: 8px;
+  font-size: 12px;
+  width: 3.5em;
+  height: 3.5em;
+}
+.add-button button:hover {
+  color: white;
+}
+/* -------- end text input with search icon -------- */
+
+
+/* -------- menu tab เลือก-------- */
+.menu-tab{
+  display: flex;
+  flex-wrap: wrap;
+  font-family: var(--ftext-regular);
+  font-size: var(--stext-16);
+  color: #ADADAD;
+  border-bottom: 1px solid #F0F0F0;
+  margin-bottom: 2em;
+  text-align: center;
+}
+
+.menu-tab div{
+  padding: .5em 2em;
+  white-space: nowrap;
+}
+
+.menu-tab div:hover{
+  color: #272780;
+  font-family: var(--ftext-medium);
+}
+
+.menu-tab .tab-focus{
+color: #272780;
+font-family: var(--ftext-medium);
+border-bottom: 4px solid #272780;
+}
+
+@media (min-width: 200px) and (max-width: 767px){
+  .menu-tab{
+    border-bottom: unset;
+    margin-bottom: 1em;
+  } 
+
+  .menu-tab div{
+  margin-bottom: 1em;  
+  border-bottom: 1px solid #F0F0F0;
+}
+}
+/* -------- end menu tab เลือก-------- */
+
+
+/* ----  modal ยืนยัน ตกลง ใช่ร่วมกันหมด----*/
+.modal-alern.show {
+  background-color: rgb(39 39 39 / 28%);
+}
+.modal-alern .modal-header {
+  display: none;
+}
+.modal-alern .modal-content {
+  border: none;
+  border-radius: 15px;
+  padding: 10px;
+  box-shadow: rgb(149 157 165 / 20%) 0px 8px 24px;
+}
+/* ----  end  modal ยืนยัน ตกลง -----*/
+
+
+/* -------- สี Scrollbar Color -------- */
+::-webkit-scrollbar {
+  height: 0.5em;
+  width: 0.5em;
+  padding-top: 5px;
+  padding-bottom: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background-color: #f2f2f2;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #282883;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #282883;
+}
+/* --------end Scrollbar Color -------- */
+
+
+/* --------Custom Dropdown Status(Active,Inactive) -------- */
+.custom-dropdown .btn:focus {
+  outline: none;
+  box-shadow: none;
+}
+
+.dropdown-wrapper {
+  width: 160px;
+  margin-top: 0em;
+  box-shadow: 0px 2px 5px #F0F0F0;
+  border: 1px solid #e0e0e0;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  z-index: 1000;
+  display: none;
+  float: left;
+  padding: 0.5rem 0;
+  font-size: 1rem;
+  color: #212529;
+  text-align: left;
+  list-style: none;
+  background-color: #fff;
+  background-clip: padding-box;
+  border-radius: 0.25rem;
+}
+
+.custom-dropdown .dropdown-item {
+  color: #292929;
+  font-family: var(--ftext-regular);
+  font-size: var(--stext-16);
+}
+
+.custom-dropdown .dropdown-item:active {
+  background-color: whitesmoke;
+  color: #282883;
+}
+
+.status_dropdown {
+  min-width: 160px;
+  border-radius: 10em;
+}
+
+/* .status_dropdown[data-color="active-status"] {
+  background-color: #D5F8E0;
+  border: unset;
+} */
+
+.status_dropdown[data-color="active-status"] .status__btn {
+  color: #138938 !important;
+  padding: 0.4em 2em;
+  background-color: #D5F8E0;
+  border: unset;
+  border-radius: 10em;
+}
+
+/* .status_dropdown[data-color="inactive-status"] {
+  background-color: #F0F0F0;
+  border: unset;
+} */
+
+.status_dropdown[data-color="inactive-status"] .status__btn {
+   color: #6E6E6E !important;
+   padding: 0.4em 2em;
+   background-color: #F0F0F0;
+   border: unset;
+   border-radius: 10em;
+}
+
+/* --------End Custom Dropdown Status(Active,Inactive) -------- */
+
+.report-period{
+  padding: 1.5em;
+  box-shadow: rgba(0, 0, 0, 0.05) 0px 2px 10px;
+  border-radius: 10px;
+  margin-bottom: 1.5em;
+}
+
+.icon-calendar{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: .5em;
+  background-color: #F7F7FF;
+  border-radius: 10em;
+  width: 3em;
+  height: 3em;
+  margin-right: 1em;
+}</style><style>.div-08f9282022-responsive{display: flex;padding-top:0px;padding-right:0px;padding-bottom:0px;padding-left:0px;}@media (max-width : 1199px){}@media (max-width : 991px){}@media (max-width : 378px){}</style><div pg-connect-action="94c54b0e-8171-4c18-b01f-37a32100b02a" class="page__content" id="div2" style="min-height: 680px;padding: 0px !important;"><div id="div4" class="top-navbar" style="display: none;"><div class="d-flex align-items-center" id="div5"><label class="main-header-16Medium m-0" id="text3">กำหนดระยะเวลารายงานผล</label></div></div><div id="div3" class="p-4"><div style="display: none;" id="div22" class="menu-tab mt-4 mt-md-0"><div id="div20" class="col-lg-2 col-md-3 col-6"><label id="text5">ยุทธศาสตร์</label></div><div id="div23" class="col-lg-2 col-md-3 col-6"><label id="text6">ความเสี่ยง</label></div><div id="div6" class="col-lg-2 col-md-3 col-6 tab-focus"><label id="text2">ควบคุมภายใน</label></div><div id="div7" class="col-lg-2 col-md-3 col-6"><label id="text4">PA</label></div></div><div id="div8" class="flex-column mb-4"><label id="text7" class="main-header-16Medium">กำหนดระยะเวลาจัดทำ</label><div id="div10" style="display: flex;justify-content: space-between;"><input pg-connect-action="51ac030b-79d5-4e3d-96b8-fa9446ee7220" onkeydown="return false;" name="datepickerControl" style="
+    display: none;
+" id="period-date-control" autocomplete="off" class="form-control col-md-4 datepicker-input inp-disabled" placeholder="วว/ดด/ปปปป - วว/ดด/ปปปป" type="text"></input><div id="div9" class="col-md-6 align-items-center d-flex mt-4"><div class="align-items-center d-flex" id="div13"><div id="div15"><label id="text9" class="mr-2 m-0 text-14Regular">ปีงบประมาณ</label></div><div id="div16" class="w-100"><select pg-connect-action="58d918a5-906d-4038-b421-90fd80d2c4f9" class="form-control text-14Regular" id="fiscalYearcontrol2"><option id="option2" value="" label="เลือกปีงบประมาณ">เลือกปีงบประมาณ</option><option value="{{item.choice_no}}" id="option3" label="" ng-repeat="item in listBoxYearControl">{{item.display_name}}</option></select></div></div><div pg-connect-action="73d27df8-bb3f-4c3b-9b7e-1a107dccea24" data-color="active-status" class="dropdown custom-dropdown status_dropdown ml-3" id="divboxcontrol2"><button data-bs-offset="0,12" aria-expanded="false" id="button5" class="btn dropdown-toggle w-100 d-flex align-items-center status__btn justify-content-between" data-bs-toggle="dropdown" type="button">Active</button><ul id="ul4" class="dropdown-menu dropdown-wrapper status_change" aria-labelledby="dropdownMenuButton1"><li id="li6"><a id="a7" data-class="active" href="#" class="dropdown-item">Active</a></li><li id="li7"><a href="#" data-class="inactive" class="dropdown-item" id="a8">Inactive</a></li></ul></div></div><div class="d-flex justify-content-end mt-4" id="div37"><button pg-connect-action="834e2df6-b41d-47b2-97fc-e52fe02b4e02" data-toggle="modal" class="text-btn-14Regular btn btn-save" data-target="#MD_Save" id="Btn-Save-control">บันทึก</button></div></div></div><div style="
+    border-top: 1px solid #EBEBEB;
+" id="div14"></div><div class="justify-content-between align-items-center row mb-4 mt-4" id="div11"><div class="col" id="div12"><label class="main-header-16Medium m-md-0" id="text8">กำหนดระยะเวลารายงานผล</label></div><div class="align-items-center d-flex col-md-4 col-lg-3" id="div13"><div id="div15"><label id="text9" class="mr-2 m-0 text-14Regular">ปีงบประมาณ</label></div><div id="div16" class="w-100"><select pg-connect-action="d39eeca9-a760-4ce5-8465-4f2dc13ef0a7" class="form-control text-14Regular" id="fiscalYearcontrol"><option label="เลือกปีงบประมาณ" value="" id="option2">เลือกปีงบประมาณ</option><option id="option3" ng-repeat="item in listBoxYearControl" value="{{item.choice_no}}" label="">{{item.display_name}}</option></select></div></div></div><div class="row" id="div17"><div ng-repeat="item in selectDataSM007_2_S_control" id="div35" class="col-lg-3 col-sm-6"><div class="report-period" id="div18"><div id="div25" class="d-flex mb-3"><div class="icon-calendar" id="div27"><svg xmlns="http://www.w3.org/2000/svg" id="svg2" viewBox="0 0 19.888 19.879" height="19.879" width="19.888"><g id="calendar_6_" transform="translate(0 -0.114)" data-name="calendar (6)"><path id="Path_57673" d="M16.048,1.641h-.742V.891a.777.777,0,1,0-1.553,0v.751H6.135V.891a.777.777,0,1,0-1.553,0v.751H3.84A3.844,3.844,0,0,0,0,5.481V16.153a3.844,3.844,0,0,0,3.84,3.84H16.048a3.844,3.844,0,0,0,3.84-3.84V5.481a3.844,3.844,0,0,0-3.84-3.84ZM3.84,3.194h.742V4.708a.777.777,0,1,0,1.553,0V3.194h7.619V4.708a.777.777,0,1,0,1.553,0V3.194h.742a2.289,2.289,0,0,1,2.287,2.287v.742H1.553V5.481A2.289,2.289,0,0,1,3.84,3.194ZM16.048,18.44H3.84a2.289,2.289,0,0,1-2.287-2.287V7.776H18.335v8.378A2.289,2.289,0,0,1,16.048,18.44Z" data-name="Path 57673" transform="translate(0 0)" fill="#272780"></path></g></svg></div><div id="div28" class="d-flex flex-column"><label class="text-14Regular color-lightgray m-0" id="text11">เดือน</label><label id="text10" class="main-header-16Medium">{{item.MONTHLY}} {{item.YEARLY}}</label></div></div><div id="div8" class="d-flex justify-content-center"><div pg-connect-action="ac2593d2-5d3a-4440-8624-d55e9b66ecf9" id="divboxcontrol_{{$index}}" class="dropdown custom-dropdown status_dropdown" data-color="active-status"><button aria-expanded="false" class="btn dropdown-toggle w-100 d-flex align-items-center status__btn justify-content-between" type="button" data-bs-offset="0,12" data-bs-toggle="dropdown" id="button5">Active</button><ul class="dropdown-menu dropdown-wrapper status_change" id="ul4" aria-labelledby="dropdownMenuButton1"><li id="li6"><a href="#" id="a7" class="dropdown-item" data-class="active">Active</a></li><li id="li7"><a id="a8" data-class="inactive" class="dropdown-item" href="#">Inactive</a></li></ul></div></div></div></div><div style="display: none;" id="div78" class="col-lg-3 col-sm-6"><div class="report-period" id="div79"><div id="div80" class="d-flex mb-3"><div class="icon-calendar" id="div81"><svg viewBox="0 0 19.888 19.879" id="svg9" width="19.888" xmlns="http://www.w3.org/2000/svg" height="19.879"><g id="g9" data-name="calendar (6)" transform="translate(0 -0.114)"><path id="path9" d="M16.048,1.641h-.742V.891a.777.777,0,1,0-1.553,0v.751H6.135V.891a.777.777,0,1,0-1.553,0v.751H3.84A3.844,3.844,0,0,0,0,5.481V16.153a3.844,3.844,0,0,0,3.84,3.84H16.048a3.844,3.844,0,0,0,3.84-3.84V5.481a3.844,3.844,0,0,0-3.84-3.84ZM3.84,3.194h.742V4.708a.777.777,0,1,0,1.553,0V3.194h7.619V4.708a.777.777,0,1,0,1.553,0V3.194h.742a2.289,2.289,0,0,1,2.287,2.287v.742H1.553V5.481A2.289,2.289,0,0,1,3.84,3.194ZM16.048,18.44H3.84a2.289,2.289,0,0,1-2.287-2.287V7.776H18.335v8.378A2.289,2.289,0,0,1,16.048,18.44Z" transform="translate(0 0)" fill="#272780" data-name="Path 57673"></path></g></svg></div><div id="div82" class="d-flex flex-column"><label id="text26" class="text-14Regular color-lightgray m-0">เดือน</label><label class="main-header-16Medium" id="text27">พฤศจิกายน 2565</label></div></div><div class="d-flex justify-content-center" id="div83"><div pg-connect-action="e7f00a49-6edd-482c-bbc8-53b668d2e468" id="div84" class="dropdown custom-dropdown status_dropdown" data-color="active-status"><button class="btn dropdown-toggle w-100 d-flex align-items-center status__btn justify-content-between" type="button" id="button10" aria-expanded="false" data-bs-toggle="dropdown" data-bs-offset="0,12">Active</button><ul class="dropdown-menu dropdown-wrapper status_change" aria-labelledby="dropdownMenuButton1" id="ul10"><li id="li18"><a data-class="active" class="dropdown-item" id="a18" href="#">Active</a></li><li id="li19"><a class="dropdown-item" id="a19" data-class="inactive" href="#">Inactive</a></li></ul></div></div></div></div><div id="div71" style="display: none;" class="col-lg-3 col-sm-6"><div class="report-period" id="div72"><div class="d-flex mb-3" id="div73"><div id="div74" class="icon-calendar"><svg id="svg8" xmlns="http://www.w3.org/2000/svg" height="19.879" width="19.888" viewBox="0 0 19.888 19.879"><g transform="translate(0 -0.114)" id="g8" data-name="calendar (6)"><path data-name="Path 57673" d="M16.048,1.641h-.742V.891a.777.777,0,1,0-1.553,0v.751H6.135V.891a.777.777,0,1,0-1.553,0v.751H3.84A3.844,3.844,0,0,0,0,5.481V16.153a3.844,3.844,0,0,0,3.84,3.84H16.048a3.844,3.844,0,0,0,3.84-3.84V5.481a3.844,3.844,0,0,0-3.84-3.84ZM3.84,3.194h.742V4.708a.777.777,0,1,0,1.553,0V3.194h7.619V4.708a.777.777,0,1,0,1.553,0V3.194h.742a2.289,2.289,0,0,1,2.287,2.287v.742H1.553V5.481A2.289,2.289,0,0,1,3.84,3.194ZM16.048,18.44H3.84a2.289,2.289,0,0,1-2.287-2.287V7.776H18.335v8.378A2.289,2.289,0,0,1,16.048,18.44Z" fill="#272780" transform="translate(0 0)" id="path8"></path></g></svg></div><div id="div75" class="d-flex flex-column"><label class="text-14Regular color-lightgray m-0" id="text24">เดือน</label><label class="main-header-16Medium" id="text25">ธันวาคม 2565</label></div></div><div id="div76" class="d-flex justify-content-center"><div pg-connect-action="68cb5031-68b4-4823-b591-7e3457c4a01a" class="dropdown custom-dropdown status_dropdown" id="div77" data-color="active-status"><button data-bs-offset="0,12" id="button9" data-bs-toggle="dropdown" aria-expanded="false" type="button" class="btn dropdown-toggle w-100 d-flex align-items-center status__btn justify-content-between">Active</button><ul id="ul9" aria-labelledby="dropdownMenuButton1" class="dropdown-menu dropdown-wrapper status_change"><li id="li16"><a href="#" class="dropdown-item" id="a16" data-class="active">Active</a></li><li id="li17"><a href="#" class="dropdown-item" data-class="inactive" id="a17">Inactive</a></li></ul></div></div></div></div><div style="display: none;" id="div64" class="col-lg-3 col-sm-6"><div id="div65" class="report-period"><div class="d-flex mb-3" id="div66"><div class="icon-calendar" id="div67"><svg height="19.879" width="19.888" id="svg7" viewBox="0 0 19.888 19.879" xmlns="http://www.w3.org/2000/svg"><g transform="translate(0 -0.114)" data-name="calendar (6)" id="g7"><path id="path7" d="M16.048,1.641h-.742V.891a.777.777,0,1,0-1.553,0v.751H6.135V.891a.777.777,0,1,0-1.553,0v.751H3.84A3.844,3.844,0,0,0,0,5.481V16.153a3.844,3.844,0,0,0,3.84,3.84H16.048a3.844,3.844,0,0,0,3.84-3.84V5.481a3.844,3.844,0,0,0-3.84-3.84ZM3.84,3.194h.742V4.708a.777.777,0,1,0,1.553,0V3.194h7.619V4.708a.777.777,0,1,0,1.553,0V3.194h.742a2.289,2.289,0,0,1,2.287,2.287v.742H1.553V5.481A2.289,2.289,0,0,1,3.84,3.194ZM16.048,18.44H3.84a2.289,2.289,0,0,1-2.287-2.287V7.776H18.335v8.378A2.289,2.289,0,0,1,16.048,18.44Z" transform="translate(0 0)" fill="#272780" data-name="Path 57673"></path></g></svg></div><div class="d-flex flex-column" id="div68"><label id="text22" class="text-14Regular color-lightgray m-0">เดือน</label><label class="main-header-16Medium" id="text23">มกราคม 2566</label></div></div><div class="d-flex justify-content-center" id="div69"><div pg-connect-action="06ecd883-0513-4995-b8cf-8dea72a77417" data-color="active-status" id="div70" class="dropdown custom-dropdown status_dropdown"><button type="button" data-bs-toggle="dropdown" aria-expanded="false" data-bs-offset="0,12" class="btn dropdown-toggle w-100 d-flex align-items-center status__btn justify-content-between" id="button8">Active</button><ul id="ul8" class="dropdown-menu dropdown-wrapper status_change" aria-labelledby="dropdownMenuButton1"><li id="li14"><a data-class="active" href="#" id="a14" class="dropdown-item">Active</a></li><li id="li15"><a href="#" class="dropdown-item" id="a15" data-class="inactive">Inactive</a></li></ul></div></div></div></div><div class="col-lg-3 col-sm-6" style="display: none;" id="div57"><div class="report-period" id="div58"><div class="d-flex mb-3" id="div59"><div id="div60" class="icon-calendar"><svg viewBox="0 0 19.888 19.879" height="19.879" width="19.888" xmlns="http://www.w3.org/2000/svg" id="svg6"><g data-name="calendar (6)" id="g6" transform="translate(0 -0.114)"><path fill="#272780" d="M16.048,1.641h-.742V.891a.777.777,0,1,0-1.553,0v.751H6.135V.891a.777.777,0,1,0-1.553,0v.751H3.84A3.844,3.844,0,0,0,0,5.481V16.153a3.844,3.844,0,0,0,3.84,3.84H16.048a3.844,3.844,0,0,0,3.84-3.84V5.481a3.844,3.844,0,0,0-3.84-3.84ZM3.84,3.194h.742V4.708a.777.777,0,1,0,1.553,0V3.194h7.619V4.708a.777.777,0,1,0,1.553,0V3.194h.742a2.289,2.289,0,0,1,2.287,2.287v.742H1.553V5.481A2.289,2.289,0,0,1,3.84,3.194ZM16.048,18.44H3.84a2.289,2.289,0,0,1-2.287-2.287V7.776H18.335v8.378A2.289,2.289,0,0,1,16.048,18.44Z" data-name="Path 57673" id="path6" transform="translate(0 0)"></path></g></svg></div><div id="div61" class="d-flex flex-column"><label id="text20" class="text-14Regular color-lightgray m-0">เดือน</label><label class="main-header-16Medium" id="text21">กุมภาพันธ์ 2566</label></div></div><div id="div62" class="d-flex justify-content-center"><div pg-connect-action="d9303992-77aa-4ea7-a7ed-fe25dae741fa" class="dropdown custom-dropdown status_dropdown" id="div63" data-color="active-status"><button aria-expanded="false" id="button7" class="btn dropdown-toggle w-100 d-flex align-items-center status__btn justify-content-between" type="button" data-bs-offset="0,12" data-bs-toggle="dropdown">Active</button><ul class="dropdown-menu dropdown-wrapper status_change" aria-labelledby="dropdownMenuButton1" id="ul7"><li id="li12"><a id="a12" class="dropdown-item" href="#" data-class="active">Active</a></li><li id="li13"><a href="#" id="a13" class="dropdown-item" data-class="inactive">Inactive</a></li></ul></div></div></div></div><div class="col-lg-3 col-sm-6" id="div50" style="display: none;"><div class="report-period" id="div51"><div id="div52" class="d-flex mb-3"><div id="div53" class="icon-calendar"><svg height="19.879" width="19.888" id="svg5" viewBox="0 0 19.888 19.879" xmlns="http://www.w3.org/2000/svg"><g id="g5" transform="translate(0 -0.114)" data-name="calendar (6)"><path d="M16.048,1.641h-.742V.891a.777.777,0,1,0-1.553,0v.751H6.135V.891a.777.777,0,1,0-1.553,0v.751H3.84A3.844,3.844,0,0,0,0,5.481V16.153a3.844,3.844,0,0,0,3.84,3.84H16.048a3.844,3.844,0,0,0,3.84-3.84V5.481a3.844,3.844,0,0,0-3.84-3.84ZM3.84,3.194h.742V4.708a.777.777,0,1,0,1.553,0V3.194h7.619V4.708a.777.777,0,1,0,1.553,0V3.194h.742a2.289,2.289,0,0,1,2.287,2.287v.742H1.553V5.481A2.289,2.289,0,0,1,3.84,3.194ZM16.048,18.44H3.84a2.289,2.289,0,0,1-2.287-2.287V7.776H18.335v8.378A2.289,2.289,0,0,1,16.048,18.44Z" transform="translate(0 0)" data-name="Path 57673" id="path5" fill="#272780"></path></g></svg></div><div class="d-flex flex-column" id="div54"><label id="text18" class="text-14Regular color-lightgray m-0">เดือน</label><label class="main-header-16Medium" id="text19">มีนาคม 2566</label></div></div><div id="div55" class="d-flex justify-content-center"><div pg-connect-action="36e6ba99-d766-4997-8f9d-fe925c8f8468" data-color="active-status" class="dropdown custom-dropdown status_dropdown" id="div56"><button type="button" data-bs-offset="0,12" id="button6" class="btn dropdown-toggle w-100 d-flex align-items-center status__btn justify-content-between" data-bs-toggle="dropdown" aria-expanded="false">Active</button><ul class="dropdown-menu dropdown-wrapper status_change" id="ul6" aria-labelledby="dropdownMenuButton1"><li id="li10"><a id="a10" data-class="active" class="dropdown-item" href="#">Active</a></li><li id="li11"><a id="a11" href="#" class="dropdown-item" data-class="inactive">Inactive</a></li></ul></div></div></div></div><div style="display: none;" id="div43" class="col-lg-3 col-sm-6"><div class="report-period" id="div44"><div class="d-flex mb-3" id="div45"><div id="div46" class="icon-calendar"><svg width="19.888" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 19.888 19.879" height="19.879" id="svg4"><g data-name="calendar (6)" id="g4" transform="translate(0 -0.114)"><path id="path4" fill="#272780" data-name="Path 57673" d="M16.048,1.641h-.742V.891a.777.777,0,1,0-1.553,0v.751H6.135V.891a.777.777,0,1,0-1.553,0v.751H3.84A3.844,3.844,0,0,0,0,5.481V16.153a3.844,3.844,0,0,0,3.84,3.84H16.048a3.844,3.844,0,0,0,3.84-3.84V5.481a3.844,3.844,0,0,0-3.84-3.84ZM3.84,3.194h.742V4.708a.777.777,0,1,0,1.553,0V3.194h7.619V4.708a.777.777,0,1,0,1.553,0V3.194h.742a2.289,2.289,0,0,1,2.287,2.287v.742H1.553V5.481A2.289,2.289,0,0,1,3.84,3.194ZM16.048,18.44H3.84a2.289,2.289,0,0,1-2.287-2.287V7.776H18.335v8.378A2.289,2.289,0,0,1,16.048,18.44Z" transform="translate(0 0)"></path></g></svg></div><div id="div47" class="d-flex flex-column"><label id="text16" class="text-14Regular color-lightgray m-0">เดือน</label><label class="main-header-16Medium" id="text17">เมษายน 2566</label></div></div><div class="d-flex justify-content-center" id="div48"><div class="dropdown custom-dropdown status_dropdown" id="div49" data-color="active-status"><button type="button" class="btn dropdown-toggle w-100 d-flex align-items-center status__btn justify-content-between" data-bs-toggle="dropdown" data-bs-offset="0,12" aria-expanded="false" id="button4">Active</button><ul class="dropdown-menu dropdown-wrapper status_change" aria-labelledby="dropdownMenuButton1" id="ul5"><li id="li8"><a class="dropdown-item" data-class="active" id="a6" href="#">Active</a></li><li id="li9"><a id="a9" href="#" data-class="inactive" class="dropdown-item">Inactive</a></li></ul></div></div></div></div><div style="display: none;" id="div36" class="col-lg-3 col-sm-6"><div class="report-period" id="div37"><div id="div38" class="d-flex mb-3"><div id="div39" class="icon-calendar"><svg height="19.879" viewBox="0 0 19.888 19.879" width="19.888" xmlns="http://www.w3.org/2000/svg" id="svg3"><g transform="translate(0 -0.114)" data-name="calendar (6)" id="g3"><path data-name="Path 57673" transform="translate(0 0)" fill="#272780" d="M16.048,1.641h-.742V.891a.777.777,0,1,0-1.553,0v.751H6.135V.891a.777.777,0,1,0-1.553,0v.751H3.84A3.844,3.844,0,0,0,0,5.481V16.153a3.844,3.844,0,0,0,3.84,3.84H16.048a3.844,3.844,0,0,0,3.84-3.84V5.481a3.844,3.844,0,0,0-3.84-3.84ZM3.84,3.194h.742V4.708a.777.777,0,1,0,1.553,0V3.194h7.619V4.708a.777.777,0,1,0,1.553,0V3.194h.742a2.289,2.289,0,0,1,2.287,2.287v.742H1.553V5.481A2.289,2.289,0,0,1,3.84,3.194ZM16.048,18.44H3.84a2.289,2.289,0,0,1-2.287-2.287V7.776H18.335v8.378A2.289,2.289,0,0,1,16.048,18.44Z" id="path3"></path></g></svg></div><div class="d-flex flex-column" id="div40"><label class="text-14Regular color-lightgray m-0" id="text14">เดือน</label><label class="main-header-16Medium" id="text15">พฤษภาคม 2566</label></div></div><div class="d-flex justify-content-center" id="div41"><div pg-connect-action="643abfb2-302d-4b35-b431-0cd42578c64e" id="div42" class="dropdown custom-dropdown status_dropdown" data-color="active-status"><button data-bs-offset="0,12" class="btn dropdown-toggle w-100 d-flex align-items-center status__btn justify-content-between" id="button3" aria-expanded="false" data-bs-toggle="dropdown" type="button">Active</button><ul aria-labelledby="dropdownMenuButton1" id="ul3" class="dropdown-menu dropdown-wrapper status_change"><li id="li4"><a class="dropdown-item" id="a4" data-class="active" href="#">Active</a></li><li id="li5"><a id="a5" href="#" class="dropdown-item" data-class="inactive">Inactive</a></li></ul></div></div></div></div><div style="display: none;" class="col-lg-3 col-sm-6" id="div85"><div id="div86" class="report-period"><div class="d-flex mb-3" id="div87"><div class="icon-calendar" id="div88"><svg id="svg10" viewBox="0 0 19.888 19.879" width="19.888" height="19.879" xmlns="http://www.w3.org/2000/svg"><g data-name="calendar (6)" id="g10" transform="translate(0 -0.114)"><path transform="translate(0 0)" id="path10" d="M16.048,1.641h-.742V.891a.777.777,0,1,0-1.553,0v.751H6.135V.891a.777.777,0,1,0-1.553,0v.751H3.84A3.844,3.844,0,0,0,0,5.481V16.153a3.844,3.844,0,0,0,3.84,3.84H16.048a3.844,3.844,0,0,0,3.84-3.84V5.481a3.844,3.844,0,0,0-3.84-3.84ZM3.84,3.194h.742V4.708a.777.777,0,1,0,1.553,0V3.194h7.619V4.708a.777.777,0,1,0,1.553,0V3.194h.742a2.289,2.289,0,0,1,2.287,2.287v.742H1.553V5.481A2.289,2.289,0,0,1,3.84,3.194ZM16.048,18.44H3.84a2.289,2.289,0,0,1-2.287-2.287V7.776H18.335v8.378A2.289,2.289,0,0,1,16.048,18.44Z" fill="#272780" data-name="Path 57673"></path></g></svg></div><div id="div89" class="d-flex flex-column"><label class="text-14Regular color-lightgray m-0" id="text28">เดือน</label><label id="text29" class="main-header-16Medium">มิถุนายน 2566</label></div></div><div id="div90" class="d-flex justify-content-center"><div pg-connect-action="6b8629b4-14ce-442a-aba9-bb6933811372" data-color="active-status" id="div91" class="dropdown custom-dropdown status_dropdown"><button type="button" class="btn dropdown-toggle w-100 d-flex align-items-center status__btn justify-content-between" data-bs-offset="0,12" aria-expanded="false" data-bs-toggle="dropdown" id="button11">Active</button><ul id="ul11" class="dropdown-menu dropdown-wrapper status_change" aria-labelledby="dropdownMenuButton1"><li id="li20"><a class="dropdown-item" id="a20" href="#" data-class="active">Active</a></li><li id="li21"><a id="a21" data-class="inactive" href="#" class="dropdown-item">Inactive</a></li></ul></div></div></div></div><div id="div106" style="display: none;" class="col-lg-3 col-sm-6"><div class="report-period" id="div107"><div id="div108" class="d-flex mb-3"><div id="div109" class="icon-calendar"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 19.888 19.879" id="svg13" height="19.879" width="19.888"><g id="g13" data-name="calendar (6)" transform="translate(0 -0.114)"><path transform="translate(0 0)" id="path13" data-name="Path 57673" fill="#272780" d="M16.048,1.641h-.742V.891a.777.777,0,1,0-1.553,0v.751H6.135V.891a.777.777,0,1,0-1.553,0v.751H3.84A3.844,3.844,0,0,0,0,5.481V16.153a3.844,3.844,0,0,0,3.84,3.84H16.048a3.844,3.844,0,0,0,3.84-3.84V5.481a3.844,3.844,0,0,0-3.84-3.84ZM3.84,3.194h.742V4.708a.777.777,0,1,0,1.553,0V3.194h7.619V4.708a.777.777,0,1,0,1.553,0V3.194h.742a2.289,2.289,0,0,1,2.287,2.287v.742H1.553V5.481A2.289,2.289,0,0,1,3.84,3.194ZM16.048,18.44H3.84a2.289,2.289,0,0,1-2.287-2.287V7.776H18.335v8.378A2.289,2.289,0,0,1,16.048,18.44Z"></path></g></svg></div><div class="d-flex flex-column" id="div110"><label id="text34" class="text-14Regular color-lightgray m-0">เดือน</label><label id="text35" class="main-header-16Medium">กรกฎาคม 2566</label></div></div><div class="d-flex justify-content-center" id="div111"><div pg-connect-action="9e8ab3d4-4580-4cb3-8f49-acfd07f992e2" id="div112" data-color="active-status" class="dropdown custom-dropdown status_dropdown"><button class="btn dropdown-toggle w-100 d-flex align-items-center status__btn justify-content-between" id="button14" aria-expanded="false" data-bs-offset="0,12" data-bs-toggle="dropdown" type="button">Active</button><ul aria-labelledby="dropdownMenuButton1" id="ul14" class="dropdown-menu dropdown-wrapper status_change"><li id="li26"><a data-class="active" class="dropdown-item" id="a26" href="#">Active</a></li><li id="li27"><a class="dropdown-item" id="a27" data-class="inactive" href="#">Inactive</a></li></ul></div></div></div></div><div id="div99" style="display: none;" class="col-lg-3 col-sm-6"><div id="div100" class="report-period"><div class="d-flex mb-3" id="div101"><div class="icon-calendar" id="div102"><svg xmlns="http://www.w3.org/2000/svg" id="svg12" viewBox="0 0 19.888 19.879" height="19.879" width="19.888"><g id="g12" transform="translate(0 -0.114)" data-name="calendar (6)"><path d="M16.048,1.641h-.742V.891a.777.777,0,1,0-1.553,0v.751H6.135V.891a.777.777,0,1,0-1.553,0v.751H3.84A3.844,3.844,0,0,0,0,5.481V16.153a3.844,3.844,0,0,0,3.84,3.84H16.048a3.844,3.844,0,0,0,3.84-3.84V5.481a3.844,3.844,0,0,0-3.84-3.84ZM3.84,3.194h.742V4.708a.777.777,0,1,0,1.553,0V3.194h7.619V4.708a.777.777,0,1,0,1.553,0V3.194h.742a2.289,2.289,0,0,1,2.287,2.287v.742H1.553V5.481A2.289,2.289,0,0,1,3.84,3.194ZM16.048,18.44H3.84a2.289,2.289,0,0,1-2.287-2.287V7.776H18.335v8.378A2.289,2.289,0,0,1,16.048,18.44Z" fill="#272780" transform="translate(0 0)" id="path12" data-name="Path 57673"></path></g></svg></div><div id="div103" class="d-flex flex-column"><label id="text32" class="text-14Regular color-lightgray m-0">เดือน</label><label class="main-header-16Medium" id="text33">สิงหาคม 2566</label></div></div><div id="div104" class="d-flex justify-content-center"><div pg-connect-action="82f9864e-8a6b-4421-a138-3e93aaa07960" class="dropdown custom-dropdown status_dropdown" id="div105" data-color="active-status"><button data-bs-toggle="dropdown" id="button13" class="btn dropdown-toggle w-100 d-flex align-items-center status__btn justify-content-between" aria-expanded="false" type="button" data-bs-offset="0,12">Active</button><ul class="dropdown-menu dropdown-wrapper status_change" aria-labelledby="dropdownMenuButton1" id="ul13"><li id="li24"><a href="#" class="dropdown-item" data-class="active" id="a24">Active</a></li><li id="li25"><a id="a25" href="#" data-class="inactive" class="dropdown-item">Inactive</a></li></ul></div></div></div></div><div id="div92" style="display: none;" class="col-lg-3 col-sm-6"><div id="div93" class="report-period"><div id="div94" class="d-flex mb-3"><div class="icon-calendar" id="div95"><svg height="19.879" viewBox="0 0 19.888 19.879" id="svg11" xmlns="http://www.w3.org/2000/svg" width="19.888"><g data-name="calendar (6)" transform="translate(0 -0.114)" id="g11"><path id="path11" transform="translate(0 0)" fill="#272780" d="M16.048,1.641h-.742V.891a.777.777,0,1,0-1.553,0v.751H6.135V.891a.777.777,0,1,0-1.553,0v.751H3.84A3.844,3.844,0,0,0,0,5.481V16.153a3.844,3.844,0,0,0,3.84,3.84H16.048a3.844,3.844,0,0,0,3.84-3.84V5.481a3.844,3.844,0,0,0-3.84-3.84ZM3.84,3.194h.742V4.708a.777.777,0,1,0,1.553,0V3.194h7.619V4.708a.777.777,0,1,0,1.553,0V3.194h.742a2.289,2.289,0,0,1,2.287,2.287v.742H1.553V5.481A2.289,2.289,0,0,1,3.84,3.194ZM16.048,18.44H3.84a2.289,2.289,0,0,1-2.287-2.287V7.776H18.335v8.378A2.289,2.289,0,0,1,16.048,18.44Z" data-name="Path 57673"></path></g></svg></div><div id="div96" class="d-flex flex-column"><label class="text-14Regular color-lightgray m-0" id="text30">เดือน</label><label id="text31" class="main-header-16Medium">กันยายน 2566</label></div></div><div class="d-flex justify-content-center" id="div97"><div pg-connect-action="303ec803-c460-4975-87a8-d9a7b3be2277" class="dropdown custom-dropdown status_dropdown" id="div98" data-color="active-status"><button data-bs-toggle="dropdown" id="button12" class="btn dropdown-toggle w-100 d-flex align-items-center status__btn justify-content-between" aria-expanded="false" data-bs-offset="0,12" type="button">Active</button><ul class="dropdown-menu dropdown-wrapper status_change" aria-labelledby="dropdownMenuButton1" id="ul12"><li id="li22"><a id="a22" class="dropdown-item" href="#" data-class="active">Active</a></li><li id="li23"><a data-class="inactive" href="#" id="a23" class="dropdown-item">Inactive</a></li></ul></div></div></div></div></div><div class="d-flex justify-content-end mt-4" id="div37"><button pg-connect-action="f98876ab-a557-4aa9-aa61-048fefd92efc" id="Btn-Save-control" class="text-btn-14Regular btn btn-save" data-toggle="modal" data-target="#MD_Save">บันทึก</button></div></div></div></div>

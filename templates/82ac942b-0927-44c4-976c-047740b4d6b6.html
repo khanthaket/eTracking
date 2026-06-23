@@ -1,0 +1,557 @@
+<div pg-page-name="RM004_2_S_RList" id="body2"><style>.detail-tab-wrapper {
+  padding: 16px 50px ;
+}
+.title-frame {
+    padding: 24px 50px;
+    width: 100%;
+    background-color: white;
+    box-shadow: 0 3px 6px rgb(0 0 0 / 10%);
+}
+.cursor-pointer {
+    cursor: pointer;
+}
+/* -----------------------modal----------------------- */
+/* ----  modal ยืนยัน ตกลง ใช่ร่วมกันหมด----*/
+.modal-large {
+  width: 600px !important;
+}
+.modal-alern.show {
+    background-color: rgb(39 39 39 / 28%);
+  }
+  .modal-alern .modal-header {
+    display: none;
+  }
+  .modal-alern .modal-content {
+    border: none;
+    border-radius: 15px;
+    padding: 10px;
+    box-shadow: rgb(149 157 165 / 20%) 0px 8px 24px;
+    width: 80%;
+  }
+  .modal-dialog {
+    top: 30%;
+    display: flex;
+    justify-content: center;
+  
+  }
+  .icon-modal {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .icon-frame {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .modal-btn {
+    width: 95px;
+    height: 35px;
+    background-color: #282883;
+    border-radius: 5px;
+  }
+  .modal-cancel-btn{
+    background-color: white;
+    color: #282883;
+    border: 1px solid #282883;
+  }
+  .modal-btn:hover{
+    background-color: #212176;
+  }
+  .modal-cancel-btn:hover {
+    background-color: #F7F7FF;
+    color: #282883;
+  }
+  .modal-footer {
+    border-top: none;
+  }
+  /* ----  end  modal ยืนยัน ตกลง -----*/
+  
+  .color-success {
+    background-color: #4BAE4F;
+    color: white;
+  }
+  
+  .color-information {
+    color: #FDD23F;
+    /* background-color: #FDD23F; */
+    font-size: 60px;
+  }
+  
+  .color-danger {
+    color: #F44336;
+  }
+  .color-lightgray {
+    color: #808080;
+  }
+  /* -------------------------------------------- */
+/* --------upload file------- */
+.file-upload {
+  display: flex;
+}
+.upload-block {
+  border-radius: 10px;
+  background-color: #FAFAFA;
+  width: 188px;
+  height: auto;
+  background-image: url("data:image/svg+xml,%3csvg width='100%25' height='100%25' xmlns='http://www.w3.org/2000/svg'%3e%3crect width='100%25' height='100%25' fill='none' rx='10' ry='10' stroke='%23E0E0E0FF' stroke-width='4' stroke-dasharray='6%2c 14' stroke-dashoffset='0' stroke-linecap='square'/%3e%3c/svg%3e");
+}
+.card-file {
+  padding: 10px;
+  width: 188px;
+  height: 129px;
+  border: 1px solid #E0E0E0;
+  border-radius: 10px;
+  position: relative;
+}
+.card-file .img-file {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+.icon-download {
+  color: #BEBEBE;
+  text-align: right;
+}
+.file-upload label {
+  width: 188px;
+  text-align: center;
+  margin-top: 8px;
+}
+/* -----end upload file-------- */
+/* ---- table ----*/
+.table-wrapper {
+  border-radius: 10px;
+  overflow: hidden;
+}
+/* table {
+  border-radius: 10px;
+  overflow: hidden;
+} */
+.section-stategy-plan {
+  padding-left: 50px;
+  padding-right: 50px;
+  margin-top: 43px;
+}
+.table-waiting-approve {
+  background-color: white;
+  border-collapse: collapse !important;
+  margin: 0;
+  border-radius: 10px;
+}
+.table-waiting-approve tbody tr:hover {
+  background-color: #F4F4F4;
+}
+.table-waiting-approve thead tr th,
+.table-waiting-approve tbody tr td {
+  width: 100%;
+  min-width: 20em;
+  max-width: 20em;
+  word-wrap: break-word;
+  white-space: nowrap;
+  vertical-align: middle;
+  border: 1px solid #D9D9D9;
+}
+.table-waiting-approve thead tr .large-th {
+  width: 30em;
+  min-width: 40em;
+}
+
+.table-waiting-approve thead tr th:nth-child(1),
+.table-waiting-approve tbody tr td:nth-child(1) {
+  text-align: center;
+  width: 4em;
+  min-width: 1em;
+}
+
+.table-waiting-approve thead tr th {
+  background-color: #424e83;
+  color: #ffffff;
+  text-align: center;
+  padding: 1rem 1em;
+}
+
+.table-waiting-approve tbody tr td {
+  color: #292929;
+  padding: 0.8rem 1.6em;
+  text-align: left;
+}
+/* ------end table main----- */
+/* ------table plan project-------- */
+.table-planProject {
+  background-color: white;
+  border-radius: 1rem;
+}
+.table-responsive {
+  border-radius: 1rem;
+  padding-bottom: 24px;
+}
+
+.table-planProject thead tr th,
+.table-planProject tbody tr td{
+  width: 100%;
+  min-width: 15em;
+  word-wrap: break-word;
+  white-space: nowrap;
+  vertical-align: middle;
+  border: 1px solid #d9d9d9;
+}
+.table-planProject tbody tr:hover {
+  background-color: #F4F4F4;
+}
+.table-planProject tbody tr {
+  cursor: pointer;
+}
+.table-planProject thead tr .large-th{
+  width: 30em;
+  min-width: 40em;
+}
+
+.table-planProject thead tr th {
+  background-color: #424e83;
+  color: #ffffff;
+  text-align: center;
+  padding: 1.4rem 2em;
+}
+.table-planProject tbody tr td {
+  padding: 1.4rem 2em;
+}
+.table-planProject thead tr th:first-child,
+.table-planProject tbody tr td:nth-child(1) {
+  width: 5em;
+  min-width: 5em;
+  text-align: center;
+  vertical-align: middle;
+}
+.table-planProject thead tr th:nth-child(2),
+.table-planProject tbody tr td:nth-child(2) {
+  width: 5em;
+  min-width: 5em;
+  text-align: center;
+  vertical-align: middle;
+}
+/* ------end table plan project----- */
+
+/* ----table step---- */
+.table-step thead tr th,
+.table-step tbody tr td {
+  width: 100%;
+  min-width: 30em;
+  word-wrap: break-word;
+  white-space: normal;
+  vertical-align: middle;
+  border: 1px solid #d9d9d9;
+}
+.table-step tbody tr {
+  cursor: pointer;
+}
+.table-step tbody tr:hover {
+  background-color: #F4F4F4;
+}
+.table-step thead tr th:first-child,
+.table-step tbody tr td:first-child {
+  width: 8em;
+  min-width: 8em;
+}
+.table-step thead tr th:last-child,
+.table-step tbody tr td:last-child {
+  width: 20em;
+  min-width: 20em;
+}
+.table-step thead tr th {
+  background-color: #424e83;
+  color: #ffffff;
+  text-align: center;
+  padding: 1.4rem 2em;
+}
+.table-step thead tr .small-th,
+.table-step tbody tr .small-td {
+  width: 2em !important;
+  min-width: 2em !important;
+}
+.table-step tbody tr td {
+  padding: 2em
+}
+/* -----end table stap----- */
+/* ---- table หน่วยงานหลัก หน่วยงานร่วม ----*/
+.table-agency, .table-budget {
+  background-color: white;
+  border-collapse: collapse !important;
+  margin: 0;
+  overflow: auto;
+  white-space: nowrap;
+  display: block
+}
+.column-all-result {
+  background-color: #F5F5F5;
+}
+
+.table-agency thead tr th,
+.table-agency tbody tr td {
+  width: 100%;
+  min-width: 25em;
+  word-wrap: break-word;
+  white-space: nowrap;
+  vertical-align: middle;
+  border: unset;
+}
+.table-budget thead tr th,
+.table-budget tbody tr td {
+  width: 100%;
+  min-width: 15em;
+  word-wrap: break-word;
+  white-space: nowrap;
+  vertical-align: middle;
+  border: unset;
+}
+
+.table-agency thead tr th:first-child,
+.table-agency tbody tr td:first-child,
+.table-agency thead tr th:last-child,
+.table-agency tbody tr td:last-child,
+.table-budget thead tr th:first-child,
+.table-budget tbody tr td:first-child{
+  text-align: center;
+  width: 2em;
+  min-width: 2em;
+}
+.table-budget tbody tr td:last-child {
+  background-color: #EBEBEB;
+}
+.table-budget thead tr th:nth-child(2),
+.table-budget tbody tr td:nth-child(2) {
+  width: 2em;
+  min-width: 3em;
+}
+
+.table-agency thead tr th,
+.table-budget thead tr th {
+  background-color: #424e83;
+  color: #ffffff;
+  text-align: center;
+  padding: 1rem 1em;
+}
+
+.table-agency tbody tr td {
+  color: #292929;
+  padding: 0.8rem 1.6em;
+  text-align: left;
+}
+
+.icon-addagc svg:hover path,
+.icon-addagc:hover {
+  cursor: pointer;
+  fill: #282883;
+  color: #282883;
+}
+/* ----  end table หน่วยงานหลัก หน่วยงานร่วม ----*/
+
+/* ---table-indicator---- */
+.table-indicator {
+  background-color: white;
+  border-radius: 1rem;
+}
+
+.table-indicator thead tr th{
+  width: 8em;
+  min-width: 10em;
+  word-wrap: break-word;
+  white-space: nowrap;
+  vertical-align: middle;
+  border: 1px solid #d9d9d9;
+}
+.table-indicator thead tr .large-th{
+  width: 100%;
+  min-width: 28em;
+}
+.table-indicator tbody tr:hover {
+  background-color: #F4F4F4;
+}
+.table-indicator tbody tr {
+  cursor: pointer;
+}
+.table-indicator thead tr th {
+  background-color: #424e83;
+  color: #ffffff;
+  text-align: center;
+  padding: 1.4rem 2em;
+}
+.table-indicator thead tr:first-child th:first-child,
+.table-indicator tbody tr td:first-child {
+  width: 100%;
+  min-width: 50em;
+}
+.table-indicator tbody tr td:first-child {
+  text-align: left;
+}
+.table-indicator tbody tr:first-child td{
+  padding: 1em 2rem;
+  border-right: none;
+}
+.table-indicator tbody tr td {
+  color: #292929;
+  padding: 2rem 2.5em;
+  text-align: center;
+  border: 1px solid #D9D9D9;
+  vertical-align: middle;
+}
+.border-right-none {
+  border-right: none !important;
+}
+.border-left-none {
+  border-left: none !important;
+}
+/* ------end table indicator--- */
+
+/* ---- ตารางหลักหน้าแรก table main ----*/
+.wrapper__table--main {
+  margin-top: 32px;
+  /* margin-bottom: 16px; */
+  /* padding-bottom: 24px */
+}
+.table-responsive {
+  overflow-x: auto;
+  border-radius: 1rem;
+}
+.border-radius-table{
+  /* border-radius: 1rem; */
+  /* overflow-x: hidden; */
+  border: 1px solid #D9D9D9;
+  /* padding-bottom: 24px; */
+  margin-bottom: 24px;
+}
+.table-main {
+  background-color: white;
+  border-radius: 1rem;
+}
+
+.table-main thead tr th{
+  width: 100%;
+  min-width: 15em;
+  word-wrap: break-word;
+  white-space: nowrap;
+  vertical-align: middle;
+  border: 1px solid #d9d9d9;
+}
+.table-main thead tr .large-th{
+  width: 100%;
+  min-width: 28em;
+}
+
+.table-main thead tr th {
+  background-color: #424e83;
+  color: #ffffff;
+  text-align: center;
+  padding: 1.4rem 2em;
+}
+table thead tr th:first-child {
+  width: 100%;
+  min-width: 10em;
+}
+td p {
+  white-space: normal;
+}
+
+.table-main tbody tr td {
+  color: #292929;
+  padding: 2rem 2.5em;
+  text-align: center;
+  border: 1px solid #D9D9D9;
+  vertical-align: middle;
+}
+table .main-section {
+  background-color: #EFEFF7;
+  cursor: pointer;
+}
+
+td .more-note {
+  width: 30em;
+  white-space: normal;
+  text-align: left;
+}
+/* .icon-edit, .icon-delete {
+  color: #77849E;
+  font-size: 25px
+} */
+
+.icon-edit svg:hover,
+.icon-delete svg:hover {
+  cursor: pointer;
+  fill: #292929;
+}
+/* ---- end table main ----*/
+
+/* -----slide----- */
+#slide-input-object, #slide-create-new, #slide-create-form1, #slide-create-form2,
+#slide-step, #slide-indicator_result{
+  width: 100%;
+  position: fixed;
+  background-color: white;
+  height: 100%;
+  z-index: 1000;
+  right: -150%;
+  box-shadow: rgb(0 0 0 / 10%) 0px 3px 6px 0px;
+  transition: all 0.5s !important;
+  overflow-y: auto;
+}
+#slide-step, #slide-indicator_result {
+  z-index: 2000;
+}
+
+#slide-create-new.slide-show, #slide-create-form1.slide-show, 
+#slide-create-form2.slide-show,
+#slide-step.slide-show,
+#slide-indicator_result.slide-show {
+  right: 0;
+}
+.slide-detail-frame {
+  padding: 24px 50px;
+}
+/* ------end------- */
+
+@media (min-width: 200px) and (max-width: 767px){
+  .modal-large {
+    width: 350px !important;
+  }
+}</style><div id="div2" class="page__content" style="min-height: 680px;"><div id="slide-indicator_result"><div id="div61" pg-connect-action="5c9d7a97-78a3-42bd-a704-2796d64804a4" class="cursor-pointer title-frame top-navbar d-flex"><div id="div62" class="mr-3 d-flex align-items-center cursor-pointer"><svg viewBox="0 0 11.728 21.773" id="svg19" height="15" xmlns="http://www.w3.org/2000/svg"><g id="back" transform="translate(0)"><g transform="translate(0 0)" data-name="Group 694" id="Group_694"><path transform="translate(-102.298 0)" d="M104.32,10.892l9.461-9.462A.838.838,0,0,0,112.6.246L102.543,10.3a.838.838,0,0,0,0,1.185L112.6,21.538a.838.838,0,0,0,1.185-1.185Z" data-name="Path 518" fill="#2b2b2b" id="Path_518"></path></g></g></svg></div><label id="text39" class="main-header-16Medium mb-0 cursor-pointer">ตัวชี้วัดผลการดำเนินงาน</label></div><div class="slide-detail-frame" id="div63"><div id="div64" class="input-object mt-3"><div id="div111" class="detail-years"><div id="div89"><label class="text-modal-19Medium" id="text57">S1 - การให้กู้ยืมประจำปีการศึกษา 2565 ผ่านระบบ DSL (ระบบงานย่อย LOS)อาจไม่เป็นไปตามเป้าหมายที่กำหนด</label></div></div><div id="div75" class="bg-header mt-4"><label id="text41" class="main-header-16Medium mb-0">ผลผลิต (Output)</label></div><div class="mt-3" id="div155"><textarea id="textarea15" rows="5" class="form-control" disabled=""></textarea><label class="text-14Regular mt-3 mb-0" id="text48">ผลการงานดำเนินงานที่ผ่านมา</label><div id="div156" class="row mt-3"><div class="col-lg-2 col-md-4 mt-2" id="div165"><label class="text-14Regular" id="text47">2564</label><input class="form-control text-14Regular text-right" value="0" id="input35" disabled=""></input></div><div class="col-lg-2 col-md-4 mt-2" id="div150"><label class="text-14Regular" id="text49">2565</label><input class="form-control text-14Regular text-right" disabled="" value="0" id="input36"></input></div><div id="div152" class="col-lg-2 col-md-4 mt-2"><label id="text50" class="text-14Regular">2566</label><input id="input37" value="0" class="form-control text-14Regular text-right" disabled=""></input></div></div><label id="text91" class="text-14Regular mb-0 mt-3">ค่าเป้าหมาย</label><div id="div153" class="row mt-3"><div class="col-lg-2 col-md-4" id="div154"><label id="text55" class="text-14Regular">2564</label><input disabled="" id="input38" value="0" class="form-control text-14Regular text-right"></input></div></div></div><div class="target-yearly" id="div60"><div id="div76" class="head-text mt-4"><label class="main-header-16Medium" id="text51">เป้าหมายประจำปี</label></div><hr id="hr8"/><div class="row" id="div77"><div class="col-lg-4 col-md-6 mt-3" id="div78"><label id="text52" class="text-14Regular">หน่วยวัด</label><select class="text-14Regular form-control" disabled="" id="select4"><option value="หน่วยวัด" id="option8">หน่วยวัด</option><option value="หน่วยวัด1" id="option9">หน่วยวัด1</option><option value="หน่วยวัด2" id="option10">หน่วยวัด2</option></select></div><div id="div118" class="col-lg-4 col-md-6 mt-3"><label class="text-14Regular" id="text73">การคำนวณระดับคะแนน</label><select class="text-14Regular form-control" disabled="" id="select2"><option id="option2" value="เทียบกับช่วงของข้อมูล">เทียบกับช่วงของข้อมูล</option><option value="เทียบกับช่วงของข้อมูล1" id="option3">เทียบกับช่วงของข้อมูล1</option><option id="option4" value="เทียบกับช่วงของข้อมูล2">เทียบกับช่วงของข้อมูล2</option></select></div><div id="div119" class="col-lg-4 col-md-6 mt-3"><label class="text-14Regular" id="text74">Interval</label><select disabled="" class="text-14Regular form-control" id="select3"><option id="option5" value="คำนวนอัตโนมัติ">คำนวนอัตโนมัติ</option><option value="คำนวนอัตโนมัติ1" id="option6">คำนวนอัตโนมัติ1</option><option id="option7" value="คำนวนอัตโนมัติ2">คำนวนอัตโนมัติ2</option></select></div></div><div id="div120" class="row"><div class="col-lg-4 col-md-6 mt-3" id="div121"><label class="text-14Regular" id="text75">(+ ค่ามากดี, -ค่าน้อยดี)</label><input placeholder="0" class="form-control text-right text-14Regular" type="text" id="input13" disabled=""></input></div></div></div><div id="div79" class="form-input-lavel"><div id="div80"><div id="div82" class="row mt-4 mb-4"><div class="col-md-6 d-flex" id="div84"><label class="text-14Regular w-50" id="text53">ระดับ 1</label><input value="0" class="text-14Regular text-right form-control" id="input14" disabled=""></input></div></div><textarea id="textarea13" class="form-control" rows="7" disabled=""></textarea></div><div id="div124"><div class="row mt-4 mb-4" id="div125"><div class="col-md-6 d-flex" id="div126"><label id="text78" class="text-14Regular w-50">ระดับ 2</label><input id="input21" class="text-14Regular text-right form-control" value="0" disabled=""></input></div></div><textarea rows="7" disabled="" id="textarea7" class="form-control"></textarea></div><div id="div127"><div id="div128" class="row mt-4 mb-4"><div class="col-md-6 d-flex" id="div129"><label id="text80" class="text-14Regular w-50">ระดับ 3</label><input disabled="" value="0" id="input23" class="text-14Regular text-right form-control"></input></div></div><textarea id="textarea8" disabled="" class="form-control" rows="7"></textarea></div><div id="div130"><div class="row mt-4 mb-4" id="div131"><div class="col-md-6 d-flex" id="div132"><label class="text-14Regular w-50" id="text82">ระดับ 4</label><input class="text-14Regular text-right form-control" disabled="" id="input25" value="0"></input></div></div><textarea class="form-control" rows="7" id="textarea9" disabled=""></textarea></div><div class="border-bottom pb-5" id="div133"><div class="row mt-4 mb-4" id="div134"><div id="div135" class="col-md-6 d-flex"><label class="text-14Regular w-50" id="text84">ระดับ 5</label><input class="text-14Regular text-right form-control" disabled="" value="0" id="input27"></input></div></div><textarea id="textarea10" class="form-control" rows="7" disabled=""></textarea></div><div class="bg-header mt-4" id="div157"><label id="text76" class="main-header-16Medium mb-0">ผลลัพธ์ (Outcome)</label></div></div></div><div id="div158" class="mt-3"><textarea disabled="" rows="5" id="textarea3" class="form-control"></textarea><label id="text77" class="text-14Regular mt-3 mb-0">ผลการงานดำเนินงานที่ผ่านมา</label><div class="row mt-3" id="div159"><div id="div160" class="col-lg-2 col-md-4 mt-3"><label id="text86" class="text-14Regular">2564</label><input value="0" disabled="" id="input41" class="form-control text-14Regular text-right"></input></div><div id="div161" class="col-lg-2 col-md-4 mt-3"><label class="text-14Regular" id="text87">2565</label><input id="input42" class="form-control text-14Regular text-right" disabled="" value="0"></input></div><div class="col-lg-2 col-md-4 mt-3" id="div162"><label class="text-14Regular" id="text88">2566</label><input disabled="" class="form-control text-14Regular text-right" value="0" id="input44"></input></div></div><label id="text89" class="text-14Regular mb-0 mt-3">ค่าเป้าหมาย</label><div class="row mt-3" id="div163"><div class="col-lg-2 col-md-4" id="div164"><label id="text90" class="text-14Regular">2564</label><input id="input45" disabled="" class="form-control text-14Regular text-right" value="0"></input></div></div><div id="div166" class="target-yearly"><div id="div167" class="head-text mt-4"><label class="main-header-16Medium" id="text92">เป้าหมายประจำปี</label></div><hr id="hr7"/><div id="div168" class="row"><div id="div169" class="col-lg-4 col-md-6 mt-3"><label id="text93" class="text-14Regular">หน่วยวัด</label><select class="text-14Regular form-control" disabled="" id="select18"><option value="หน่วยวัด" id="option46">หน่วยวัด</option><option id="option47" value="หน่วยวัด1">หน่วยวัด1</option><option id="option48" value="หน่วยวัด2">หน่วยวัด2</option></select></div><div id="div170" class="col-lg-4 col-md-6 mt-3"><label class="text-14Regular" id="text94">การคำนวณระดับคะแนน</label><select class="text-14Regular form-control" disabled="" id="select22"><option value="เทียบกับช่วงของข้อมูล" id="option49">เทียบกับช่วงของข้อมูล</option><option value="เทียบกับช่วงของข้อมูล1" id="option60">เทียบกับช่วงของข้อมูล1</option><option value="เทียบกับช่วงของข้อมูล2" id="option61">เทียบกับช่วงของข้อมูล2</option></select></div><div id="div171" class="col-lg-4 col-md-6 mt-3"><label id="text95" class="text-14Regular">Interval</label><select class="text-14Regular form-control" id="select23" disabled=""><option id="option62" value="คำนวนอัตโนมัติ">คำนวนอัตโนมัติ</option><option id="option63" value="คำนวนอัตโนมัติ1">คำนวนอัตโนมัติ1</option><option id="option64" value="คำนวนอัตโนมัติ2">คำนวนอัตโนมัติ2</option></select></div></div><div class="row" id="div172"><div class="col-lg-4 col-md-6 mt-3" id="div173"><label id="text96" class="text-14Regular">(+ ค่ามากดี, -ค่าน้อยดี)</label><input class="form-control text-right text-14Regular" placeholder="0" disabled="" id="input46" type="text"></input></div></div><div id="div174"><div id="div175" class="row mt-4 mb-4"><div class="col-md-6 d-flex" id="div176"><label class="text-14Regular w-50" id="text97">ระดับ 1</label><input id="input47" class="text-14Regular text-right form-control" value="0" disabled=""></input></div></div><textarea disabled="" rows="7" id="textarea5" class="form-control"></textarea></div><div id="div177"><div class="row mt-4 mb-4" id="div178"><div id="div179" class="col-md-6 d-flex"><label class="text-14Regular w-50" id="text99">ระดับ 2</label><input class="text-14Regular text-right form-control" disabled="" value="0" id="input49"></input></div></div><textarea disabled="" class="form-control" id="textarea6" rows="7"></textarea></div><div id="div180"><div id="div181" class="row mt-4 mb-4"><div id="div182" class="col-md-6 d-flex"><label id="text101" class="text-14Regular w-50">ระดับ 3</label><input class="text-14Regular text-right form-control" disabled="" id="input51" value="0"></input></div></div><textarea disabled="" rows="7" class="form-control" id="textarea11"></textarea></div><div id="div183"><div class="row mt-4 mb-4" id="div184"><div id="div185" class="col-md-6 d-flex"><label id="text103" class="text-14Regular w-50">ระดับ 4</label><input id="input53" disabled="" value="0" class="text-14Regular text-right form-control"></input></div></div><textarea rows="7" id="textarea12" disabled="" class="form-control"></textarea></div><div id="div186"><div class="row mt-4 mb-4" id="div187"><div class="col-md-6 d-flex" id="div188"><label id="text105" class="text-14Regular w-50">ระดับ 5</label><input value="0" class="text-14Regular text-right form-control" disabled="" id="input55"></input></div></div><textarea id="textarea14" disabled="" class="form-control" rows="7"></textarea></div></div></div><div class="text-right text-btn-14Regular mt-4 mb-4" id="div73"><button class="btn btn-save ml-2" id="button14">ตกลง</button></div></div></div><div id="slide-step"><div pg-connect-action="8b270cea-3e7f-47c5-a2bf-67fde623e533" class="cursor-pointer title-frame top-navbar d-flex" id="div101"><div id="div103" class="mr-3 d-flex align-items-center cursor-pointer"><svg height="18" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 11.728 21.773" id="svg16"><g id="g25" transform="translate(0)"><g data-name="Group 694" id="g26" transform="translate(0 0)"><path transform="translate(-102.298 0)" data-name="Path 518" fill="#2b2b2b" d="M104.32,10.892l9.461-9.462A.838.838,0,0,0,112.6.246L102.543,10.3a.838.838,0,0,0,0,1.185L112.6,21.538a.838.838,0,0,0,1.185-1.185Z" id="path23"></path></g></g></svg></div><label id="text26" class="main-header-16Medium mb-0 cursor-pointer">สร้างจากแผนงาน/โครงการ</label></div><div id="div105" class="slide-detail-frame"><div class="row" id="div106"><div class="col-md-6 mt-3" id="div107"><label id="text28" class="text-14Regular">ขั้นตอนการดำเนินงาน</label><input placeholder="Name" type="text" id="input17" class="form-control text-14Regular"></input></div><div class="col-md-6 mt-3" id="div108"><label id="text29" class="text-14Regular">ขั้นตอนการดำเนินงานหลัก</label><select id="select19" class="form-control text-14Regular"><option value="ขั้นตอนการดำเนินงานหลัก" disabled="" id="option50" selected="">ขั้นตอนการดำเนินงานหลัก</option><option id="option51" value="การจัดอบรมหลักสูตร “บทบาทของสถานศึกษาที่ดำเนินงานกองทุนเงินให้กู้ยืมเพื่อการศึกษา">การจัดอบรมหลักสูตร “บทบาทของสถานศึกษาที่ดำเนินงานกองทุนเงินให้กู้ยืมเพื่อการศึกษา</option><option value="ร้อยละของนักเรียน นักศึกษา และประชาชนที่ได้รับอนุมัติการกู้ยืมเงินเพื่อการศึกษา (เทียบกับจำนวนผู้ยื่นขอกู้ยืม)" id="option52">ร้อยละของนักเรียน นักศึกษา และประชาชนที่ได้รับอนุมัติการกู้ยืมเงินเพื่อการศึกษา (เทียบกับจำนวนผู้ยื่นขอกู้ยืม)</option></select></div></div><div class="row" id="div111"><div id="div112" class="col-md-6 mt-3"><label class="text-14Regular" id="text30">เป้าหมายความสำเร็จของขั้นตอน (Milestone)</label><textarea class="form-control text-14Regular" id="input18" rows="5"></textarea></div><div class="col-md-6 mt-3" id="div114"><label id="text32" class="text-14Regular">ผลลัพธ์ของกิจกรรม</label><textarea rows="5" class="form-control text-14Regular" id="textarea2"></textarea></div></div><div id="div55" class="row"><div class="col-md-6" id="div58"><div id="div8" class="text-14Regular mt-3"><label id="text7">สถานะเปิด/ปิดใช้งาน</label><div class="d-flex" id="div14" style="
+"><div id="div17" class="radio mr-2"><label class="radio-wrapper mb-0" id="div16"><input type="radio" checked="" id="radio1" name="status-radio" class="radio-status" value="Active"></input><span class="select-status-btn" id="div15"><label class="mb-0" id="text10">คำนวนจากการรายงานผล</label></span></label></div><div class="radio mr-2" id="div18"><label id="text14" class="radio-wrapper mb-0"><input class="radio-status" type="radio" id="input6" name="status-radio" value="Inactive" disabled=""></input><span id="text15" class="select-status-btn"><label id="text16" class="mb-0">คำนวนจากตัวชี้วัดย่อย</label></span></label></div><div id="div121" class="radio"><label id="text42" class="radio-wrapper mb-0"><input id="input19" class="radio-status" value="Inactive" disabled="" type="radio" name="status-radio"></input><span class="select-status-btn" id="text43"><label class="mb-0" id="text44">ไม่รายงานผล</label></span></label></div></div></div></div></div><div id="div62" class="mt-4"><label class="text-14Regular" id="text60">ร้อยละ</label><div id="div122" class="row"><div id="div129" class="col-lg-2 col-md-3 mt-3"><label id="text58" class="text-14Regular">ต.ค. 2565</label><input class="form-control text-right text-14Regular" value="0" disabled="" id="input23" type="text"></input></div><div id="div130" class="col-lg-2 col-md-3 mt-3"><label class="text-14Regular" id="text61">พ.ย. 2565</label><input type="text" disabled="" value="0" class="form-control text-right text-14Regular" id="input24"></input></div><div class="col-lg-2 col-md-3 mt-3" id="div131"><label id="text62" class="text-14Regular">ธ.ค. 2565</label><input value="0" class="form-control text-right text-14Regular" id="input25" disabled="" type="text"></input></div><div id="div132" class="col-lg-2 col-md-3 mt-3"><label class="text-14Regular" id="text63">ม.ค. 2566</label><input id="input26" class="form-control text-right text-14Regular" type="text" disabled="" value="0"></input></div><div class="col-lg-2 col-md-3 mt-3" id="div133"><label id="text64" class="text-14Regular">ก.พ. 2566</label><input disabled="" value="0" id="input27" type="text" class="form-control text-right text-14Regular"></input></div><div id="div134" class="col-lg-2 col-md-3 mt-3"><label id="text65" class="text-14Regular">มี.ค. 2566</label><input type="text" value="0" id="input28" disabled="" class="form-control text-right text-14Regular"></input></div><div class="col-lg-2 col-md-3 mt-3" id="div135"><label class="text-14Regular" id="text66">เม.ย. 2566</label><input id="input29" value="0" type="text" disabled="" class="form-control text-right text-14Regular"></input></div><div class="col-lg-2 col-md-3 mt-3" id="div136"><label id="text67" class="text-14Regular">พ.ค. 2566</label><input id="input30" class="form-control text-right text-14Regular" disabled="" value="0" type="text"></input></div><div class="col-lg-2 col-md-3 mt-3" id="div137"><label class="text-14Regular" id="text68">มิ.ย. 2566</label><input value="0" disabled="" class="form-control text-right text-14Regular" id="input31" type="text"></input></div><div id="div138" class="col-lg-2 col-md-3 mt-3"><label class="text-14Regular" id="text69">ก.ค. 2566</label><input class="form-control text-right text-14Regular" type="text" value="0" id="input32" disabled=""></input></div><div id="div139" class="col-lg-2 col-md-3 mt-3"><label id="text70" class="text-14Regular">ส.ค. 2566</label><input id="input33" disabled="" value="0" class="form-control text-right text-14Regular" type="text"></input></div><div id="div140" class="col-lg-2 col-md-3 mt-3"><label id="text71" class="text-14Regular">ก.ย. 2566</label><input id="input34" value="0" type="text" disabled="" class="form-control text-right text-14Regular"></input></div></div></div><div class="mt-4" id="div141"><div class="row" id="div142"><div id="div151" class="col-12"><label id="text81" class="text-14Regular">หมายเหตุ</label><textarea id="input43" rows="5" disabled="" class="form-control text-right text-14Regular" type="text"></textarea></div></div></div></div></div><div id="slide-create-new"><div class="cursor-pointer title-frame top-navbar d-flex" pg-connect-action="09fe0910-30c3-42e5-aba3-8239afebef16" id="div94"><div class="mr-3 d-flex align-items-center cursor-pointer" id="div93"><svg id="svg7" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 11.728 21.773" height="18"><g transform="translate(0)" id="back"><g data-name="Group 694" transform="translate(0 0)" id="Group_694"><path id="Path_518" d="M104.32,10.892l9.461-9.462A.838.838,0,0,0,112.6.246L102.543,10.3a.838.838,0,0,0,0,1.185L112.6,21.538a.838.838,0,0,0,1.185-1.185Z" fill="#2b2b2b" data-name="Path 518" transform="translate(-102.298 0)"></path></g></g></svg></div><label class="main-header-16Medium mb-0 cursor-pointer" id="text56">แผนบริหารความเสี่ยงองค์กร</label></div><div class="slide-detail-frame" id="div95"><div id="div98" class="input-object mt-3"><div id="div40"><label class="main-header-16Medium" id="text59">ประเด็นความเสี่ยงที่เกี่ยวข้อง</label><div id="div96"><select disabled="" class="form-control text-14Regular w-100" id="select3"><option id="option5" value="มกราคม">การให้กู้ยืมประจำปีการศึกษา 2565 ผ่านระบบ DSL (ระบบงานย่อย LOS) อาจไม่เป็นไปตามเป้าหมายที่กำหนด</option><option id="option6" value="กุมภาพันธ์">ระบบ DSL ยังไม่ตอบสนองตามกระบวนการดำเนินงานของผู้ใช้งานในปัจจุบัน</option><option value="มีนาคม" id="option7">กองทุนฯ อาจไม่สามารถบังคับให้ผู้กู้ยืมที่ไม่มีเอกสารแห่งหนี้ชำระหนี้ตามสัญญากู้ยืมเงินได้</option><option value="การจัดเก็บข้อมูลส่วนบุคคลของกองทุนฯ ยังไม่รัดกุมเพียงพอ" id="option107">การจัดเก็บข้อมูลส่วนบุคคลของกองทุนฯ ยังไม่รัดกุมเพียงพอ</option></select></div></div></div><div class="input-object mt-3" id="div102"><div class="row" id="div3"><div class="col-2" id="div21"><label class="main-header-16Medium" id="text2">รหัส</label><input type="text" class="form-control text-14Regular" placeholder="รหัส" id="input4" disabled=""></input></div><div id="div22" class="col-10"><label class="main-header-16Medium" id="text8">ชื่อแผนบริหารความเสี่ยง</label><input value="แผนการจัดประชุมสัมมนาผู้บริหารและผู้ปฏิบัติงานกองทุนเงินให้กู้ยืมเพื่อการศึกษา " type="text" id="input5" class="form-control text-14Regular" disabled=""></input></div></div></div><div class="input-object mt-3" id="div32"><label class="main-header-16Medium" id="text22">วัตถุประสงค์</label><div style="
+" id="div33"><textarea disabled="" class="form-control text-right text-modal-15Regular" rows="7" id="input3"></textarea></div></div><div id="div23" style="
+    border-bottom: 1.5px solid #CCCCCC;
+" class="input-object mt-3"><div class="row mb-3" id="div28"><div id="div29" class="col-md-6"><label id="text10" class="main-header-16Medium">ระยะเวลาดำเนินงาน</label><input id="input6" class="form-control text-14Regular" type="date"></input></div></div></div><div class="input-object mt-3" id="div64" style="
+    border-bottom: 1.5px solid #CCCCCC;
+"><div class="section__agency" id="div35"><label class="main-header-16Medium mb-3" id="text38">หน่วยงานหลัก</label><div id="div11" class="table-responsive" style="
+    border-radius: unset;
+"><table class="table table-agency" id="table2"><thead class="main-header-16Medium" id="thead2"><tr id="tr6"><th id="th4"></th><th id="th8">หน่วยงาน</th><th id="th3">ตำแหน่ง</th><th id="th6">ผู้รับผิดชอบ</th><th id="th7"></th></tr></thead><tbody class="text-14Regular" id="tbody2"><tr id="tr4"><td id="td8">1</td><td id="td7" class="text-center"><select class="form-control" disabled="" id="select9"><option value="" label="เลือกหน่วยงาน" id="option5">เลือกหน่วยงาน</option><option id="option6" label="ฝ่ายสำนักผู้จัดการ" value="">ฝ่ายสำนักผู้จัดการ</option><option id="option7" label="ฝ่ายยุทธศาสตร์และบริหารความเสี่ยง" value="">ฝ่ายยุทธศาสตร์และบริหารความเสี่ยง</option><option value="" label="ฝ่ายการเงิน" id="option8">ฝ่ายการเงิน</option><option value="" label="ฝ่ายบัญชี" id="option9">ฝ่ายบัญชี</option><option value="" id="option10" label="ฝ่ายสื่อสารองค์กรและเครือข่ายสัมพันธ์">ฝ่ายสื่อสารองค์กรและเครือข่ายสัมพันธ์</option></select></td><td id="td11" class="text-center"><select disabled="" id="select3" class="form-control"><option value="" id="option11" label="เลือกตำแหน่ง">เลือกตำแหน่ง</option><option id="option12" value="" label="คณะบริหาร">คณะบริหาร</option><option label="ผู้จัดการทั่วไป" value="" id="option13">ผู้จัดการทั่วไป</option><option value="" id="option14" label="หัวหน้าแผนก">หัวหน้าแผนก</option><option id="option15" value="" label="หัวหน้าสายงาน">หัวหน้าสายงาน</option></select></td><td id="td3" class="text-center"><select class="form-control" id="select4" disabled=""><option value="" id="option16" label="เลือกผู้รับผิดชอบ">เลือกผู้รับผิดชอบ</option><option id="option17" label="ปุญญิศา สยนานนท์ " value="">ปุญญิศา สยนานนท์ </option><option id="option18" label="รชานนท์ พันธ์ภูผา" value="">รชานนท์ พันธ์ภูผา</option><option id="option19" value="" label="อภิชญา ก้องเกียรติสกุล">อภิชญา ก้องเกียรติสกุล</option><option value="" label="ทรัพย์ธนิดา พงศ์พิโรจ" id="option20">ทรัพย์ธนิดา พงศ์พิโรจ</option><option label="จิรพัฒน์ เผ่ารอด" id="option21" value="">จิรพัฒน์ เผ่ารอด</option></select></td><td id="td22"></td></tr></tbody></table></div><hr id="hr4"/></div><div class="section__agency" id="div24"><label class="main-header-16Medium mb-3" id="text9">หน่วยงานร่วม</label><div id="div25" style="
+    border-radius: unset;
+" class="table-responsive"><table id="table3" class="table table-agency"><thead class="main-header-16Medium" id="thead3"><tr id="tr5"><th id="th5"></th><th id="th15">หน่วยงาน</th><th id="th17">ตำแหน่ง</th><th id="th18">ผู้รับผิดชอบ</th><th id="th19"></th></tr></thead><tbody id="tbody3" class="text-14Regular"><tr id="tr7"><td id="td13">1</td><td id="td14" class="text-center"><select disabled="" id="select5" class="form-control"><option id="option22" value="" label="เลือกหน่วยงาน">เลือกหน่วยงาน</option><option label="ฝ่ายสำนักผู้จัดการ" id="option23" value="">ฝ่ายสำนักผู้จัดการ</option><option value="" label="ฝ่ายยุทธศาสตร์และบริหารความเสี่ยง" id="option24">ฝ่ายยุทธศาสตร์และบริหารความเสี่ยง</option><option id="option25" label="ฝ่ายการเงิน" value="">ฝ่ายการเงิน</option><option value="" label="ฝ่ายบัญชี" id="option26">ฝ่ายบัญชี</option><option label="ฝ่ายสื่อสารองค์กรและเครือข่ายสัมพันธ์" id="option27" value="">ฝ่ายสื่อสารองค์กรและเครือข่ายสัมพันธ์</option></select></td><td class="text-center" id="td15"><select class="form-control" disabled="" id="select6"><option value="" label="เลือกตำแหน่ง" id="option28">เลือกตำแหน่ง</option><option id="option29" value="" label="คณะบริหาร">คณะบริหาร</option><option value="" id="option30" label="ผู้จัดการทั่วไป">ผู้จัดการทั่วไป</option><option value="" label="หัวหน้าแผนก" id="option31">หัวหน้าแผนก</option><option label="หัวหน้าสายงาน" id="option32" value="">หัวหน้าสายงาน</option></select></td><td class="text-center" id="td16"><select disabled="" id="select7" class="form-control"><option value="" id="option33" label="เลือกผู้รับผิดชอบ">เลือกผู้รับผิดชอบ</option><option label="ปุญญิศา สยนานนท์ " value="" id="option34">ปุญญิศา สยนานนท์ </option><option value="" label="รชานนท์ พันธ์ภูผา" id="option35">รชานนท์ พันธ์ภูผา</option><option label="อภิชญา ก้องเกียรติสกุล" id="option36" value="">อภิชญา ก้องเกียรติสกุล</option><option label="ทรัพย์ธนิดา พงศ์พิโรจ" value="" id="option37">ทรัพย์ธนิดา พงศ์พิโรจ</option><option value="" id="option38" label="จิรพัฒน์ เผ่ารอด">จิรพัฒน์ เผ่ารอด</option></select></td><td id="td17"></td></tr><tr id="tr8"><td id="td18">2</td><td id="td19" class="text-center"><select class="form-control" id="select8" disabled=""><option id="option73" label="เลือกหน่วยงาน" value="">เลือกหน่วยงาน</option><option label="ฝ่ายสำนักผู้จัดการ" value="" id="option74">ฝ่ายสำนักผู้จัดการ</option><option id="option75" label="ฝ่ายยุทธศาสตร์และบริหารความเสี่ยง" value="">ฝ่ายยุทธศาสตร์และบริหารความเสี่ยง</option><option label="ฝ่ายการเงิน" id="option76" value="">ฝ่ายการเงิน</option><option value="" id="option77" label="ฝ่ายบัญชี">ฝ่ายบัญชี</option><option value="" label="ฝ่ายสื่อสารองค์กรและเครือข่ายสัมพันธ์" id="option78">ฝ่ายสื่อสารองค์กรและเครือข่ายสัมพันธ์</option></select></td><td class="text-center" id="td20"><select class="form-control" disabled="" id="select10"><option id="option79" value="" label="เลือกตำแหน่ง">เลือกตำแหน่ง</option><option value="" label="คณะบริหาร" id="option80">คณะบริหาร</option><option label="ผู้จัดการทั่วไป" id="option81" value="">ผู้จัดการทั่วไป</option><option value="" label="หัวหน้าแผนก" id="option82">หัวหน้าแผนก</option><option id="option83" value="" label="หัวหน้าสายงาน">หัวหน้าสายงาน</option></select></td><td id="td21" class="text-center"><select disabled="" class="form-control" id="select11"><option id="option84" value="" label="เลือกผู้รับผิดชอบ">เลือกผู้รับผิดชอบ</option><option id="option85" value="" label="ปุญญิศา สยนานนท์ ">ปุญญิศา สยนานนท์ </option><option label="รชานนท์ พันธ์ภูผา" id="option86" value="">รชานนท์ พันธ์ภูผา</option><option label="อภิชญา ก้องเกียรติสกุล" id="option87" value="">อภิชญา ก้องเกียรติสกุล</option><option id="option88" label="ทรัพย์ธนิดา พงศ์พิโรจ" value="">ทรัพย์ธนิดา พงศ์พิโรจ</option><option id="option89" value="" label="จิรพัฒน์ เผ่ารอด">จิรพัฒน์ เผ่ารอด</option></select></td><td id="td23"></td></tr><tr id="tr9"><td id="td24">3</td><td id="td25" class="text-center"><select class="form-control" disabled="" id="select12"><option label="เลือกหน่วยงาน" value="" id="option90">เลือกหน่วยงาน</option><option id="option91" value="" label="ฝ่ายสำนักผู้จัดการ">ฝ่ายสำนักผู้จัดการ</option><option label="ฝ่ายยุทธศาสตร์และบริหารความเสี่ยง" value="" id="option92">ฝ่ายยุทธศาสตร์และบริหารความเสี่ยง</option><option id="option93" value="" label="ฝ่ายการเงิน">ฝ่ายการเงิน</option><option label="ฝ่ายบัญชี" id="option94" value="">ฝ่ายบัญชี</option><option label="ฝ่ายสื่อสารองค์กรและเครือข่ายสัมพันธ์" id="option95" value="">ฝ่ายสื่อสารองค์กรและเครือข่ายสัมพันธ์</option></select></td><td id="td26" class="text-center"><select disabled="" class="form-control" id="select13"><option id="option96" value="" label="เลือกตำแหน่ง">เลือกตำแหน่ง</option><option label="คณะบริหาร" id="option97" value="">คณะบริหาร</option><option value="" id="option98" label="ผู้จัดการทั่วไป">ผู้จัดการทั่วไป</option><option id="option99" value="" label="หัวหน้าแผนก">หัวหน้าแผนก</option><option value="" label="หัวหน้าสายงาน" id="option100">หัวหน้าสายงาน</option></select></td><td class="text-center" id="td27"><select disabled="" id="select14" class="form-control"><option label="เลือกผู้รับผิดชอบ" value="" id="option101">เลือกผู้รับผิดชอบ</option><option id="option102" label="ปุญญิศา สยนานนท์ " value="">ปุญญิศา สยนานนท์ </option><option label="รชานนท์ พันธ์ภูผา" value="" id="option103">รชานนท์ พันธ์ภูผา</option><option value="" id="option104" label="อภิชญา ก้องเกียรติสกุล">อภิชญา ก้องเกียรติสกุล</option><option id="option105" label="ทรัพย์ธนิดา พงศ์พิโรจ" value="">ทรัพย์ธนิดา พงศ์พิโรจ</option><option value="" label="จิรพัฒน์ เผ่ารอด" id="option106">จิรพัฒน์ เผ่ารอด</option></select></td><td id="td28"></td></tr></tbody></table></div><hr id="hr2"/></div></div><div id="div56" class="input-object mt-3"><div id="div74" class="mt-4"><label id="text27" class="header-15Medium">เป้าหมาย</label><div style="
+" id="div57"><textarea rows="7" value="78.9500" class="form-control text-right text-modal-15Regular" id="textarea4" disabled=""></textarea></div></div><div class="section__budget mt-4" id="div30"><label class="main-header-16Medium mb-3" id="text11">งบประมาณ</label><div id="div31"><table class="table table-budget" id="table4"><thead class="main-header-16Medium" id="thead4"><tr id="tr10"><th id="th20">#</th><th id="th27">ปีงบประมาณ</th><th id="th21">ไตรมาส 1</th><th id="th22">ไตรมาส 2</th><th id="th28">ไตรมาส 3</th><th id="th29">ไตรมาส 4</th><th id="th24">รวม</th></tr></thead><tbody id="tbody4" class="text-14Regular"><tr id="tr11"><td id="td29">1</td><td id="td34">พ.ศ. 2566</td><td class="text-center" id="td30"><input disabled="" id="select15" class="form-control"></input></td><td id="td36" class="text-center"><input class="form-control" id="input7" disabled=""></input></td><td class="text-center" id="td37"><input id="input8" class="form-control" disabled=""></input></td><td class="text-center" id="td38"><input class="form-control" disabled="" id="input9"></input></td><td class="text-center" id="td39">100,000.00</td></tr><tr id="tr14" class="column-all-result"><td id="td50">รวม</td><td id="td5"></td><td id="td6" class="text-right"></td><td class="text-right" id="td40"></td><td class="text-right" id="td41"></td><td class="text-right" id="td42"></td><td style="
+    background-color: inherit;
+" class="text-center" id="td49">100,000.00</td></tr></tbody></table></div></div><hr style="
+    border-color: #E0E0E0;
+" class="mt-5" id="hr3"/><label class="main-header-16Medium" id="text12">รายละเอียดการใช้งบประมาณ</label><div id="div70"><label id="text38" class="header-15Medium">พ.ศ. 2566</label><div style="
+" id="div71"><textarea value="78.9500" rows="7" class="form-control text-right text-modal-15Regular" id="textarea7" disabled=""></textarea></div></div><div class="mt-4" id="div75"><label id="text40" class="header-15Medium">พ.ศ. 2567</label><div style="
+" id="div76"><textarea class="form-control text-right text-modal-15Regular" value="78.9500" rows="7" disabled="" id="textarea9"></textarea></div></div><hr style="
+    border-color: #E0E0E0;
+" id="hr5" class="mt-5"/><label class="main-header-16Medium mt-4" id="text13">ตัวชี้วัดผลการดำเนินงาน</label><div class="wrapper__table--indicator mt-3" id="div11"><div id="div15" class="table-responsive"><div id="div17" class="border-radius-table"><table id="table2" class="table table-indicator mb-0"><thead id="thead2" class="main-header-16Medium"><tr id="tr2" class="text-center"><th class="indicator-th" scope="col" rowspan="2" id="th25">ตัวชี้วัด</th><th scope="col" id="th26" rowspan="2">หน่วยวัด</th><th id="th2" scope="col" colspan="3">ผลการดำเนินงานที่ผ่านมา</th><th id="th15" scope="col">
+    ค่าเป้าหมาย
+</th><th colspan="5" scope="col" id="th23">
+    ผลการดำเนินงานที่ผ่านมา
+</th></tr><tr id="tr6"><th class="border-right-none" id="th4">2563</th><th id="th8" class="border-right-none border-left-none">2564<br id="br2"/></th><th id="th3" class="border-left-none">2565</th><th id="th6">2566</th><th id="th30"> 1</th><th id="th31">2</th><th id="th32">3</th><th id="th33">4</th><th id="th34">5</th></tr></thead><tbody id="tbody2" class="text-14Regular"><tr id="tr3" class="main-section" pg-connect-action="0c9bb968-a515-47bc-8ce3-772b4179d89e"><td id="td2" colspan="12">S1 - การให้กู้ยืมประจำปีการศึกษา 2565 ผ่านระบบ DSL (ระบบงานย่อย LOS)อาจไม่เป็นไปตามเป้าหมายที่กำหนด</td></tr><tr id="tr4" class="sub-section" pg-connect-action="5c9d7a97-78a3-42bd-a704-2796d64804a4"><td id="td7"><p class="header-15Medium" id="text15">ผลผลิต (Output)</p><p class="text-14Regular mb-0" id="text14">ระดับความสำเร็จในการจัดทำแผนแผนยุทธศาสตร์ ระยะ 5 ปี (พ.ศ. 2566 - 2570)</p></td><td id="td8">ร้อยละ</td><td id="td10" class="border-right-none">-</td><td class="border-left-none border-right-none" id="td12">-</td><td class="border-left-none" id="td13">-</td><td id="td9" class="text-center">5</td><td class="border-right-none" id="td14">1</td><td class="border-right-none border-left-none" id="td15">2</td><td class="border-right-none border-left-none" id="td16">3</td><td class="border-right-none border-left-none" id="td17">4</td><td class="border-left-none" id="td18">5</td></tr><tr class="secondary-sub" pg-connect-action="02acfc70-6248-4625-8faa-e47dedbbe42f" id="tr5"><td id="td22"><p class="header-15Medium" id="text16">ผลลัพธ์ (Outcome)</p><p id="text14" class="text-14Regular mb-0">ระดับความสำเร็จในการจัดทำแผนแผนยุทธศาสตร์ ระยะ 5 ปี (พ.ศ. 2566 - 2570)</p></td><td id="td23">ร้อยละ</td><td class="border-right-none" id="td24">-</td><td class="border-left-none border-right-none" id="td25">-</td><td id="td26" class="border-left-none">-</td><td id="td27" class="text-center">5</td><td id="td28" class="border-right-none">1</td><td class="border-right-none border-left-none" id="td29">2</td><td id="td30" class="border-right-none border-left-none">3</td><td class="border-right-none border-left-none" id="td31">4</td><td id="td32" class="border-left-none">5</td></tr></tbody></table></div></div></div></div><div id="div38"><label class="main-header-16Medium" id="text18">แผนงานย่อย</label><hr class="mt-3" id="hr6" style="
+    border-color: #D9D9D9;
+"/><input class="form-control text-modal-15Regular" disabled="" placeholder="ชื่อแผนงานย่อย" id="input10"></input></div><div class="input-object mt-3 border-bottom" id="div79"><div id="div80" class="mt-4"><div class="d-flex justify-content-between mb-3 align-items-center" id="div39"><p id="text17" class="main-header-16Medium mb-0">ขั้นตอนการดำเนินงาน</p></div><div class="wrapper__table--step table-responsive" id="div11"><table id="table2" class="table table-step"><thead id="thead2" class="main-header-16Medium"><tr class="text-center" id="tr2"><th id="th25" rowspan="2" scope="col">ลำดับที่</th><th class="text-left" id="th26" scope="col" rowspan="2">ขั้นตอนการดำเนินงาน</th><th id="th2" rowspan="2" scope="col"><div id="div41">เป้าหมายความสำเร็จของขั้นตอน</div><div id="div42">(Milestone)</div></th><th id="th36" rowspan="2" scope="col">ผลลัพธ์ของกิจกรรม</th><th id="th37" rowspan="2" scope="col">กำหนดการรายงานผล</th><th scope="col" id="th38" rowspan="2">ระยะเวลา/ร้อยละ</th><th colspan="12" scope="col" id="th39">ระยะเวลาดำเนินการ ปีงบประมาณ พ.ศ. 2566</th></tr><tr id="tr6"><th class="small-th" id="th45">ต.ค.</th><th class="small-th" id="th56">พ.ย.</th><th id="th57" class="small-th">ธ.ค.</th><th class="small-th" id="th58">ม.ค.</th><th id="th59" class="small-th">ก.พ.</th><th class="small-th" id="th60">มี.ค.</th><th id="th67" class="small-th">เม.ย.</th><th class="small-th" id="th61">พ.ค.</th><th id="th62" class="small-th">มิ.ย.</th><th class="small-th" id="th63">ก.ค.</th><th class="small-th" id="th64">ส.ค.</th><th class="small-th" id="th65">ก.ย.</th></tr></thead><tbody id="tbody2" class="text-14Regular"><tr id="tr4" pg-connect-action="19bd1d45-18aa-4be0-9a9c-639eccec6a3c"><td class="text-center" id="td8">1</td><td id="td7">การจัดอบรมหลักสูตร “บทบาทของสถานศึกษาที่ดำเนินงานกองทุนเงินให้กู้ยืมเพื่อการศึกษา</td><td class="text-center" id="td4"></td><td class="text-center" id="td57"></td><td id="td58" class="text-center"></td><td class="text-center" id="td59"></td><td class="text-center small-td" id="td60"></td><td class="text-center small-td" id="td63"></td><td class="text-center small-td" id="td64"></td><td id="td65" class="text-center small-td"></td><td class="text-center small-td" id="td66"></td><td class="text-center small-td" id="td67"></td><td id="td68" class="text-center small-td"></td><td class="text-center small-td" id="td69"></td><td id="td70" class="text-center small-td"></td><td id="td71" class="text-center small-td"></td><td id="td72" class="text-center small-td"></td><td class="text-center small-td" id="td73"></td></tr><tr id="tr12" pg-connect-action="ac6c3995-5560-4628-adb6-406fcebfe20c"><td id="td43" class="text-center">1.1</td><td id="td44"><div id="div43">ควบคุม กำกับและเร่งรัดการปรับปรุงข้อมูลลูกหนี้ ปี 2547-2559 ในส่วนของกองทุนฯ และ บมจ.กรุงไทยดำเนินการ</div><div id="div44">ให้แล้วเสร็จภายในกำหนดเวลากองทุนฯ และบมจ.กรุงไทยดำเนินการ</div></td><td id="td45" class="text-center"><div id="div45">กองทุนฯ และบมจ.กรุงไทย</div><div id="div46">ดำเนินการแล้วเสร็จตามกำหนดเวลา</div></td><td class="text-center" id="td75"></td><td id="td98" class="text-center"></td><td class="text-center" id="td99"></td><td class="text-center small-td" id="td100"></td><td class="text-center small-td" id="td103"></td><td id="td104" class="text-center small-td"></td><td class="text-center small-td" id="td105"></td><td id="td106" class="text-center small-td"></td><td class="text-center small-td" id="td107"></td><td id="td108" class="text-center small-td"></td><td id="td109" class="text-center small-td"></td><td class="text-center small-td" id="td110"></td><td id="td111" class="text-center small-td"></td><td class="text-center small-td" id="td112"></td><td id="td113" class="text-center small-td"></td></tr><tr pg-connect-action="2781a0cd-f607-41da-9d86-703b47167f1e" id="tr13"><td id="td46" class="text-center">1.2</td><td id="td47"><div id="div47">ติดต่อประสานงานกับลูกหนี้ และ/หรือประสานงานหน่วยงานที่เกี่ยวข้อง เพื่อขอผลคำพิพากษาของลูกหนี้เพื่อใช้ประกอบ</div><div id="div48">การปรับปรุงข้อมูลหนี้ให้ถูกต้องให้เป็นไปตามสัญญาประนีประนอมยอมความและคำพิพากษาให้เสร็จสิ้น </div></td><td class="text-center" id="td48">สามารถค้นหาคำพิพากษาได้ทุกราย</td><td class="text-center" id="td76"></td><td class="text-center" id="td97"></td><td class="text-center" id="td101"></td><td id="td102" class="text-center small-td"></td><td class="text-center small-td" id="td115"></td><td id="td116" class="text-center small-td"></td><td id="td117" class="text-center small-td"></td><td class="text-center small-td" id="td118"></td><td class="text-center small-td" id="td119"></td><td class="text-center small-td" id="td120"></td><td id="td121" class="text-center small-td"></td><td class="text-center small-td" id="td122"></td><td class="text-center small-td" id="td123"></td><td id="td124" class="text-center small-td"></td><td class="text-center small-td" id="td125"></td></tr></tbody></table></div></div></div><div id="div49" class="cursor_pointer icon-addagc mt-4"><svg id="svg10" height="9.067" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 9.067 9.067" width="9.067"><path id="path3" transform="translate(0)" fill="#2b2b2b" d="M8.258,3.724H5.505a.162.162,0,0,1-.162-.162V.81a.81.81,0,0,0-1.619,0V3.562a.162.162,0,0,1-.162.162H.81a.81.81,0,0,0,0,1.619H3.562a.162.162,0,0,1,.162.162V8.258a.81.81,0,1,0,1.619,0V5.505a.162.162,0,0,1,.162-.162H8.258a.81.81,0,1,0,0-1.619Zm0,0"></path></svg><label class="ml-2 text-14Regular cursor_pointer" id="text19">เพิ่มหน่วยงานร่วม</label></div><div class="pb-5 border-bottom" id="div51"><label class="main-header-16Medium" id="text20">เอกสารอ้างอิง</label><span id="text21" class="ml-2" style="
+    font-size: 12px;
+    font-family: &#x27;Prompt-Regular&#x27;;
+">(สามารถอัพโหลดไฟล์ที่มีขนาดไม่เกิน 100 Mb)</span><div id="div73" class="mt-4 file-upload"><div id="div84"><div class="card-file" id="div97"><div class="icon-download" id="div99"><svg xmlns="http://www.w3.org/2000/svg" height="13.775" viewBox="0 0 14.5 13.775" data-name="download (4)" width="14.5" id="download_4_"><path id="Path_57840" fill="#bebebe" d="M15.775,19H2.725a.725.725,0,1,0,0,1.45h13.05a.725.725,0,1,0,0-1.45Z" transform="translate(-2 -6.675)" data-name="Path 57840"></path><path fill="#bebebe" d="M10.349,2a.725.725,0,0,0-.725.725V10.4L7.239,8.01A.728.728,0,1,0,6.209,9.04l3.625,3.625a.725.725,0,0,0,1.03,0L14.489,9.04A.728.728,0,1,0,13.459,8.01L11.074,10.4V2.725A.725.725,0,0,0,10.349,2Z" data-name="Path 57841" transform="translate(-3.099 -2)" id="Path_57841"></path></svg></div><div class="img-file" id="div104"><img src="./img/73a6b4ff-fb76-3b1f-b4d4-4550471f93e1.png" class="img-fluid" pg-image-id="73a6b4ff-fb76-3b1f-b4d4-4550471f93e1.png" id="img6" alt="google-docs.png"/></div></div><label class="text-14Regular mb-0" id="text46">งบประมาณ ณ ธ.ค. 2564 
+(ฝ่ายบัญชี).Xlsx</label></div></div></div><div id="div50" class="text-right text-btn-14Regular mt-4 mb-4"><button pg-connect-action="7bd70503-20d1-4e62-bb9d-bdc936653205" id="button9" class="btn ml-2 btn-save-draft">พิมพ์เอกสาร</button><button class="btn ml-2 btn-save-draft" id="button4">ส่งกลับแก้ไข</button><button id="button5" class="btn btn-save ml-2">อนุมัติ</button></div></div></div><div id="div11" class="detail-tab-wrapper wrapper__table--main"><label class="header-14Medium" id="text7">รออนุมัติ 4 รายการ</label><div id="div15" class="table-responsive"><table class="table table-waiting-approve pb-3" id="table2"><thead class="main-header-16Medium" id="thead2"><tr id="tr2" class="text-center"><th id="th25" scope="col">No.</th><th scope="col" id="th35">รายงานผลประจำเดือน</th><th scope="col" id="th40">รหัสแผนงาน</th><th class="large-th" scope="col" id="th26">ชื่อแผนงาน</th><th scope="col" id="th16" class="large-th">ประเด็นความเสี่ยงที่เกี่ยวข้อง</th><th id="th12" scope="col"> เป้าหมาย</th><th scope="col" id="th13">ผลการดำเนินงาน</th><th scope="col" id="th2">สถานะ</th><th scope="col" id="th9">สถานะย่อย</th><th scope="col" id="th10">หน่วยงานหลัก</th><th id="th11" scope="col">หน่วยงานร่วม</th><th scope="col" id="th41">ผู้ส่งนุมัติ</th></tr></thead><tbody id="tbody2"><tr class="text-14Regular" id="tr3"><td id="td5">1</td><td id="td33" class="text-center">MM/YYY</td><td id="td35" class="text-center">001</td><td id="td3" class="text-left"><p class="text-14Regular" id="text3">แผนการจัดประชุมสัมมนาผู้บริหารและผู้ปฏิบัติงานกองทุนเงิน
+ให้กู้ยืมเพื่อการศึกษา  </p></td><td id="td4" class="text-left"><p id="text5" class="text-14Regular">S1 - การให้กู้ยืมประจำปีการศึกษา 2565 ผ่านระบบ DSL (ระบบ
+งานย่อย LOS) อาจไม่เป็นไปตามเป้าหมายที่กำหนด</p></td><td id="td6" class="text-center"></td><td class="text-center" id="td7"></td><td class="text-center" id="td8">-</td><td id="td9" class="text-center">-</td><td id="td10" class="text-center">ฝกย.</td><td class="text-center" id="td11">ฝ่ายบัญชี</td><td class="text-center" id="td51">พรพักตร์ ก้องเกษมทรัพย์ </td></tr></tbody></table></div></div></div></div>

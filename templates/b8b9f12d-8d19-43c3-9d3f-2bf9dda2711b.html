@@ -1,0 +1,700 @@
+<div pg-connect-action="4a563070-b6e2-4dbd-8512-ef1bf1f78858" id="body_DB001_7" pg-page-name="DB001_7"><style>#body_DB001_7{
+  min-height: auto !important;
+}
+
+.chart_heatmap {
+  margin: 35px auto;
+}
+
+.div_row_heatmap{
+   width: 100% !important;
+   margin: 0px !important;
+}
+
+.div_heatmap{
+  border-radius: 10px !important;
+  background-color: #ffffff !important;
+  width: 30%  !important;
+  margin-right: 30px  !important;
+}
+
+
+*{
+  font-family: var(--ftext-regular) !important;
+}
+
+
+.pagination {
+  display: flex;
+  justify-content: flex-end;
+}
+
+/*li[data-page].active {
+    background-color: black;
+    color: white;
+    border-style: solid;
+    border-width: 1px 0 1px 1px;
+    border-color: black;
+}*/
+/*li[data-page] {
+    border-style: solid;
+    border-width: 1px 0 1px 1px;
+    padding: 5px;
+    background-color: white;
+}*/
+/*li[id="prev"] {
+    border-style: solid;
+    border-width: 1px 1px 1px 1px;
+}*/
+/*.pagination-container{
+  width: 98%;
+  margin-left: auto;
+  margin-right: auto;
+} */
+
+.text-12Regular{
+  font-family: var(--ftext-medium);
+  font-size: var(--stext-12);
+}
+
+/*------------- header slide -------------*/
+.header-slide {
+  display: flex;
+  align-items: center;
+  padding: 20px;
+  border-bottom: 1px solid #E0E0E0;
+  box-shadow: rgb(0 0 0 / 10%) 0px 2px 5px;
+  position: fixed;
+  width: 100%;
+  background-color: white;
+  z-index: 500;
+  top: 0;
+}
+.header-slide label{
+  cursor: pointer;
+}
+.pointer, .icon-back, .form-control {
+  cursor: pointer;
+}
+.icon-back{
+  display: flex;
+  align-items: center;
+}
+/*------------- header slide -------------*/
+
+/*------------ body slide ------------*/
+.div-body {
+  padding: 30px;
+  margin-top: 3rem;
+}
+/*------------ body slide ------------*/
+
+/*---------------- input-group search ----------------*/
+.input-group {
+  /* height: 38px; */
+  width: 100%;
+  border: 1px #e6e6e6 solid;
+  border-radius: 8px;
+  overflow: hidden;
+}
+.input-group>.input-group-append:last-child>.btn:not(:last-child):not(.dropdown-toggle),
+ .input-group>.input-group-append:last-child>.input-group-text:not(:last-child),
+  .input-group>.input-group-append:not(:last-child)>.btn,
+   .input-group>.input-group-append:not(:last-child)>.input-group-text,
+    .input-group>.input-group-prepend>.btn, .input-group>.input-group-prepend>.input-group-text {
+  border-top-right-radius: 0;
+  border-bottom-right-radius: 0;
+}
+.border-none {
+  border: none;
+}
+.input-group-text {
+  background-color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.input-group-prepend{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.input-h{
+  height: 45px !important;
+}
+/*---------------- input-group search ----------------*/
+
+  /*---------------- statu color ----------------*/
+
+  .status-report{
+    display: flex;
+    align-items: center;
+  }
+  .inline-status-report{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    margin-left: 60px;
+  }
+  .status-end{
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    height: 100%;
+  }
+  .center{
+    display: flex;
+    align-items: center;
+  }
+    @media (max-width: 1200px) {
+      .mt-15{
+        margin-top: 15px !important;
+      }
+      .inline-status-report{
+        justify-content: flex-start !important;
+        margin-left: 0px !important;
+      }
+      .mr-10{
+        margin-right: 10px !important;
+      }
+      .status-end{
+        justify-content: flex-start !important;
+        margin-top: 10px !important;
+      }
+    }
+
+  /*---------------- statu color ----------------*/
+  
+  /*----------------- ไอคอน info -----------------*/
+    .text-header{
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    /*---------------- drop-down ----------------*/
+      .dropdown-menu {
+          position: absolute;
+          top: 100%;
+          left: 0;
+          z-index: 1000;
+          display: none;
+          float: left;
+          min-width: 10rem;
+          padding: 0.5rem 0;
+          margin: 0.125rem 0 0;
+          font-size: 1rem;
+          color: #212529;
+          text-align: left;
+          list-style: none;
+          background-color: #fff;
+          background-clip: padding-box;
+          border: 1px solid rgba(0,0,0,.15);
+          border-radius: 0.25rem;
+      }
+
+      .dropdown-menu.show{
+        right: 0 !important;
+        left: unset !important;
+        border-radius: 10px;
+        box-shadow: rgb(0 0 0 / 10%) 0px 2px 5px;
+        background-color: white;
+        padding: 20px;
+        border: 0;
+        display: block !important;
+        /* width: 100%; */
+      }
+      .dropdown:hover>.dropdown-menu{
+        display: none;
+      }
+      /*------------ table ------------*/
+        .wrapper__table--main {
+          border-radius: 1em !important;
+        }
+
+        .table-main {
+          background-color: white;
+          border-collapse: collapse !important;
+        }
+
+        .table-main thead tr th,
+        .table-main tbody tr td {
+          /* width: 100%;
+            min-width: 15em;
+            max-width: 15em; */
+          min-width: 15em;
+          word-wrap: break-word;
+          white-space: nowrap;
+          vertical-align: middle;
+          border: 1px solid #d9d9d9;
+        }
+
+        .table-main thead tr th {
+          background-color: #424e83;
+          color: #ffffff;
+          text-align: center;
+          padding: 1.4rem 2em;
+        }
+
+        .table-main tbody tr td, .table-main tbody tr th {
+          color: #292929;
+          padding: 2rem 2.5em;
+          text-align: left;
+        }
+
+        .icon-edit svg:hover path,
+        .icon-delete svg:hover path {
+          cursor: pointer;
+          fill: #292929;
+        }
+        .table-main tr:hover, .table-agency tr:hover {
+          cursor: pointer;
+        }
+        .text-wrap{
+          white-space: unset !important;
+        }
+        .border-color-blue{
+          border-left: 7px solid #424e83 !important;
+        }
+        .border-color-red{
+          border-left: 7px solid red !important;
+        }
+        .border-color-gold{
+          border-left: 7px solid #DAA520 !important;
+        }
+        .border-color-yellow{
+          border-left: 7px solid yellow !important;
+        }
+        .border-color-green{
+          border-left: 7px solid #32CD32 !important;
+        }
+        .bd-bottom{
+          border-bottom: 0 !important;
+        }
+        .tb-min-2{
+          min-width: 1rem !important
+        }
+        .tb-min-6{
+          min-width: 18rem !important;
+        }
+        .table-main tr:hover{
+          background-color: #F4F4F4;
+        }
+      /*------------end table ------------*/
+
+      /*---------------- responsive tooltip ----------------*/
+
+      @media (max-width: 850px) {
+        .dropdown-menu.show{
+          width: 660px !important;
+        }
+      }
+      @media (max-width: 724px) {
+        .dropdown-menu.show{
+          width: 460px !important;
+        }
+      }
+      @media (max-width: 529px) {
+        .dropdown-menu.show{
+          width: 300px !important;
+        }
+      }
+      @media (max-width: 364px) {
+        .dropdown-menu.show{
+          width: 220px !important;
+        }
+      }
+
+      /*---------------- end responsive tooltip ----------------*/
+
+    /*---------------- end drop-down ----------------*/
+
+    .box-left, .box-right, .box-middle{
+      /* width: 550px; */
+      /*height: 500px;*/
+      border: 0;
+      border-radius: 10px;
+      padding: 20px;
+      background-color: white;
+      box-shadow: rgb(0 0 0 / 10%) 0px 2px 5px;
+    }
+    .box-right{
+      /* border: 2px solid #282883;
+      background-color: #F8F8FD */
+    }
+    .box-middle{
+      margin-left: 30px;
+      margin-right: 30px;
+    }
+    .div-input-select {
+      display: flex;
+      justify-content: space-between;
+    }
+    .row-box{
+      display: flex;
+      width: 100%;
+      overflow: hidden;
+    }
+    .ip-width{
+      width: 40% !important;
+    }
+
+  /*----------------- ไอคอน info -----------------*/
+
+    /*------------ table ------------*/
+        .wrapper__table--main {
+          border-radius: 1em !important;
+        }
+
+        .table-main {
+          background-color: white;
+          border-collapse: collapse !important;
+        }
+
+        .table-main thead tr th,
+        .table-main tbody tr td {
+          /* width: 100%;
+            min-width: 15em;
+            max-width: 15em; */
+          min-width: 15em;
+          word-wrap: break-word;
+          white-space: nowrap;
+          vertical-align: middle;
+          border: 1px solid #d9d9d9;
+        }
+
+        .table-main thead tr th {
+          background-color: #424e83;
+          color: #ffffff;
+          text-align: center;
+          padding: 1.4rem 2em;
+        }
+
+        .table-main tbody tr td, .table-main tbody tr th {
+          color: #292929;
+          padding: 2rem 2.5em;
+          text-align: left;
+        }
+
+        .icon-edit svg:hover path,
+        .icon-delete svg:hover path {
+          cursor: pointer;
+          fill: #292929;
+        }
+        .table-main tr:hover, .table-agency tr:hover {
+          cursor: pointer;
+        }
+        .text-wrap{
+          white-space: unset !important;
+        }
+        .border-color-blue{
+          border-left: 7px solid #424e83 !important;
+        }
+        .border-color-red{
+          border-left: 7px solid red !important;
+        }
+        .border-color-gold{
+          border-left: 7px solid #DAA520 !important;
+        }
+        .border-color-yellow{
+          border-left: 7px solid yellow !important;
+        }
+        .border-color-green{
+          border-left: 7px solid #32CD32 !important;
+        }
+        .bd-bottom{
+          border-bottom: 0 !important;
+        }
+        .tb-min-2{
+          min-width: 1rem !important
+        }
+        .table-main tr:hover{
+          background-color: #F4F4F4;
+        }
+        .inline{
+          display: flex;
+        }
+    /*------------end table ------------*/
+
+/* -------- สี Scrollbar Color -------- */
+    ::-webkit-scrollbar {
+      height: 0.5em;
+      width: 0.5em;
+      padding-top: 5px;
+      padding-bottom: 5px;
+    }
+
+    ::-webkit-scrollbar-track {
+      background-color: #f2f2f2;
+    }
+
+    ::-webkit-scrollbar-thumb {
+      background: #282883;
+      border-radius: 10px;
+    }
+
+    ::-webkit-scrollbar-thumb:hover {
+      background: #282883;
+    }
+/* --------end Scrollbar Color -------- */
+
+.pagination{
+  flex-wrap: wrap !important;
+}
+
+.page-link{
+  border: 0;
+  color: black;
+  white-space: nowrap;
+}
+.page-link.active{
+  color: white;
+  background-color: #282883;
+  border-radius: 5px;
+}
+.div-button{
+  display: flex;
+  justify-content: space-between;
+}
+.tb-unset{
+  width: unset !important;
+}
+@media (max-width: 777px) {
+  .btn-save, .btn-save-draft{
+    width: 100% !important;
+    margin-top: 15px !important;
+    margin-left: 0px !important;
+  }
+  .div-button{
+    flex-direction: column !important;
+  }
+}
+
+/*-------------- modal --------------*/
+  .modal-content{
+    border: 0;
+    border-radius: 15px;
+    padding: 10px;
+    box-shadow: rgb(149 157 165 / 20%) 0px 8px 24px;
+  }
+  .modal-conf-cancel{
+    max-width: 700px;
+  }
+  .modal-confirm{
+    z-index: 2000 !important;
+  }
+  .modal-success{
+    z-index: 2500 !important;
+  }
+
+/*-------------- end modal --------------*/
+
+/*-------------- button --------------*/
+.btn-cancel {
+  width: 140px;
+  height: 36px;
+  background-color: white;
+  color: var(--main-color);
+  border-color: var(--main-color);
+  border-radius: 5px;
+}
+.btn-ok, .btn-edit, .btn-approve{
+  width: 140px;
+  height: 36px;
+  background-color: var(--main-color);
+  color: white;
+  border-radius: 5px;
+}
+
+@media (min-width: 200px) and (max-width: 767px) {
+  .btn-cancel, .btn-ok, .btn-edit, .btn-approve {
+    margin-top: 15px !important;
+    margin-left: 0px !important;
+    width: 100% !important;
+  }
+}
+
+/*-------------- button --------------*/
+
+  /* comment-tooltip */
+  .wrapper_profile{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    word-break: break-word;
+    flex-wrap: wrap;
+  }
+  .text-comment{
+    border-radius: 10px;
+    background-color: #EDEEF6;
+    padding: 20px;
+    margin-top: 10px;
+    padding-bottom: 30px;
+  }
+  .slide-insert{
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid #E2E2E2;
+    padding-bottom: 20px;
+  }
+  .tooltip-comment {
+    position: relative;
+    cursor: pointer;
+  }
+
+  .tooltip-comment .tooltiptext-comment {
+    visibility: hidden;
+    width: 10em;
+    background-color: #fff;
+    color: #292929;
+    text-align: center;
+    border-radius: 6px;
+    padding: 5px 0;
+    box-shadow: rgba(0, 0, 0, 0.12) 0px 1px 8px;
+    position: absolute;
+    z-index: 1;
+    top: 100%;
+    right: 0;
+  }
+
+  .tooltip-comment:hover .tooltiptext-comment {
+    visibility: visible;
+  }
+
+  /* comment-tooltip */
+
+  /*---------------------- สไลด์ comment ----------------------*/
+      #slide-comment{
+        top: 0;
+        width: 50%;
+        position: fixed;
+        background-color: white;
+        height: 100vh;
+        z-index: 1500;
+        right: -150%;
+        box-shadow: rgb(0 0 0 / 10%) 0px 3px 6px 0px;
+        transition: all .5s !important;
+        overflow-y: auto;
+      }
+      #slide-comment.add-slide{
+        right: 0;
+      }
+      .profile, .inset-data{
+        display: flex;
+        align-items: center;
+      }
+      .data-profile{
+        display: flex;
+        flex-direction: column;
+        padding-left: 20px;
+      }
+      .picture {
+        border-radius: 50%;
+        background-color: blue;
+        width: 3.2em;
+        height: 3.2em;
+      }
+      @media (max-width: 822px) {
+        .wrapper_profile{
+          display: unset !important;
+        }
+        .div-date{
+          text-align: right !important;
+          margin-top: 10px !important;
+          margin-bottom: 20px !important;
+        }
+      }     
+      @media (max-width: 436px) {
+        #slide-comment{
+          width: 100% !important;
+        }
+      }
+      @media (min-width: 200px) and (max-width: 767px) {
+        .date{
+          margin-left: 10px !important;
+        }
+        .div-comment{
+          margin-left: 0px !important;
+        }
+      }
+  /*-------------------- end สไลด์ comment -------------------*/
+
+  .text-yellow{
+    color: #FDED7E !important;
+  }
+
+  .border-red {
+    border: 1px solid #dc3545 !important;
+  }
+
+#tdTable_DB0017{
+   padding: 0 !important;
+   border-top: none !important;
+}
+
+.select07-width{
+  width: 40% !important;
+  margin-left: 15px !important;
+}
+
+.show_label{
+  word-break: break-all !important;
+  border-radius: 5px !important;
+  line-height: 3.7 !important;
+  font-size: 13px !important;
+}
+
+.tooltip-text{
+  text-align: left !important;
+  line-height: 2 !important;
+  padding: 5px 9px !important;
+  background-color: #fff !important;
+  color: #000 !important;
+  font-size: 13px !important;
+  min-width: 100px !important;
+  width: 250px !important;
+
+}
+
+@media (max-width: 1370px) {
+   .box-left, .box-right, .box-middle{
+     width: 550px;
+   }
+}
+
+
+@media only screen and (max-width: 378px) {
+.box-left, .box-right, .box-middle{
+     /* margin-bottom: 10px; */
+     width: 370px;
+}
+   }
+
+ .box-middle {
+    margin-left: 0px;
+    margin-right: 0px;
+   
+}  
+.table-responsive {
+    display: block;
+    width: 100%;
+    overflow-x: scroll;
+    -webkit-overflow-scrolling: touch;
+    -ms-overflow-style: -ms-autohiding-scrollbar;
+}
+
+/* .row-box {
+    display: grid;
+    width: 100%;
+}  */
+.ml-10{
+  margin-left: 20px;
+}
+
+}</style><div id="div17"><div id="div5" class="mt-3 text-header ml-10"><label class="mb-0 db_main_header" id="text4">แผนผังประเมินภาพรวมความเสี่ยง (Risk Profile)</label><div class="dropdown" id="div11"><svg width="18.641" xmlns="http://www.w3.org/2000/svg" aria-expanded="false" onclick="onclickInfo(this)" class="pointer" data-name="info (1)" id="info_1_" viewBox="0 0 18.641 18.63" height="18.63"><g id="LINE_57_" transform="translate(8.602 6.838)"><g id="Group_33816" transform="translate(0)" data-name="Group 33816"><path id="Path_57655" d="M30.707,32.206a.717.717,0,0,1-.717-.717V25.826a.717.717,0,0,1,1.434,0v5.663A.717.717,0,0,1,30.707,32.206Z" fill="#5c69a5" transform="translate(-29.99 -25.109)" data-name="Path 57655"></path></g></g><g transform="translate(8.602 4.697)" id="POINT_1_"><g id="Group_33817" transform="translate(0)" data-name="Group 33817"><path id="Path_57656" data-name="Path 57656" transform="translate(-29.99 -19.136)" d="M30.707,20.561a.715.715,0,0,1-.506-1.223.738.738,0,0,1,1.011,0,.719.719,0,0,1,.212.509.722.722,0,0,1-.717.717Z" fill="#5c69a5"></path></g></g><g id="CIRCLE_3_"><g transform="translate(0 0)" id="Group_33818" data-name="Group 33818"><path id="Path_57657" transform="translate(-5.999 -6.036)" data-name="Path 57657" fill="#5c69a5" d="M15.294,24.666a9.247,9.247,0,0,1-2.4-.316,9.378,9.378,0,1,1,2.4.316Zm.045-17.2a7.883,7.883,0,0,0-2.076,15.495,7.825,7.825,0,0,0,2.03.267h0A7.887,7.887,0,0,0,18.842,8.289,7.869,7.869,0,0,0,15.339,7.47Z"></path></g></g></svg><div id="dropdown" class="dropdown-menu"><div class="wrapper__table--main table-responsive" id="div7"><table id="table2" class="table table-main"><thead class="main-header-16Medium" id="thead2"><tr class="border-color-blue" id="tr2"><th id="th2">ระดับความเสี่ยง</th><th id="th5" colspan="3">ความหมาย</th></tr></thead><tbody id="tbody2" class="text-14Regular"><tr id="tr3"><th class="th-f54a600542-responsive text-center text-14Regular border-color-red" scope="row" id="th3">
+                  สูงมาก<br id="br12"/>(Extremely Hight : E)<br id="br13"/></th><td colspan="3" id="td4">ระดับที่ไม่สามารถยอมรับได้ จำเป็นต้องเร่งจัดการความเสี่ยงให้อยู่ในระดับที่<br id="br2"/>ยอมรับได้ทันที</td></tr><tr id="tr9"><th scope="row" id="th11" class="th-db3ea8def6-responsive text-center text-14Regular border-color-gold">
+                  สูง<br id="br3"/>(Hight : H)<br id="br4"/></th><td id="td8" colspan="3">ระดับที่ไม่สามารถยอมรับได้ โดยต้องจัดการความเสี่ยงเพื่อให้อยู่ในระดับที่<br id="br5"/>ยอมรับได้</td></tr><tr id="tr10"><th class="th-b8b1aa70f2-responsive text-center text-14Regular border-color-yellow" scope="row" id="th12">
+                  ปานกลาง<br id="br6"/>(Medium : M)<br id="br7"/></th><td id="td9" colspan="3">ระดับที่พอยอมรับได้ แต่ต้องมีการควบคุมเพื่อป้องกันไม่ให้ความเสี่ยงเคลื่อนย้าย<br id="br8"/>ไปยังระดับที่ยอมรับไม่ได้</td></tr><tr id="tr11"><th scope="row" class="th-f17bae13c7-responsive text-center text-14Regular border-color-green" id="th13">
+                  ต่ำ<br id="br9"/>(Low : L)<br id="br10"/></th><td colspan="3" class="bd-bottom" id="td10">ระดับที่ยอมรับโดยไม่ต้องควบคุมความเสี่ยง
+                  ไม่ต้องจัดการความเสี่ยง<br id="br11"/>เพิ่มเติม</td></tr></tbody></table></div></div></div></div></div><div id="div56" class="mt-3 table-responsive"><table id="table5" class="table table-borderless"><tbody id="tbody5"><tr id="tr21"><td id="tdTable_DB0017" colspan="4"><div class="row-box" id="div20" style=""><div class="box-left" id="heatmap-1"></div><div id="heatmap-2" class="box-middle"></div><div class="box-right" id="div28"><div id="heatmap-3"></div></div></div></td></tr></tbody></table></div></div>
